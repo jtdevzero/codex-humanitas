@@ -18,7 +18,7 @@ jobs:
         run: |
           python bind.py
           git diff --exit-code -- ../index.html
-          for name in folio water geo audit moretests features legacy drills; do
+          for name in cases folio water geo audit moretests features legacy drills; do
             python "$name.py" > "../tests/$name.txt"
             cat "../tests/$name.txt"
           done

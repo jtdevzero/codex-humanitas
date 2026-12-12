@@ -137,4 +137,12 @@ s=s.replace("cover();init()", """function openHash(){
 window.addEventListener('hashchange',openHash)
 cover();init()""")
 s=s.replace("$('app').innerHTML='<header>'","if(v==='Lap')left=folioNav()+left;\n$('app').innerHTML='<header>'")
+cases=[x.split('|') for x in get('cases.txt').splitlines()]
+assert len(cases) in [76,176,177,262,263,264,378] and all(len(r)==4 and all(r) for r in cases)
+s=s.replace('function fieldNotes(en){','const caseData='+js(cases)+'\n'+get('case.js')+'\nfunction fieldNotes(en){')
+for lang in ['true','false']:
+ s=s.replace('+fieldNotes('+lang+')','+fieldNotes('+lang+')+casePanel('+lang+')')
+s=s.replace('...(waterData[i-64]||[])','...(waterData[i-64]||[]),...(caseData[i-102]||[])')
+s=s.replace("'Terepnapló'],'findIt()'","'Terepnapló','Esettanulmány'],'findIt()'").replace("||($('kind').selectedIndex===4","||($('kind').selectedIndex===5&&!!caseData[i-102])||($('kind').selectedIndex===4")
+s=s.replace("waterData[p-64]?.[1]||''","waterData[p-64]?.[1]||caseData[p-102]?.slice(2).join(' ')||''").replace("waterData[p-64]?.[0]||''","waterData[p-64]?.[0]||caseData[p-102]?.slice(0,2).join(' ')||''")
 Path('../index.html').write_text(s)

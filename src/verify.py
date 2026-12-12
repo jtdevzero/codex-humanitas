@@ -1,5 +1,6 @@
 from pathlib import Path
 required={
+'cases':['Cases OK '+str(len(Path('cases.txt').read_text().splitlines()))],
 'folio':['hu 480','en 480','360 OK','390 OK','1360 OK'],
 'water':[f'{w} OK 38 HU + EN' for w in [360,390,1360]],
 'audit':["'errors': []","'questions': 1856","'uniqTitles': 480","[[], 1440, 301, 300]",*[f'width {w} [0, []]' for w in [360,390,1360]],'\n[]\n'],
