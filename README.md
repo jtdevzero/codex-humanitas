@@ -1,5 +1,7 @@
 # codex-humanitas
 
+[Élő atlasz](https://jtdevzero.github.io/codex-humanitas/) · [Esetkönyv](https://jtdevzero.github.io/codex-humanitas/#cases) · [Casebook](https://jtdevzero.github.io/codex-humanitas/#cases-en)
+
 Magyar nyelvű, offline olvasható civilizációs atlasz. Nyisd meg az index.html fájlt böngészőben. A saját jegyzeteidet fájlcsere előtt exportáld a Saját menüben, majd az új változatban importáld a JSON-fájlt. A profilok helyiek, jelszavas védelem nélkül.
 
 ## Fejlesztés
@@ -43,3 +45,7 @@ A main ágon lefutó tesztek siker esetén Pages-csomagot állítanak elő. Az �
 A CH-103–CH-480 lapokhoz egyenként magyar és angol kérdés és kifejtett válasz tartozik. A négy kötet 76, 100, 88 és 114 esetet tartalmaz. A Keresés nézetben az Esettanulmány szűrővel érhetők el. A példákban használt próbaadatok szemléltető értékek. Az ellenőrzés a megjelenítésre, a forrásadatok egyezésére, az egyediségre és a megoldások megnyitására vonatkozik. A fejezetek háttérirodalma nem helyettesíti a tételes szakmai ellenőrzést.
 
 A src/cases.txt sorrendje a CH-azonosítókat követi. A sorok négy mezője a magyar kérdés, a magyar magyarázat, az angol kérdés és az angol magyarázat. A példák szerkesztése után a src mappában futtasd a python bind.py és python cases.py parancsokat.
+
+## Esetkönyv
+
+Az Esetkönyv az olvasóteremből és a láblécből nyitható meg. Egy kör öt különböző feladatból áll. A kérdések mind a 22 érintett fejezetből, vagy egy kiválasztott fejezetből érkezhetnek. A magyarázat megnyitása után jelöld meg, melyik feladatot szeretnéd újra megoldani. A kör végi lista visszavezet a kapcsolódó lapokra. Az önértékelés profilonként külön működik az aktuális munkamenetben, és nem írja felül az olvasási vagy kvízeredményeket.

@@ -130,6 +130,7 @@ s=s.replace("'Rövid szócikk'],'findIt()'","'Rövid szócikk','Terepnapló'],'f
 s=s.replace("btn('Mechanika　→',", """btn('Hő · A hűlő kávé',"go('Lap',98)")+btn('Mechanika　→',""")
 s=s.replace("cover()};q.onerror=fail","cover();openHash()};q.onerror=fail")
 s=s.replace("cover();init()", """function openHash(){
+ if(/^#cases(-en)?$/i.test(location.hash)){caseEnglish=location.hash.toLowerCase().endsWith('-en');go('Esetkönyv');return}
  const m=/^#CH-([0-9]{3})(-en)?$/i.exec(location.hash)
  if(!m||+m[1]<1||+m[1]>pages.length)return
  lang=m[2]?'en':'hu';go('Lap',Number(m[1])-1)
@@ -145,4 +146,10 @@ for lang in ['true','false']:
 s=s.replace('...(waterData[i-64]||[])','...(waterData[i-64]||[]),...(caseData[i-102]||[])')
 s=s.replace("'Terepnapló'],'findIt()'","'Terepnapló','Esettanulmány'],'findIt()'").replace("||($('kind').selectedIndex===4","||($('kind').selectedIndex===5&&!!caseData[i-102])||($('kind').selectedIndex===4")
 s=s.replace("waterData[p-64]?.[1]||''","waterData[p-64]?.[1]||caseData[p-102]?.slice(2).join(' ')||''").replace("waterData[p-64]?.[0]||''","waterData[p-64]?.[0]||caseData[p-102]?.slice(0,2).join(' ')||''")
+s=s.replace("function extras(){return ['Akadémia',","function extras(){return ['Esetkönyv','Akadémia',")
+s=s.replace("if(v=='Könyv')[left,right]=indexView()", "if(v=='Esetkönyv')[left,right]=caseBook();if(v=='Könyv')[left,right]=indexView()")
+s=s.replace("if(v=='Könyv')chooseVolume", "if(v=='Esetkönyv'&&currentCase().items.length){$('caseStage').focus({preventScroll:true});if(innerWidth<=800)$('caseStage').scrollIntoView()}if(v=='Könyv')chooseVolume")
+s=s.replace("btn('Hő · A hűlő kávé',", """btn('Esetkönyv',"go('Esetkönyv')")+btn('Hő · A hűlő kávé',""")
+s=s.replace("if(view&&!e.altKey","if(view&&view!='Esetkönyv'&&!e.altKey")
+s=s.replace("if(v=='Esetkönyv'&&currentCase().items.length)", "if(v=='Esetkönyv')document.querySelector('footer nav').hidden=true;if(v=='Esetkönyv'&&currentCase().items.length)")
 Path('../index.html').write_text(s)
