@@ -1,0 +1,14 @@
+from pathlib import Path
+required={
+'water':[f'{w} OK' for w in [360,390,1360]],
+'audit':["'errors': []","'questions': 1856","'uniqTitles': 480","[[], 1440, 301, 300]",*[f'width {w} [0, []]' for w in [360,390,1360]],'\n[]\n'],
+'geo':['OK',*[f'{w} [48, 42, 22, 36, 5, 147]' for w in [360,390,1360]]],
+'legacy':[f'index.html {w} 0' for w in [360,390,1360]],
+'moretests':['english []','mapping []','depth []','atlas []','terms [1667, 0]','touch []','errors []','motion none'],
+'features':['models [[], 80]','media [416, 416, 24]','errors []',str([[11,True]]*12)],
+'drills':['480 matching + 480 ordering sessions OK']}
+for f,marks in required.items():
+ data=Path('../tests/'+f+'.txt').read_text()
+ for m in marks:
+  if m not in data: raise SystemExit(f'{f} failed: missing {m}')
+ print(f,'OK')

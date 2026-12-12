@@ -1,0 +1,25 @@
+name: Atlas offline checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - working-directory: src
+        run: |
+          python bind.py
+          git diff --exit-code -- ../index.html
+          for name in water geo audit moretests features legacy drills; do
+            python "$name.py" > "../tests/$name.txt"
+            cat "../tests/$name.txt"
+          done
+          python verify.py

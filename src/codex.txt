@@ -1,0 +1,440 @@
+#Víz
+Vízgyűjtő/Watershed|Két csepp egy hegygerincen|Az egyik patak keletre, a másik nyugatra fut. A gerinc elválasztja a lefolyást.|A felszín alatti vízválasztó a kőzetrétegek miatt máshol húzódhat.
+Beszivárgás/Infiltration|Zápor a kövezeten és a réten|A talaj pórusain víz jut a mélybe. A burkolaton több marad a felszínen.|Ha az eső intenzitása meghaladja a talaj vízbefogadását, lefolyás indulhat.
+Talajvíz/Water table|A kút tükrének ingadozása|A telített zóna felső határa utánpótlással emelkedhet.|A vízszint késhet az esőhöz képest. A késéshez a rétegek vastagsága is hozzájárul.
+Vízvezető réteg/Aquifer|Homok és tömör agyag|A kapcsolódó járatok átengedik a vizet. A homokban könnyebb az átáramlás.|A tárolható víz mennyisége és a vízvezető képesség külön tulajdonság.
+Hajszálcsövesség/Capillarity|A papírba felszökő víz|A nedvesedő rostok között görbült vízfelszín alakul ki. A nyomáskülönbség emeli a vizet.|Ideális csőben a végső emelkedés fordítottan arányos a sugárral.
+Felületi feszültség/Surface tension|Gömbölyű csepp a levélen|A vízfelszín energiája kisebb, ha kisebb a határfelület.|A csepp alakját a gravitáció és a levél nedvesíthetősége is szabja.
+Felhajtóerő/Buoyancy|Üres és megrakott bárka|A rakomány mélyebbre nyomja a hajót, így több víz szorul ki.|Úszáskor a kiszorított víz súlya a bárka teljes súlyával egyezik meg.
+Sűrűségi rétegződés/Stratification|Nyári tó hűvös mélye|A felszíni melegedés könnyebb vízréteget alakíthat ki a hidegebb fölött.|Édesvíz sűrűsége légköri nyomáson körülbelül 4 °C-nál maximális.
+Áramlási folytonosság/Continuity|Összeszűkülő patakmeder|Azonos vízhozam kisebb keresztmetszeten nagyobb átlagsebességet kíván.|Állandósult, összenyomhatatlan áramlásra Q = Av, ha nincs oldalirányú befolyás.
+Örvénylés/Turbulence|Hídpillér mögötti fodrok|A víz leválik a pillér felületéről, a sodrásban forgó tartományok születnek.|A Reynolds-szám a tehetetlenségi és viszkózus hatások arányát jellemzi.
+Ülepedés/Sedimentation|Iszapos folyó érkezik a tóba|A lassuló áramlás kevesebb szemet tart lebegésben.|A süllyedési sebesség a szemcse alakjától és a sűrűségkülönbségtől is függ.
+Folyókanyarulat/Meander|Meredek és lankás part egymással szemben|A külső íven gyakori a partrombolás, belül hordalék rakódhat le.|A kanyar vándorlását a part anyaga és növényzete módosítja.
+Delta/Delta|A folyó ágakra szakad a torkolatnál|A felhalmozódó hordalék új medrek felé térítheti a vizet.|A szárazulat akkor terjeszkedik, ha az üledékpótlás ellensúlyozza az elszállítást és süllyedést.
+Párolgási mérleg/Evaporation balance|Fogyó víz egy zárt udvar medencéjében|A felszínen kilépő molekulákkal csökken a folyadék tömege.|A szél elszállítja a párás határréteget. A vízszintből szivárgás mellett nem különíthető el a párolgás.
+Harmatpont/Dew point|Reggeli gyöngyök a füvön|A lehűlt fűszál mellett a levegő telítetté válhat, és víz csapódik ki.|A harmatpont az adott vízgőznyomáshoz tartozó telítési hőmérséklet.
+Hóvízkészlet/Snow water equivalent|Két azonos vastagságú hótakaró|A tömör hóban több jég és kevesebb levegő lehet.|Az egyenértékű vízmagasság a hóvastagság és a hó-víz sűrűségarány szorzata.
+Sókoncentráció/Salinity|Fehér perem egy kiszáradó tócsa szélén|Párolgáskor a nem illékony oldott só visszamarad.|A koncentráció növekedését a telítettség elérése után kristálykiválás korlátozhatja.
+Árvízi tározás/Flood storage|Egy rét időlegesen tóvá válik|Az ártér visszatartja a víz egy részét, így elnyújthatja az árhullámot.|A csúcshozam változása a kezdeti telítettségtől és az árhullám időtartamától függ.
+Vízmérleg/Water budget|Egy tó éves számadása|A csapadék és hozzáfolyás növeli, a kifolyás és párolgás apasztja a készletet.|ΔS = beáramlás − kiáramlás. A felszín alatti csere kihagyása látszólagos hiányt okozhat.
+#Hő
+Hőmérséklet/Temperature|Kanál és leves találkozása|A hidegebb kanál felmelegszik, amíg csökken a hőmérséklet-különbség.|Termikus egyensúlyban nincs nettó hőáram, a részecskék mozgása mégis fennmarad.
+Hőáramlás/Convection|Kavargó víz a fazékban|A melegebb, kisebb sűrűségű folyadék felemelkedik, a helyére hidegebb kerül.|Természetes áramláskor a felhajtóerő hajtja a mozgást, kényszeráramláskor külső gép is végez munkát.
+Hősugárzás/Thermal radiation|Meleg napsütés hideg levegőben|A sugárzás anyagi közeg nélkül is energiát közvetít.|Az ideális fekete test kisugárzott teljesítménye az abszolút hőmérséklet negyedik hatványával nő.
+Hőtehetetlenség/Thermal inertia|Alkonyat után is meleg kőfal|A napközben felvett energia fokozatosan távozik a falból.|A késést a térfogati hőkapacitás mellett a hővezetés és a méret is alakítja.
+Olvadáshő/Heat of fusion|Olvadó jég az italban|Az olvadás energiát igényel, így hőt von el a környezettől.|Tiszta anyagnál állandó nyomáson a két fázis egyensúlya alatt Q = mL.
+Párolgáshő/Heat of vaporization|Nedves vászon szélben|A kilépő víz energiát visz el. A vászon hűlhet akkor is, ha a levegő meleg.|A nettó hűléshez a párolgási energiaigénynek meg kell haladnia a beérkező hőáramot.
+Forráspont/Boiling point|Hegyi menedékház teafőzője|Kisebb külső nyomáson már alacsonyabb hőmérsékleten is fennmaradhatnak a gőzbuborékok.|Az egyensúlyi forráspontnál a telített gőz nyomása eléri a külső nyomást.
+Kondenzáció/Condensation|Pára a fedő alján|A hidegebb felületen folyadékká váló gőz energiát ad le.|Azonos hőmérsékleten az egységnyi tömegre jutó felszabaduló energia nagysága a párolgáshő.
+Fagyási tágulás/Expansion on freezing|Jégkocka kiemelkedik a vízből|A közönséges jég nyitott kristályszerkezete miatt térfogata nagyobb a folyadékénál.|A víz különleges esete nem általánosítható minden megszilárduló anyagra.
+Hőszigetelő légrés/Air gap|Két ablaküveg közötti levegő|A nyugalomban lévő gáz rosszul vezeti a hőt.|Túl vastag résben az áramlás erősödhet. Sugárzással a résen át is jut energia.
+Hőellenállás/Thermal resistance|Kétféle takaró egymáson|Egymásra helyezett rétegeken át ugyanaz a hőáram halad állandósult helyzetben.|Soros rétegeknél R = R₁ + R₂, ha nincs megkerülő hőút.
+Hőcsere/Heat exchange|Meleg és hideg víz keverése|A nagyobb tömegű rész kezdeti hőmérséklete közelebb lesz a közös végértékhez.|Azonos állandó fajhő és zárt hőmérleg mellett tömeggel súlyozott átlag adódik.
+Abszolút skála/Kelvin scale|Hőmérő két skálával|Egy kelvin változás ugyanakkora, mint egy Celsius-foknyi változás.|T/K = t/°C + 273,15. Hőmérsékletarányokat abszolút skálán értelmezünk.
+Hőegyensúly/Thermal equilibrium|Három tárgy egy szobában|A hőmérő összehasonlíthatóvá tesz két egymástól távoli testet.|A termodinamika nulladik főtétele a termikus egyensúly tranzitivitását rögzíti.
+Belső energia/Internal energy|Összenyomott levegő a pumpában|Gyors összenyomáskor a gázon végzett munka emelheti a hőmérsékletet.|ΔU = Q + W, ha W a rendszeren végzett munka, és a makroszkopikus energiák változását elhanyagoljuk.
+Hűlési idő/Cooling time|Kihűlő kávé az asztalon|Ahogy csökken a környezettel szembeni hőmérséklet-különbség, a hűlés lassul.|Newton modelljében a különbség exponenciálisan csökken, ha a hőátadási tényező állandó.
+Hőtágulási eltérés/Differential expansion|Kétféle fémből álló szalag|A két összekötött réteg különböző mértékben nyúlna meg, ezért a szalag meghajlik.|A görbület a rétegvastagságoktól és a rugalmassági modulusoktól is függ.
+Hőszivattyú/Heat pump|Langyos kültéri levegőből meleg szoba|A gép külső munkával hőt továbbít a melegebb térbe.|A leadott hő a felvett hő és a bevitt munka összege, ezért a fűtési teljesítménytényező egynél nagyobb lehet.
+Entrópia/Entropy|Elkevert tej a kávéban|A szétszórt részecskékhez sokkal több lehetséges mikroszkopikus elrendezés tartozik.|Elszigetelt rendszer entrópiája makroszkopikusan nem csökken. Helyi rendeződés energia- és anyagcserével lehetséges.
+#Élelmiszer
+Keményítő/Starch|A burgonya raktára|A növények sok glükózegységet kapcsolnak össze tartalék szénhidráttá.|Az amilóz túlnyomórészt láncos, az amilopektin elágazó szerkezetű.
+Cellulóz/Cellulose|Egy zellerszár rostjai|A növényi sejtfalat hosszú cukorláncok szilárdítják.|A béta-kötések térbeli rendje eltér a keményítőétől. Az emberi emésztőenzimek nem hasítják ezeket cellulázként.
+Fehérjeszerkezet/Protein structure|A tojásfehérje kifehéredése|Melegítéskor a fehérjék térszerkezete módosul, és összetapadó hálózatot alkothatnak.|A denaturáció nem feltétlenül bontja fel az aminosavak közötti peptidkötéseket.
+Emulzió/Emulsion|Az olajos öntet rétegei|Az egyik folyadék apró cseppekben oszlik el a másikban. A cseppek idővel összeolvadhatnak.|Az emulgeálószer a határfelületen lassíthatja az összeolvadást. Az emulzió nem valódi oldat.
+Hab/Foam|Légbuborékok a felvert tejszínben|A folyadék vékony hártyái körbezárják a gázt.|A buborékok közötti nyomáskülönbség és a folyadék elcsorgása is változtatja az állagot.
+Gél/Gel|Remegő gyümölcskocsonya|Térhálós szerkezet fogja közre a folyadékot.|A gél kis terhelésre rugalmasan válaszolhat, nagyobb terhelésre megfolyhat vagy törhet.
+Oldhatóság/Solubility|Cukorkristály a pohár alján|Telített folyadékban az oldódás és kiválás egyensúlyba kerülhet.|A gyorsabb keverés a beállás idejét módosítja, az adott hőmérsékleti egyensúlyt önmagában nem.
+Diffúzió/Diffusion|Tea színe a nyugodt vízben|A rendezetlen mozgás következtében a koncentrációkülönbség kisimul.|Egydimenziós közelítésben az átlagos négyzetes elmozdulás 2Dt. A valós pohárban áramlás is fellép.
+Ozmózis/Osmosis|Vízzel telt növényi sejtek|A féligáteresztő hártyán át a víz nettó áramlását a vízpotenciál különbsége hajtja.|Az oldott anyagok mellett a nyomás is része a mérlegnek.
+Vízaktivitás/Water activity|Ropogós keksz párás levegőben|A környezet és a keksz között víz vándorolhat akkor is, ha nincs látható folyadék.|A vízaktivitás a vízgőznyomás és az azonos hőmérsékletű tiszta víz gőznyomásának hányadosa.
+Kristályosodás/Crystallization|A méz szemcséssé válik|Az oldott cukor egy része rendezett szilárd fázisba kerülhet.|A túltelítettség adja a hajtóerőt, de a kristálymagok kialakulása késleltetheti az átalakulást.
+Pektin/Pectin|Az alma sejtfalának kötőanyaga|A pektinek szerepet játszanak a növényi sejtek összetartásában.|A hálózatképzés feltételei a pektin kémiai módosítottságától is függenek.
+Zsírsavak/Fatty acids|Olaj és szilárd zsír egy polcon|A zsírsavláncok alakja befolyásolja, milyen szorosan rendeződnek.|A cisz kettős kötés hajlatot okoz. Az olvadást a lánchossz és az elegy összetétele is alakítja.
+Sikér/Gluten|Nyúló búzatészta|A búza bizonyos fehérjéi víz jelenlétében összefüggő hálót alkothatnak.|A rendszer egyszerre képes alakot visszanyerni és lassan folyni. A két viselkedés az időskálától függ.
+Pigment/Pigment|A sárgarépa színe|A karotinoidok a látható fény egyes hullámhosszait erősebben nyelik el.|Az észlelt szín a fényforrás spektrumától és az anyag fényszórásától is függ.
+Aroma/Aroma|A narancshéj illata|Az illékony molekulák a levegőbe kerülnek, majd elérik a szaglóreceptorokat.|A folyadék és a gáztér közötti megoszlás függ a molekulától és a hőmérséklettől.
+Szemcseméret/Particle size|Liszt és egész gabonaszem|Aprításkor nő az azonos tömeghez tartozó külső felület.|Hasonló alakú szemcséknél az egységnyi térfogat felülete fordítottan arányos a jellemző mérettel.
+Tömegmérleg/Mass balance|Aszalódó gyümölcs|A víz távozásával a szárazanyag aránya nő akkor is, ha tömege változatlan.|A nedves tömegre és a száraz tömegre vonatkoztatott százalék eltérő nevezőt használ.
+Élelmiszerlánc/Food supply chain|A gabona útja a malomtól a pékségig|A nyersanyag egymásra épülő feldolgozási és szállítási állomásokon halad át.|Egymást követő veszteségek után a megmaradó hányadok szorzata adja a végső kihozatalt.
+#Mezőgazdaság
+Talajszövet/Soil texture|Homokos part és agyagos föld|A szemcseméretek aránya meghatározza a víz útjának egy részét.|A homok, iszap és agyag aránya önmagában nem írja le a rögök szerkezetét.
+Humusz/Humus|Sötét felső talajréteg|Az átalakult szerves anyag részt vesz a víz és az ionok megkötésében.|A szerves szén mennyisége készlet, a lebomlás sebessége áramlási adat.
+Gyökérszőr/Root hair|A gyökér finom felszíne|A sejtek nyúlványai növelik a talajjal érintkező felületet.|A felvételt a gyökér körüli víz és az oldott ionok utánpótlása is korlátozza.
+Farész/Xylem|Egy magas fa vízoszlopa|A levelek párologtatása húzóhatást közvetít a vízben.|A vízmolekulák kohéziója fenntartja az oszlopot, gázbuborék megszakíthatja.
+Háncsrész/Phloem|Édes gyümölcs az ágon|A levelekből származó cukrok a növekedő vagy raktározó részekhez jutnak.|Nyomáskülönbség hajtja az oldat tömegáramlását a forrástól a nyelőig.
+Gázcserenyílás/Stoma|Apró rések a levél fonákján|A zárósejtek alakváltozása módosítja a szén-dioxid bejutását és a vízvesztést.|A nyílás tágassága a gázcsere egyik ellenállását szabályozza. A levegő határrétege is számít.
+Párologtatás/Transpiration|Hűvösebb lombkorona|A víz elpárologtatása energiát von el a levélből.|A levél és a levegő közötti gőznyomáskülönbség változtatja a párolgási igényt.
+Beporzás/Pollination|Virágpor egy méh testén|A pollen a bibére juthat, amikor a rovar virágról virágra jár.|A megporzás és a megtermékenyítés külön esemény. Kompatibilitás is szükséges.
+Magnyugalom/Seed dormancy|A talajban várakozó mag|A csírázás kedvező külső körülmények között is késhet.|A maghéj fizikai gátja és az embrió élettani nyugalma különböző mechanizmus.
+Fényperiódus/Photoperiod|Évszakhoz igazodó virágzás|Egyes növények nappalok és éjszakák hosszával időzítik fejlődésüket.|Sok rövidnappalos fajnál a megszakítás nélküli sötét időtartam a döntő jel.
+Vetésforgó/Crop rotation|Más növény ugyanazon a táblán|Az egymást váltó fajok eltérő mélységből és arányban használnak tápanyagokat.|A mérlegben a terméssel kivitt és a maradványokkal visszajutó elemeket külön kell számolni.
+Terasszint/Terrace|Lépcsős hegyoldal|A rövidebb lejtőszakaszokon mérséklődhet a víz felszíni gyorsulása.|A hordalék visszatartása és a víz elvezetése együtt alakítja az eróziós mérleget.
+Talajtakarás/Mulch|Levelek alatt nedves föld|A takaró mérsékli a talajfelszínt érő sugárzást és a légmozgást.|A párolgás mellett a csapadék felfogása is változik. A nettó hatás anyagfüggő.
+Öntözési vízigény/Irrigation demand|Csapadék és lombpárolgás|A növény és a talaj együtt ad vizet a levegőnek.|A nettó igény becslése levonja a hasznos csapadékot és a rendelkezésre álló talajvízkészlet változását.
+Szikesedés/Salinization|Fehér foltok az öntözött földön|A víz elpárologhat, miközben az oldott ionok a gyökérzónában maradnak.|A sók felhalmozódását a beviteli és kimosódási anyagáram különbsége mutatja.
+Lombfelületi index/Leaf area index|Egymást árnyékoló levelek|A levélfelület több rétegben is lefedheti ugyanazt a talajdarabot.|A széles levelek egyoldali területének és a talajterületnek a hányadosa egynél nagyobb lehet.
+Terméshozam/Crop yield|Két eltérő méretű parcella|A betakarított tömeget területegységre vetítve hasonlíthatjuk össze.|A nedvességtartalom eltérése torzíthat. A szárazanyaghozam közös alapot ad.
+Betakarítási index/Harvest index|Szalma és gabonaszem|A növény tömegének csak egy része a gazdaságilag értékes termés.|Gabona esetében gyakori mutató a szem száraz tömege osztva a teljes föld feletti száraz tömeggel.
+Szelekció/Selection|Nagyobb szemű kalászok a következő nemzedékben|Az öröklődő jellemzők gyakorisága a szaporodási siker eltérésével változhat.|A megfigyelt tulajdonság környezeti összetevője nem öröklődik automatikusan.
+#Lakóhely
+Tájolás/Orientation|Ugyanaz az ablak két homlokzaton|A napsugarak beesési szöge befolyásolja a közvetlen besugárzást.|A felületre merőleges iránytól mért szög koszinusza adja a vetületi tényezőt.
+Árnyékvetés/Shading|Hosszú téli árnyék|Alacsonyan járó Nap mellett a függőleges tárgy árnyéka hosszabb.|Vízszintes talajon az árnyékhossz a magasság és a napmagasság tangensének hányadosa.
+Belső udvar/Courtyard|Fény az épülettömb közepén|Az udvar új homlokzatokat nyit a belső helyiségek felé.|A falmagasság és az udvarszélesség aránya korlátozza az égbolt látható hányadát.
+Hőhíd/Thermal bridge|Hidegebb sáv az ablak körül|Egy jobban vezető szerkezeti útvonalon több hő távozhat.|A kétdimenziós hőáramot az egydimenziós rétegmodell helyileg alulbecsülheti.
+Páradiffúzió/Vapour diffusion|Nedvesség útja egy falban|A vízgőz a pórusokon át is vándorolhat nyomáskülönbség hatására.|A levegő szivárgásával szállított pára más folyamat, mint az anyagon át zajló diffúzió.
+Légcsere/Air change|Egy terem levegőjének cserélődése|Azonos térfogatáram kisebb helyiségben nagyobb óránkénti légcserét jelent.|Jól kevert térben egy térfogatnyi friss levegő után az eredeti jelzőanyag körülbelül 37 százaléka marad.
+Kéményhatás/Stack effect|Magas lépcsőház függőleges légmozgása|A belső és külső levegő sűrűségkülönbsége nyomáseltérést hoz létre.|Az előjel a semleges nyomási szint két oldalán eltérhet.
+Szélárnyék/Wind shadow|Csendesebb zug a ház mögött|Az épület eltéríti a légáramot, és kisebb átlagsebességű zóna képződhet.|A kis átlagsebesség mellett erős helyi ingadozás is jelen lehet.
+Hőtároló tömeg/Thermal mass|Vastag falú ház délután|A fal felmelegítése energiát köt le, így később tetőzhet a belső hőmérséklet.|A napi ciklusban csak a hő behatolási mélységével összemérhető réteg vesz részt hatékonyan.
+Hangszigetelés/Sound insulation|Beszéd a szomszéd helyiségben|A válaszfal visszaveri, elnyeli és továbbítja a hangenergia különböző részeit.|A kerülő utakon terjedő rezgés ronthatja a teljes szerkezet eredő csillapítását.
+Utózengés/Reverberation|Taps egy üres csarnokban|A sokszor visszaverődő hang a forrás elhallgatása után is hallható.|A Sabine-közelítésben az utózengési idő a térfogattal nő, az egyenértékű elnyelési felülettel csökken.
+Természetes világítás/Daylighting|Világos ablakmélyedés, sötétebb hátsó fal|A szórt égboltfény közvetlenül és visszaverődve jut a szobába.|A nappali világítási tényező egyezményes égbolt alatt a belső és külső megvilágítás hányadosa.
+Felületi visszaverés/Albedo|Világos és sötét tető napsütésben|A nagyobb albedójú tető a rövidhullámú sugárzás nagyobb részét veri vissza.|Az albedó és a hosszúhullámú emisszió eltérő spektrális tulajdonság.
+Hősziget/Urban heat island|Melegebb éjszaka a városmagban|Az épített felületek tárolt hője este felszabadul, miközben kevés a párologtató növényzet.|A város és külterület hőmérséklet-különbsége a széllel, felhőzettel és mérési magassággal változik.
+Tetővíz/Roof runoff|Eső az ereszcsatornában|A tetőről összegyűlő víz mennyisége a vízszintes vetülethez kapcsolódik.|Egy milliméter függőleges eső négyzetméterenként egy liter vizet ad veszteség nélkül.
+Térkihasználás/Space efficiency|Közlekedő egy kis házban|A falak és átjárók a befoglaló alapterület egy részét elfoglalják.|Az összehasonlításhoz egységesen kell meghatározni a nettó és bruttó terület határát.
+Kompaktság/Compactness|Két azonos térfogatú épülettest|A tagolt épületnek nagyobb külső felülete lehet, így több helyen cserél hőt.|Hasonló testeknél az A/V arány a lineáris méret növelésével csökken.
+Moduláris tér/Modular space|Áthelyezhető válaszfalak|Az ismétlődő méretrács megkönnyíti az elemek összeillesztését.|A névleges modul és a tényleges elemméret között az illesztési hézag teremt kapcsolatot.
+Életciklus/Life cycle|Felújítás vagy új épület|Az anyaggyártás, használat és bontás külön időpontokban okoz terhelést.|Azonos hasznos területre és szolgálati időre vetítve válik értelmezhetővé az összevetés.
+#Közegészségügy
+Alapsokaság/Population|Lakónegyedek felmérése|Az eredmény arra a csoportra vonatkozhat, amelyet a mintavétel ténylegesen lefed.|A célcsoport és a mintavételi keret eltérése lefedettségi hibát okoz.
+Mintavétel/Sampling|Minden tizedik ház megkeresése|Kisebb csoportból következtetünk az egészre.|Rendszeres mintánál a házak ismétlődő elrendezése egybeeshet a kiválasztás periódusával.
+Válaszhiány/Nonresponse|Üresen visszaérkező kérdőívek|Ha egy csoport ritkábban válaszol, alulreprezentálttá válhat.|A válaszarány nagysága önmagában nem méri a torzítást. A hiány oka is számít.
+Medián/Median|Várakozási idők a könyvtárban|A sorba rendezett értékek közepe kevésbé érzékeny egyetlen szélsőségre.|Páros elemszámnál a két középső megfigyelés számtani közepét szokás venni.
+Szóródás/Variability|Azonos átlagú, eltérő sorok|Egyetlen középérték elfedheti a nagyon rövid és hosszú várakozásokat.|Az interkvartilis terjedelem a harmadik és az első kvartilis különbsége.
+Időarányos ráta/Person-time rate|Eltérő ideig követett lakók|Az egyes személyek megfigyelt időszakai összeadhatók.|Az eseményszám és az összes megfigyelési idő hányadosa időegységre vonatkozik, nem egyszerű százalék.
+Keresztmetszet/Cross section|Egyetlen napi állapotfelmérés|A pillanatfelvétel egyszerre mutatja a már korábban és az újonnan kialakult állapotokat.|Az időbeli sorrend többnyire nem dönthető el egyetlen mérési időpont alapján.
+Kohorsz/Cohort|Azonos évben iskolát kezdők követése|Ugyanannak a csoportnak a változását ismételt megfigyelések mutatják.|A követésből kiesők eltérő összetétele módosíthatja az eredményt.
+Standardizálás/Standardization|Különböző korösszetételű városok|A csoportonkénti arányokat közös népességszerkezettel súlyozzuk.|A standardizált érték függ a választott referenciaeloszlástól.
+Zavaró tényező/Confounding|Parkhasználat és nyári meleg|A napsütés egyszerre növelheti a látogatók és a hidegital-vásárlások számát.|A közös ok miatt a két megfigyelés kapcsolata nem azonos a közvetlen hatással.
+Ökológiai tévkövetkeztetés/Ecological fallacy|Kerületi átlagból egyéni következtetés|Egy városrész tulajdonsága nem rendelhető hozzá minden lakóhoz.|Az egyéni és csoportszintű összefüggés akár ellenkező előjelű lehet.
+Bizonytalansági intervallum/Confidence interval|Két eltérő méretű kérdőíves minta|A nagyobb véletlen minta azonos feltételek mellett pontosabb becslést adhat.|A gyakorisági lefedettség az ismételt mintavételi eljárás tulajdonsága.
+Szezonális minta/Seasonality|Évről évre ismétlődő havi csúcs|A visszatérő naptári hatásokat érdemes különválasztani a tartós változástól.|Azonos hónapok összevetése mérsékli a szezonalitást, de az eltérő munkanapszám megmaradhat.
+Mozgóátlag/Moving average|Zajos napi jelentések|A szomszédos napok átlagolása tompítja az ingadozásokat.|A visszatekintő ablak késlelteti a fordulópontok láthatóvá válását.
+Adatvédelem/Data privacy|Ritka válaszkombináció egy kis faluban|A név elhagyása után több jellemző együtt felismerhetővé tehet valakit.|Az összevont táblák részösszegei közvetve elárulhatják egy elrejtett cella értékét.
+Hozzáférhetőség/Accessibility|Két azonos távolságra lévő közkert|Egy folyó vagy vasútvonal jelentősen megnyújthatja az útvonalat.|Az úthálózati menetidő és a légvonalban mért távolság eltérő hozzáférési mutató.
+Méltányosság/Equity|Könyvtárak eltérő helyi igények mellett|A lakosságarányos elosztás nem veszi figyelembe az összes hozzáférési akadályt.|A szükséglet súlyozása értékválasztás. A súlyokat nyilvánossá kell tenni az értelmezéshez.
+Jelentési késés/Reporting delay|Utólag kiegészülő heti adatsor|A legfrissebb oszlop kisebbnek látszhat, ha késnek a beérkezések.|A történés dátuma és a nyilvántartás ideje két külön időtengely.
+Hatásértékelés/Impact evaluation|Új sétány megnyitása előtti és utáni forgalom|A változás egy részét más városi események is kiválthatták.|Összehasonlító körzetnél a különbségek különbsége módszer párhuzamos előzetes trendeket feltételez.
+#Anyagtudomány
+Kristályrács/Crystal lattice|Szabályos sókristály|A részecskék ismétlődő rendje meghatározza a lehetséges kristálylapokat.|A rács geometriai pontjait és a hozzájuk rendelt atomcsoportot külön írjuk le.
+Amorf szerkezet/Amorphous structure|Ablaküveg a fényben|Az üvegben a közeli atomok rendezettek lehetnek hosszú távú periodicitás nélkül.|Az üveges átmenet hőmérsékleti tartománya függ a vizsgálat időskálájától.
+Szemcsehatár/Grain boundary|Csiszolt fém mozaikja|Eltérő tájolású kristályok találkozásánál megszakad a periodikus rend.|A határfelületek akadályozhatják a képlékeny alakváltozást hordozó hibák mozgását.
+Rácshiba/Lattice defect|Hiányzó atomhely|A szomszédos atom az üres helyre ugorhat, ez anyagvándorlást tesz lehetővé.|Egyensúlyban az üres rácshelyek aránya jellemzően nő a hőmérséklettel.
+Diszlokáció/Dislocation|Elcsúszó kristálysíkok|Egy vonalszerű hiba elmozdulása során a kötések helyileg rendeződnek át.|A teljes sík egyszerre történő elcsúsztatása jóval nagyobb ideális nyírófeszültséget igényelne.
+Rugalmasság/Elasticity|Visszaegyenesedő vonalzó|A terhelés megszűntekor a rugalmas alakváltozás visszafordul.|A lineáris és a rugalmas viselkedés nem szinonima. Nemlineáris visszatérés is létezik.
+Képlékenység/Plasticity|Megmaradó hajlat a fólián|A terhelés után az anyag belső szerkezete részben átrendezve marad.|Tehermentesítéskor a teljes alakváltozásból csak a rugalmas rész tűnik el azonnal.
+Young-modulus/Young modulus|Két azonos méretű pálca nyúlása|A merevebb anyag azonos feszültségnél kisebb relatív nyúlást mutat.|Lineáris tartományban E = σ/ε. Az anyag modulusa és a test merevsége külön fogalom.
+Keménység/Hardness|Karcolás két ásvány felületén|A keményebb ásvány karcolhatja a puhábbat.|A Mohs-skála sorrendi. Az egymást követő fokozatok közötti különbség nem állandó.
+Szívósság/Toughness|Hajló és hirtelen törő próbatest|A törésig elnyelt energia az erő és az alakváltozás együttesétől függ.|Húzóvizsgálatban a feszültség–nyúlás görbe alatti terület térfogategységre jutó munkát ad.
+Ridegség/Brittleness|Törött porcelán pereme|A repedés kevés maradó alakváltozással terjedhet tovább.|A törést a kezdeti hibák mérete és a helyi feszültségtér is befolyásolja.
+Kúszás/Creep|Tartósan terhelt műanyag polc|Változatlan terhelés mellett is tovább nőhet a lehajlás.|A jelenség idő- és hőmérsékletfüggő. Rövid mérésből a hosszú távú nyúlás bizonytalan.
+Fáradás/Fatigue|Ismétlődő terhelési ciklusok|Kis repedések sok ciklus alatt fokozatosan növekedhetnek.|Az élettartamot a feszültségingadozás és a középfeszültség egyaránt alakítja.
+Porozitás/Porosity|Habkő könnyű darabja|Az üregek csökkentik az azonos külső térfogatra jutó tömeget.|A teljes pórustérfogat és a kívülről elérhető nyitott pórustérfogat eltérhet.
+Anizotrópia/Anisotropy|Faanyag szálirányban és keresztben|A rostok miatt a merevség a terhelés irányával változik.|Egyetlen rugalmassági állandó ilyenkor nem ír le minden irányt.
+Kompozit/Composite|Rostok egy összefüggő mátrixban|A mátrix átadja a terhelés egy részét az erősítő szálaknak.|Azonos nyúlású párhuzamos összetevőknél a modulus térfogataránnyal súlyozható.
+Polimer/Polymer|Hosszú láncok egy fóliában|Az ismétlődő egységekből álló láncok mozgása alakítja a makroszkopikus viselkedést.|A lánchosszak eloszlása miatt többféle átlagos moláris tömeg használható.
+Kerámia/Ceramic|Égetett agyagedény|Az ásványi részecskék között hő hatására tartós kapcsolatok jöhetnek létre.|A megmaradó pórusok befolyásolják a vízfelvételt és a mechanikai tulajdonságokat.
+Határfelületi tapadás/Adhesion|Vízcsepp üvegen és viaszon|Az anyagpárok eltérő kölcsönhatása más érintkezési szöget eredményez.|Az ideális egyensúlyi szög sima, homogén felületet feltételez. Az érdesség eltérést okozhat.
+#Fémek
+Fémes kötés/Metallic bonding|Fényes rézlemez|Az elektronok egy része a kristály sok atomjára kiterjedő állapotokban mozog.|Az elektromos vezetést a betöltött és elérhető elektronállapotok együtt határozzák meg.
+Ötvözet/Alloy|Sárgaréz kilincs|A rézhez adott cink megváltoztatja a színt és az alakíthatóságot.|Az összetétel mellett a kialakult fázisok aránya is számít.
+Szilárd oldat/Solid solution|Eltérő atomok közös rácsban|Az oldott atomok elfoglalhatnak eredeti rácshelyeket vagy köztes helyeket.|A helyettesítés és a rácsközi beépülés eltérően torzítja a környezetet.
+Réz/Copper|Vöröses vezetőszál|A kis fajlagos ellenállás mérsékli a vezetékben eloszló elektromos teljesítményt adott áramnál.|A vezetőképességet a szennyezők és a rács hőmozgása is befolyásolja.
+Bronz/Bronze|Öntött harang|A hagyományos ónbronz réz és ón ötvözete. Rezgéskor az alak és az anyag együtt szabja a hangot.|Azonos anyagú harangok eltérő falvastagsága más sajátfrekvenciákat eredményez.
+Vas/Iron|Mágneshez tapadó szeg|A mágneses tartományok egy részének rendeződése eredő mágnesezettséget hoz létre.|A ferromágneses rend a Curie-hőmérséklet felett megszűnik.
+Acél/Steel|Acélgerenda keresztmetszete|A vas és szén alapú anyagok tulajdonságait a szén eloszlása is módosítja.|Azonos névleges összetételnél különböző mikroszerkezetek alakulhatnak ki.
+Öntöttvas/Cast iron|Régi gépállvány|Sok öntöttvasban a szén egy része grafitként jelenik meg.|A lemezes és gömbös grafit eltérő helyi feszültségeloszlást okoz.
+Alumínium/Aluminium|Könnyű ablakprofil|Azonos térfogat mellett kisebb tömeget ad, mint az acél.|Azonos teherbírás összevetéséhez a keresztmetszetet és a rugalmassági modulust is figyelembe kell venni.
+Cink/Zinc|Horganyzott eresz|A bevonat elválasztja a vasat környezetétől, és bizonyos körülmények között előbb oxidálódik.|Az elektrokémiai védelemhez vezető kapcsolat és ionvezető közeg szükséges.
+Ón/Tin|Vékony réteg az acéllemezen|A folytonos ónréteg fizikai határként működik.|A bevonat sérülése után az eltérő fémek közötti potenciálkülönbség szerepet kaphat.
+Ezüst/Silver|Sötétedő evőeszköz|Kéntartalmú környezeti vegyületek hatására sötét ezüst-szulfid képződhet.|A felületi film optikai hatása már kis anyagmennyiségnél is látható.
+Arany/Gold|Vékony aranyfüst|A nagy alakíthatóság miatt rendkívül vékony összefüggő réteg készíthető.|Adott tömegnél a fedhető felület fordítottan arányos az átlagos vastagsággal.
+Titán/Titanium|Könnyű, szilárd szerkezeti elem|A titánötvözetek egy része nagy szilárdságot kínál a sűrűségéhez képest.|A fajlagos szilárdság a választott szilárdsági mutató és a sűrűség hányadosa.
+Korrózió/Corrosion|Rozsdafolt az udvari padon|A vas felületén víz és oxigén jelenlétében elektrokémiai folyamatok indulhatnak.|A vas oldódása és az oxigén redukciója térben elkülönült helyeken is történhet.
+Passziválódás/Passivation|Vékony védőréteg a fémen|A tömör, tapadó oxidréteg lassíthatja a további anyagátalakulást.|A védelem a környezettől függ. A porózus rozsda nem ad azonos záróhatást.
+Patina/Patina|Zöldes kupola a város felett|A réz hosszú idő alatt a levegő és csapadék összetevőivel reagál.|A patina többféle vegyület keveréke lehet, így a szín nem egyértelmű kémiai azonosító.
+Átkristályosodás/Recrystallization|Hidegen alakított lemez belső rendje|Új, kisebb hibasűrűségű szemcsék válthatják fel a deformált tartományokat.|A hajtóerő egy része a képlékeny alakítás során tárolt energia.
+Fémkörforgás/Metal recycling|Vegyes hulladékból másodlagos nyersanyag|Az ötvözők szétválasztása meghatározza a visszanyert anyag lehetséges felhasználását.|A visszagyűjtési arány és a feldolgozási kihozatal szorzata adja az egyszerűsített anyagvisszanyerést.
+#Mechanika
+Tehetetlenség/Inertia|Elindul a villamos|Az utas teste megtartaná korábbi sebességét, miközben a padló előrelép alatta.|Inerciarendszerben nulla eredő erő mellett a sebességvektor állandó.
+Gyorsulás/Acceleration|Kanyarodó kerékpár|Az irány változása akkor is gyorsulást jelent, ha a sebesség nagysága állandó.|Egyenletes körmozgásban a gyorsulás a középpont felé mutat, nagysága v²/r.
+Lendület/Momentum|Két eltérő tömegű guruló labda|Azonos sebességnél a nehezebb test lendülete nagyobb.|A p = mv vektormennyiség. Zárt rendszerben az összes lendület megmarad.
+Erőlökés/Impulse|Labda elkapása hátrahúzott kézzel|Hosszabb idő alatt ugyanaz a lendületváltozás kisebb átlagos eredő erőt kíván.|Az erő idő szerinti integrálja a lendület megváltozása.
+Tömegközéppont/Centre of mass|Aszimmetrikus függődísz|A tömegek helyzetét nagyságukkal súlyozva kapjuk a közös középpontot.|Egyenletes gravitációs térben a tömegközéppont és a súlypont egybeesik.
+Tapadási súrlódás/Static friction|Lejtőn nyugvó könyv|A tapadási erő a csúszás megindulását akadályozza, nagysága alkalmazkodik.|Az egyszerű modellben F ≤ μN. A határérték csak megcsúszás előtt szükséges.
+Gördülés/Rolling|A kerék alján egy festékfolt|Csúszás nélkül a talajjal érintkező pont pillanatnyilag áll a talajhoz képest.|A középpont sebessége v = ωr. A felső pont sebessége ekkor 2v.
+Perdület/Angular momentum|Forgó korcsolyázó behúzza a karját|A tömeg közelebb kerül a tengelyhez, a forgás felgyorsul.|Elhanyagolható külső nyomaték és rögzített főtengely esetén Iω állandó.
+Tehetetlenségi nyomaték/Moment of inertia|Karika és tömör tárcsa|A tengelytől távoli tömeg erősebben fékezi a szöggyorsulást.|Ponttömegeknél I = Σmr². A választott tengely a definíció része.
+Inga/Pendulum|Óra egyenletes lengése|Hosszabb fonál mellett egy teljes lengés tovább tart.|Kis kitérésű matematikai ingára T ≈ 2π√(L/g). Nagy amplitúdónál a periódus nő.
+Rezonancia/Resonance|Jó ütemben hajtott hinta|A megfelelő fázisú ismételt gerjesztés ciklusonként energiát ad át.|A csillapítás korlátozza az amplitúdót, és módosíthatja a maximum helyét.
+Stabilitás/Stability|Golyó egy tál alján|Kis kitérés után a lejtő visszafelé gyorsítja a golyót.|Konzervatív rendszerben a helyzeti energia szigorú helyi minimuma stabil egyensúlyt jelezhet.
+Rugalmatlan ütközés/Inelastic collision|Összekapcsolódó modellkocsik|A két kocsi közös sebességgel halad tovább. A mozgási energia egy része belső energiává válik.|Külső erőlökés nélkül a végsebesség a kezdeti sebességek tömeggel súlyozott átlaga.
+#Gépek
+Forgattyú/Crank|Körbe járó pedál|A tengelytől távoli pedálra ható érintőirányú erő forgatónyomatékot hoz létre.|Egy fordulat munkáját a nyomaték szög szerinti integrálja adja.
+Hajtórúd/Connecting rod|Mozdony kereke és dugattyúja|A hajtórúd egyenes vonalú mozgást kapcsol össze a forgattyú körmozgásával.|Véges rúdhossznál a dugattyú helyzete nem pontosan szinuszos függvény.
+Bütyök/Cam|Automata zenélő figura|A forgó tárcsa változó profilja megemeli és visszaengedi a követőt.|A profil meredeksége és a fordulatszám együtt határozza meg az emelés sebességét.
+Lendkerék/Flywheel|Egyenetlen hajtású varrógép|A gyorsabb szakaszban felvett forgási energia áthidalja a hajtás gyengébb részét.|A tárolt forgási energia Iω²/2. A kerék a cikluson belüli ingadozást simítja.
+Szíjhajtás/Belt drive|Két távoli tárcsa|A mozgó szíj az egyik tárcsa pereméről a másikra viszi a mozgást.|Csúszás nélkül a két kerületi sebesség azonos. Nyitott szíjnál az irány egyezik.
+Lánchajtás/Chain drive|Kerékpár lánckerekei|Egy láncszem meghatározott osztással lépteti tovább a fogakat.|Az átlagos szögsebességek arányát a fogszámok szabják meg, a pillanatnyi érték ingadozhat.
+Fogasléc/Rack and pinion|A forgó gomb eltol egy sínt|A fogaskerék osztóköri mozgása egyenes vonalú eltolássá válik.|Egy fordulat ideális eltolása az osztókör kerülete, 2πr.
+Csavarmenet/Screw thread|Lassan mozduló préslap|A csavar forgatása tengelyirányú elmozdulást eredményez.|Több bekezdésnél az egy fordulatra jutó előtolás a menetosztás és a bekezdésszám szorzata.
+Gördülőcsapágy/Rolling bearing|Golyók két gyűrű között|A gördülőelemek közvetítik a terhelést az egymáshoz képest forgó részek között.|A veszteséghez rugalmas alakváltozás és helyi csúszás is hozzájárul.
+Differenciálmű/Differential|Kanyarban a külső kerék hosszabb utat tesz meg|A két hajtott kerék eltérő fordulatszámmal mozoghat.|Szimmetrikus nyitott differenciálműnél a két kimeneti szögsebesség átlaga a hordozó szögsebessége.
+Szabályozó/Governor|Gőzgép forgó golyói|Nagyobb fordulatszámnál megváltozik a golyók helyzete és a bevezetett teljesítmény.|Negatív visszacsatolás esetén a változás az eredeti eltérés csökkentésének irányába hat.
+#Építészet
+Teherút/Load path|Tetőtől a talajig|A tető terhe gerendákra, falakra és alapokra adódik át.|Az egyensúlyt minden kiválasztott szerkezetrészre külön is teljesíteni kell.
+Boltozati ív/Arch|Kőhíd a patak fölött|Az ív kövei nyomóerőket közvetítenek a támaszokhoz.|Falazatnál a nyomásvonal helyzete befolyásolja, hol nyílhatnak meg a hézagok.
+Zárókő/Keystone|Ék alakú elem az ív koronáján|A kő a két szomszédos elem között zárja a sort.|A teherbírást a teljes ív geometriája és megtámasztása együtt adja.
+Donga/Barrel vault|Folyosó félhengeres mennyezete|A sorban folytatódó ívek oldalirányú reakciót is átadnak a falaknak.|A kétdimenziós ívmodell a hosszanti véghatásoktól távol hasznos közelítés.
+Keresztboltozat/Groin vault|Két donga merőleges találkozása|A metszésvonalak mentén élek jelennek meg, a támaszok a sarkok felé összpontosulnak.|A valós erőeloszlást a falazat kötése és a peremfeltételek is módosítják.
+Kupola/Dome|Kör alaprajzú csarnok|A görbült héj az ívek mentén és gyűrűirányban is visel erőket.|A gyűrűirányú erő előjele a kupola meredekségével változhat.
+Támpillér/Buttress|Templomfal külső vastagítása|Az oldalirányú erők felvételében a kinyúló tömeg és szélesebb alap is részt vesz.|A billentő és visszatérítő nyomatékot azonos pontra kell vonatkoztatni.
+Gerendahajlítás/Beam bending|Polc a könyvek alatt|A lehajló gerenda egyik oldala rövidül, a másik nyúlik.|Kis alakváltozású tiszta hajlításban a semleges tengely mentén a hosszváltozás nulla.
+Konzol/Cantilever|Falból kiálló erkély|A befogás a függőleges reakció mellett nyomatékot is közvetít.|Ideális végponti erőnél a befogási nyomaték nagysága FL.
+Rácsos tartó/Truss|Háromszögek a híd oldalán|A háromszögek csuklós kapcsolatok mellett is alakálló egységet képezhetnek.|Csomóponti terhelésű ideális rudakban tengelyirányú erőkkel számolunk.
+Kihajlás/Buckling|Karcsú oszlop oldalirányú kitérése|A nyomott elem stabilitása a hossz növekedésével csökkenhet.|Euler ideális modelljében a kritikus erő az effektív hossz négyzetével fordítottan arányos.
+Függőkábel/Catenary|Belógó lánc két pont között|A hajlékony lánc a saját súlyát húzóerőként vezeti el.|Egyenletes vonalmenti önsúlynál láncgörbe, vízszintes vetületre egyenletes terhelésnél parabola adódik.
+Héjszerkezet/Shell structure|Vékony ívelt csarnoktető|A görbület a felület síkjában futó erőkkel is lehetővé teszi a teherhordást.|A szélek és nyílások közelében helyi hajlítás léphet fel.
+Dilatációs hézag/Expansion joint|Két hídszakasz találkozása|A különálló részek hőmozgása relatív eltolódásként jelenhet meg.|A szabad hosszváltozás az eredeti hosszal és a hőmérséklet-változással arányos kis tartományban.
+Alaprajz/Floor plan|Épület vízszintes metszete|A helyiségek kapcsolata egyetlen síkban áttekinthető.|A metszősík magassága dönti el, mely nyílásokat metszi a rajz.
+Homlokzat/Elevation|Épület szemből nézve|A párhuzamos vetítés megőrzi a képsíkkal párhuzamos méretarányokat.|A vetítési irányba eső mélységinformáció külön metszetet igényel.
+Perspektíva/Perspective|Összefutó utcaszélek|A távolabbi azonos méretű tárgy kisebb látószöget tölt ki.|Centrális vetítésnél a képsíkkal nem párhuzamos egyenesnyaláb közös iránypontot kaphat.
+Méretarány/Scale|Makett a város asztalán|A hosszakat közös arányban kicsinyítjük.|1:100 léptéknél a terület aránya 1:10 000, a térfogaté 1:1 000 000.
+Adaptív újrahasználat/Adaptive reuse|Raktárból könyvtár|A régi váz megtartása mellett új térkapcsolatok és funkciók jönnek létre.|A megtartott anyag előnyeit az átalakítás teljes életciklusával együtt érdemes mérlegelni.
+#Textil
+Pamut/Cotton|Puha szálak a mag körül|A pamutszál növényi eredetű, fő szerkezeti anyaga cellulóz.|A szálhossz eloszlása befolyásolja a fonal egyenletességét.
+Len/Flax|Rostkötegek a szárban|A len hosszanti háncsrostjai adják a textilipari alapanyagot.|A technikai rostköteg több elemi rostot tartalmazhat, ezért a mért finomság a szétválasztástól függ.
+Gyapjú/Wool|Hullámos állati szál|A göndör szerkezet levegőt tarthat a szálak között.|A hőellenállás jelentős része a bezárt levegő és az anyagvastagság hatása.
+Selyem/Silk|Hosszú szál a gubón|A folytonos fehérjeszálból kevés végződéssel készülhet sima fonal.|A fényességhez a felületi simaság és a keresztmetszet is hozzájárul.
+Visszaalakított cellulóz/Regenerated cellulose|Viszkózszál egy kelmében|A növényi cellulózból új szálformát hoznak létre.|A nyersanyag eredete és a szál kialakításának módja két külön osztályozási szempont.
+Szintetikus szál/Synthetic fibre|Poliészter ruhacímke|A szál anyaga mesterségesen felépített hosszú molekulaláncokból áll.|A láncok orientációja befolyásolja a hosszirányú mechanikai választ.
+Fonás/Spinning|Rövid rostokból hosszú fonal|A sodrat a rostokat egymáshoz szorítja, a súrlódás segíti az erőátadást.|A sodrat növelésével a rostok tengelyirányú vetülete csökken, így a szilárdság nem nő korlátlanul.
+Fonalfinomság/Yarn count|Azonos hosszúságú motringok mérlegen|A hosszra jutó tömeg összehasonlíthatóvá teszi a különböző fonalakat.|A tex egység ezer méter fonal grammokban mért tömegének felel meg.
+Cérnázás/Plying|Két fonal egy sodratban|Az összesodort ágak együtt viselik a terhelést.|A végső hossz a sodrás miatti rövidüléstől is függ.
+Láncfonal/Warp|Feszes hosszanti szálak a szövőszéken|A láncfonalak közötti nyíláson halad át a keresztirányú fonal.|A szélességre jutó láncfonalszám külön mérhető a vetéssűrűségtől.
+Vetülék/Weft|Keresztben haladó szál|Az egymást követő vetések rögzítik a szövet keresztirányú kapcsolatát.|A kereszteződések miatt a fonal tényleges hossza nagyobb lehet a kész szélességnél.
+Vászonkötés/Plain weave|Sakktábla a nagyító alatt|A vetülék felváltva halad a láncfonalak fölött és alatt.|A kétirányú alapismétlődés két lánc- és két vetülékfonal.
+Sávolykötés/Twill|Farmer átlós bordái|Az összekötési helyek minden következő sorban eltolódnak.|A borda tényleges szögét az eltolás mellett a két fonalrendszer sűrűsége alakítja.
+Szaténkötés/Satin weave|Sima, fényes kelme|A ritkábban elhelyezett kötési pontok között hosszabb fonalszakaszok látszanak.|A hosszabb lebegés simább optikai felületet, egyben nagyobb beakadási lehetőséget adhat.
+Kötött kelme/Knitted fabric|Rugalmas pulóverujj|Az egymásba kapcsolódó hurkok nyújtáskor alakot változtatnak.|A kelme nyúlása részben geometriai, így meghaladhatja a fonal saját rugalmas nyúlását.
+Nemez/Felt|Összekapaszkodó gyapjúrostok|A rostok szövés nélkül is összefüggő réteget alkothatnak.|A gyapjú pikkelyes felszíne miatt a súrlódás irányfüggő lehet.
+Jacquard-vezérlés/Jacquard control|Lyukkártyák és ismétlődő minta|A tárolt mintázat meghatározza, mely láncfonalak emelkedjenek ki.|Egy kártyasor diszkrét döntéseket kódol. A sorrend a minta része.
+Festékmegkötés/Dye affinity|Két szál ugyanabban a színben|Az eltérő anyagfelületek különböző mértékben kötik meg ugyanazt a színezéket.|A felvett mennyiség és a későbbi színtartósság külön mérendő.
+Zsugorodás/Shrinkage|Mosás után rövidebb ing|A fonalak korábbi feszültsége oldódhat, és a hurokgeometria is változhat.|A százalékos hosszcsökkenés alapja az eredeti méret. A két irány eltérhet.
+#Matematika
+Arányosság/Proportionality|Azonos árú füzetek|Kétszer annyi füzetért kétszer annyit fizetünk, ha nincs alapdíj.|Egyenes arányosságnál y/x állandó és a grafikon átmegy az origón.
+Fordított arány/Inverse proportion|Azonos út különböző sebességgel|A kétszeres sebesség fele utazási időt eredményez.|Pozitív sebesség mellett vt = s állandó, a grafikon hiperbola.
+Százalékpont/Percentage point|A részarány 20-ról 25 százalékra nő|Az eltérés öt százalékpont, az eredeti arány negyede.|A relatív változás nevezője a kiinduló érték, ezért nulláról nem számolható ilyen hányados.
+Prímszám/Prime number|Tizenhárom kő téglalapban|Csak egyetlen sorban vagy oszlopban rendezhetők hiány nélküli téglalapba.|Az egynél nagyobb természetes szám prím, ha pontosan két pozitív osztója van.
+Maradékos osztás/Modular arithmetic|Öt óra múlva a tizenkét órás számlapon|A teljes köröket elhagyva ugyanahhoz az álláshoz jutunk.|Két szám azonos maradékosztályú, ha különbségük osztható a modulussal.
+Koordináták/Coordinates|Ülőhely sor és oszlop szerint|A rendezett számpár mindkét irányban rögzíti a helyet.|A sorrend felcserélése derékszögű, azonos léptékű síkon az y = x egyenesre tükröz.
+Meredekség/Slope|Domboldal emelkedése|Az emelkedést a vízszintes távolsághoz viszonyítjuk.|Az m = Δy/Δx hányados függőleges egyenesnél nincs értelmezve.
+Hatványozás/Exponentiation|Ismételten félbehajtott papír|Ideális hajtásonként kétszeresére nő a rétegek száma.|N hajtás után 2ⁿ réteget kapnánk. A véges hajlékonyság gyakorlati korlát.
+Logaritmus/Logarithm|Hány duplázás ad 32-t egyből?|A logaritmus az ismeretlen kitevőt adja meg.|log₂32 = 5, mert 2⁵ = 32. Valós logaritmushoz pozitív argumentum kell.
+Valószínűség/Probability|Szabályos dobókocka páros oldalai|Hat egyformán esélyes eredményből három páros.|A kedvező esetek számlálása csak egyenlő elemi valószínűségeknél ad közvetlen hányadost.
+Súlyozott átlag/Weighted mean|Két különböző létszámú osztály közös átlaga|A nagyobb osztály átlaga több tanulót képvisel.|Az összeget a súlyok összegével osztjuk. Azonos súlyokra számtani közép adódik.
+#Fizika
+Vonatkoztatási rendszer/Reference frame|Könyv a vonat ülésén|A könyv nyugszik az utashoz képest, miközben mozog a peronhoz viszonyítva.|Kis sebességeknél a relatív sebességet a két sebesség vektori különbsége adja.
+Elmozdulás/Displacement|Körséta ugyanahhoz a kapuhoz|A megtett út pozitív, a kezdeti és véghelyzet különbsége nulla.|Az elmozdulás vektor, nagysága legfeljebb az út hossza.
+Szabadesés/Free fall|Egyszerre elengedett különböző tömegek|Légellenállás nélkül azonos gravitációs térben egyforma gyorsulással esnek.|Nyugalomból indulva, állandó g mellett az esési út gt²/2.
+Légellenállás/Air drag|Lapos és összegyűrt papírlap|Az alak és a homlokfelület megváltoztatja a közegellenállást.|Sok gyakorlati tartományban F ≈ ρCAv²/2, de a C tényező függhet a sebességtől.
+Nyomáshullám/Sound wave|Rezgő hangszóró előtt a levegő|Sűrűsödések és ritkulások terjednek, miközben a részecskék helyben rezegnek.|Gázban kis amplitúdónál a hang longitudinális mechanikai hullám.
+Doppler-hatás/Doppler effect|Elhaladó vonat kürtje|A közeledő forrás hullámfrontjai sűrűbben érkeznek a hallgatóhoz.|Álló megfigyelő és közeledő, hangnál lassabb forrás esetén f′ = fv/(v−u).
+Állóhullám/Standing wave|Rezgő húr mozdulatlan pontjai|Az ellenkező irányú hullámok összege rögzített csomópontokat hozhat létre.|Két rögzített vég között L = nλ/2, ahol n pozitív egész.
+Fénytörés/Refraction|Megtörtnek látszó kanál a vízben|Két közeg határán a fény terjedési sebessége és iránya változhat.|A normálistól mért szögekre n₁ sin α = n₂ sin β.
+Színszórás/Dispersion|Színes sáv a prizma mögött|A különböző hullámhosszakhoz eltérő törésmutató tartozhat.|A diszperziót az n(λ) függvény írja le. Az irányváltozás a prizma geometriájától is függ.
+Elhajlás/Diffraction|Rés mögött szétterülő hullám|A nyílás szélein túl is megjelenhet hullámenergia.|Egyetlen keskeny rés távoli minimumaira a sin θ = mλ, ahol a a résszélesség és m nem nulla egész.
+Polarizáció/Polarization|Elforduló polárszűrők|A második szűrő az első által kiválasztott rezgésirány vetületét engedi tovább.|Ideális lineáris szűrőnél I = I₀ cos²θ, ha a beeső fény már lineárisan polarizált.
+#Kémia
+Atom/Atom|Egy rézdarab legkisebb kémiai építőegysége|Az atommagot elektronfelhő veszi körül. Az elem azonosságát a protonok száma határozza meg.|Az elektronok eloszlását kvantumállapotokkal írjuk le, nem rögzített bolygópályákkal.
+Izotóp/Isotope|Ugyanaz az elem eltérő tömeggel|Az azonos protonszámú atommagokban eltérhet a neutronok száma.|A tömegszám a protonok és neutronok számának összege. Nem azonos az átlagos atomtömeggel.
+Ion/Ion|Töltéshordozók a sós vízben|Az elektronok és protonok számának eltérése nettó töltést eredményez.|Az oldat egészének elektromos semlegessége mellett az egyes részecskék töltöttek maradhatnak.
+Molekula/Molecule|Vízgőz különálló részecskéi|Egy vízmolekulában két hidrogénatom és egy oxigénatom kapcsolódik össze.|Az összegképlet az atomok számát rögzíti, a térbeli elrendezést általában nem.
+Periódusos rendszer/Periodic table|Hasonló tulajdonságú elemek oszlopai|A rendszám szerint rendezett elemek külső elektronszerkezetében ismétlődés jelenik meg.|Az azonos főcsoport tagjainak vegyértékelektron-száma gyakran egyezik, a hélium kivétel.
+Kovalens kötés/Covalent bond|Két hidrogénatom kapcsolata|A közös elektronpár mindkét atommag környezetében megtalálható.|Az egyensúlyi kötéstávolság körül a rendszer potenciális energiája minimumot mutat.
+Ionkristály/Ionic crystal|A konyhasó térbeli rendje|Ellentétes töltésű ionok vonzása stabilizálja a kristályrácsot.|A NaCl képlet az ionok számarányát adja a szilárd rácsban, nem elszigetelt molekulapárokat jelöl.
+Polaritás/Polarity|Hajlított vízmolekula|Az elektroneloszlás aszimmetriája miatt a molekula két oldala elektromosan különbözik.|A kötési dipólusok vektori összege adja a molekula eredő dipólusmomentumának egyszerű közelítését.
+Hidrogénkötés/Hydrogen bond|Szomszédos vízmolekulák vonzása|A részlegesen pozitív hidrogén és a szomszédos molekula oxigénje kölcsönhatásba lép.|Ez a molekulák közötti kapcsolat különbözik a vízmolekulán belüli O–H kötéstől.
+Anyagmennyiség/Amount of substance|Részecskék számlálása mérleggel|A mol egy rögzített számú meghatározott részecskét jelent.|Egy mol pontosan 6,02214076 × 10²³ elemi egységet tartalmaz. Meg kell jelölni, mit számlálunk.
+Moláris tömeg/Molar mass|Egyforma mólszámú eltérő anyagok|Azonos részecskeszámhoz különböző tömeg tartozhat.|M = m/n, ahol m a minta tömege és n az anyagmennyiség.
+Tömegtört/Mass fraction|Cukor aránya egy italban|Az összetevő tömegét az egész keverék tömegéhez viszonyítjuk.|Az összes összetevő tömegtörtjének összege egy, ha minden anyagot egyszer számoltunk.
+Keverék/Mixture|Homokszemek többféle ásványból|Az összetevők aránya változhat anélkül, hogy új vegyület jönne létre.|A keverék homogénnek tűnhet egy mérési skálán, és heterogénnek egy finomabbon.
+Fázis/Phase|Jég és folyékony víz együtt|Ugyanaz a kémiai anyag eltérő fizikai tulajdonságú részekben lehet jelen.|Egyetlen összetevő több egyensúlyi fázist alkothat. Az összetevők és fázisok száma nem azonos.
+Dinamikus egyensúly/Dynamic equilibrium|Folyadék és gőze zárt edényben|A két irányban időegységenként azonos mennyiségű anyag lép át.|A sebességek egyenlősége nem követeli meg a két fázis azonos mennyiségét.
+Savasság/Acidity|Azonos térfogatú, eltérő kémhatású oldatok|A pH a hidrogénion-aktivitást logaritmikus skálán fejezi ki.|Egyetlen pH-egység csökkenés tízszeres aktivitásnak felel meg azonos referencia mellett.
+Oxidáció/Oxidation|A réz felületének átalakulása|Az oxidációs szám növekedése elektronleadásnak felel meg a formális könyvelésben.|Az oxidáció és a redukció együtt történik. Oxigén jelenléte nem része az általános definíciónak.
+Katalízis/Catalysis|Ugyanaz az átalakulás más úton|A katalizátor alternatív reakcióutat tesz elérhetővé, így gyorsabban állhat be az egyensúly.|Adott hőmérsékleten az egyensúlyi állandót a katalizátor nem változtatja meg.
+Anyagmegmaradás/Conservation of mass|Részecskék átrendezése egy rajzon|Közönséges kémiai reakcióban az egyes elemek atomjai új kapcsolatokba kerülnek.|Zárt rendszerben az egyenlet mindkét oldalán egyeznie kell az egyes elemek atomszámának és a nettó töltésnek.
+#Elektromosság
+Elektromos töltés/Electric charge|Papírdarabok egy feltöltött fésű közelében|A fésű megváltoztatja a közeli anyag töltéseloszlását, így vonzás léphet fel.|Semleges tárgyban is elkülönülhetnek a töltések a teljes töltés megváltozása nélkül.
+Elektromos tér/Electric field|Próbatöltés egy pontban|A tér megadja, milyen erő hatna egységnyi pozitív töltésre.|E = F/q. A próbatöltésnek elhanyagolhatóan kell módosítania az eredeti eloszlást.
+Feszültség/Voltage|Két pont közötti energiakülönbség|Azonos töltés más energiát adhat át két eltérő pontpár között.|Elektrosztatikában a potenciálkülönbség független a választott úttól.
+Kondenzátor/Capacitor|Két egymástól elszigetelt vezetőlap|Az ellentétes töltések elektromos teret hoznak létre, amely energiát tárol.|Lineáris kondenzátornál Q = CU és E = CU²/2. A kapacitás egysége a farad.
+Dielektrikum/Dielectric|Szigetelő anyag két lemez között|A kötött töltések kis eltolódása módosítja a belső elektromos teret.|Azonos geometria esetén a homogén kitöltés kapacitásnövelő tényezője a relatív permittivitás.
+Mágneses tér/Magnetic field|Iránytű a Föld terében|A mágneses dipólusra ható forgatónyomaték a tér irányába igyekszik fordítani a tűt.|A vízszintes síkban mozgó tű a tér vízszintes összetevőjét követi.
+Indukció/Electromagnetic induction|Kerékpár-generátor forgó része|A tekercsen átmenő mágneses fluxus változása feszültséget indukál.|Faraday törvényében a feszültség a fluxus időbeli változási sebességétől és a menetszámtól függ.
+Váltakozó áram/Alternating current|Periodikusan irányt váltó töltésáram|A teljes periódus alatt időben átlagolt áram lehet nulla, miközben energia adódik át.|Tiszta szinusznál az effektív érték a csúcsérték osztva √2-vel.
+Transzformátor/Transformer|Két tekercs közös mágneses körön|Az időben változó fluxus mindkét tekercsben feszültséget hoz létre.|Ideális csatolásnál U₂/U₁ = N₂/N₁. Állandó fluxus nem indukál tartós feszültséget.
+Félvezető/Semiconductor|Fény hatására változó vezetés|A gerjesztés mozgékony töltéshordozókat hozhat létre.|Elektronok és elektronhiányként leírt lyukak egyaránt részt vehetnek az áramvezetésben.
+Fénykibocsátó dióda/Light-emitting diode|Színes kijelző egy képpontja|Elektron és lyuk találkozásakor az energia egy része fényként távozhat.|A foton energiája E = hf. A kibocsátott színt a félvezető sávszerkezete befolyásolja.
+Időállandó/Time constant|Kondenzátor fokozatos feltöltődése|Az áram csökken, ahogy a kapocsfeszültség a forrás értékéhez közelít.|Egyszerű RC-körben τ = RC. Egy időállandó alatt a kezdeti eltérés 1/e részére csökken.
+#Energiatermelés
+Primer energia/Primary energy|A napsugárzástól a lámpáig|Az átalakítások elején természeti energiaforrás, a végén hasznos szolgáltatás áll.|A primerenergia-elszámolás módszere befolyásolja a különböző technológiák összevetését.
+Napállandó/Solar irradiance|Merőleges felület a légkör felett|A beérkező sugárzásból a légkör egy részt elnyel vagy szétszór.|A Föld pályáján mért besugárzás a Naptól való távolság négyzetével fordítottan változik.
+Napelem/Photovoltaics|Fényből áram egy tetőn|Az elnyelt fotonok töltéshordozókat keltenek, amelyeket a cella belső tere szétválaszthat.|Az egyszerű P = GAη modellben G a panel síkjára jutó besugárzás. A hatásfok hőmérsékletfüggő.
+Napkollektor/Solar thermal collector|Napsütésben felmelegedő felület|Az elnyelő felület egy közvetítő közegnek adja át a hőt.|A hasznos hőáram az elnyelt sugárzás és a környezeti hőveszteségek különbsége.
+Szélenergia/Wind power|Levegő halad át a rotor körlapján|A tömegáram a sebességgel, az egységnyi tömeg mozgási energiája a sebesség négyzetével nő.|A beérkező teljesítmény ρAv³/2. A rotor ebből csak egy részt vehet át.
+Rotorfelület/Swept area|Hosszabb lapát ugyanabban a szélben|A forgás közben bejárt kör területe négyzetesen nő a sugárral.|A kétszeres átmérő négyszeres területet jelent, de a gép névleges teljesítménye korlátozhat.
+Vízlépcső/Hydraulic head|Két eltérő szintű vízfelület|A magasságkülönbség a víz egységnyi tömegére jutó helyzeti energiát adja.|A ténylegesen hasznosítható esésből levonódnak az áramlási veszteségek.
+Szivattyús tározó/Pumped storage|Éjszakai feltöltés, nappali visszaengedés|A felhasznált villamos energia egy része magasabban tárolt víz helyzeti energiájává válik.|A teljes ciklus hatásfokát az egymást követő átalakítások hatásfokainak szorzata közelíti.
+Árapály/Tidal energy|Periodikusan változó tengerszint|A Hold és a Nap gravitációjának térbeli eltérései hozzájárulnak az árapályhoz.|A helyi amplitúdót a partvonal, a meder és a víztömeg sajátlengései is alakítják.
+Geotermikus hő/Geothermal heat|Melegebb kőzet mélyebben|A földkéreg hőmérséklete sok helyen a mélységgel növekszik.|A geotermikus gradiens helyfüggő. A kitermelhető teljesítményt a helyi hőutánpótlás is korlátozza.
+Hőerőgép/Heat engine|Meleg és hideg tartály között|Egy körfolyamat a felvett hő egy részét munkává alakítja, a többit leadja.|Két hőtartály között a reverzibilis határ 1 − T_hideg/T_meleg, abszolút hőmérséklettel.
+Kapcsolt termelés/Cogeneration|Villamos energia mellett távhő|A különben távozó hő egy része fűtési igényt fedezhet.|A hasznos hőt csak tényleges felhasználás esetén érdemes a hasznos kimenethez számítani.
+Terhelési görbe/Load curve|Reggeli és esti fogyasztási csúcs|A pillanatnyi igény változásával a teljesítményigény is változik.|Az idő szerinti integrál adja a felhasznált energiát. A csúcsértékből ez nem következik.
+Kihasználási tényező/Capacity factor|Egy erőmű éves mérlege|A tényleges termelést az egész évben névleges teljesítménnyel elérhető energiához mérjük.|A hányados az időszaktól függ, és nem azonos az átalakítás hatásfokával.
+Hálózati veszteség/Transmission loss|Távoli termelő és fogyasztó|Adott teljesítmény továbbításához nagyobb feszültségnél kisebb áram is elegendő lehet.|Az egyszerű ellenállási modellben Pveszt = I²R. A valós váltakozó hálózat ennél összetettebb.
+Akkumulátorkapacitás/Battery capacity|Egy készülék üzemideje|A használható energia és az átlagos teljesítményigény aránya közelíti az időt.|Az amperóra töltésmennyiség. Energiához a kisütés során változó feszültséget is figyelembe kell venni.
+Hőtárolás/Thermal storage|Meleg víz egy szigetelt tartályban|A víz hőmérsékletének csökkenése közben energiát adhat át.|Az elérhető hő a felhasználható hőmérséklet-tartománytól és a tárolás alatti veszteségektől függ.
+Keresletáthelyezés/Demand shifting|Egy fogyasztó más napszakban működik|Az időzítés módosíthatja a rendszer csúcsterhelését.|Az összes energia változatlan maradhat, ha csak a teljesítménygörbe időbeli helye változik.
+#Csillagászat
+Éggömb/Celestial sphere|Csillagok a kupolán|Az irányokat egy képzeletbeli gömbön ábrázoljuk a megfigyelő körül.|A vetítés elhagyja a távolságot. Két látszólag szomszédos csillag messze lehet egymástól.
+Horizont/Horizon|Ég és tenger találkozása|A helyi vízszintes sík kijelöli a csillagászati horizontot.|A látóhatárt a megfigyelési magasság, a domborzat és a légköri fénytörés módosítja.
+Zenit/Zenith|A fejünk fölötti pont|A helyi függőleges felfelé mutató iránya metszi az éggömböt.|A zenittávolság és a horizont feletti magasság összege 90°.
+Sarkcsillag/Polaris|Egy majdnem mozdulatlan fény az égbolton|A csillag közel esik az északi égi pólushoz, így kis kört ír le.|Az égi pólus magassága az északi féltekén a földrajzi szélességgel egyezik meg ideális horizontnál.
+Csillagnap/Sidereal day|A csillagok napról napra korábban delelnek|A Föld keringése miatt a Naphoz viszonyított fordulathoz többletelfordulás kell.|A csillagnap mintegy 23 óra 56 perc, közel négy perccel rövidebb a középnapnál.
+Évszak/Season|Eltérő hosszúságú nyári és téli nappalok|A ferde forgástengely miatt változik a Nap magassága és a megvilágítás időtartama.|A féltekék ellentétes évszakai nem magyarázhatók pusztán a Nap távolságával.
+Napéjegyenlőség/Equinox|A Nap áthalad az égi egyenlítőn|A megvilágítás határa ekkor közel mindkét földrajzi póluson átmegy.|A légköri fénytörés és a napkorong kiterjedése miatt a nappal nem pontosan tizenkét óra.
+Napforduló/Solstice|A déli árnyék évszakos szélsőértéke|A Nap égi egyenlítőtől mért szögtávolsága eléri egyik szélsőértékét.|A legkorábbi napkelte dátuma az időegyenlet miatt eltérhet a leghosszabb nappalétól.
+Kötött keringés/Synchronous rotation|A Hold ismerős oldala|A tengelyforgási és a Föld körüli csillagászati keringési idő közel azonos.|A libráció miatt hosszabb idő alatt a holdfelszín több mint fele megfigyelhető.
+Holdfogyatkozás/Lunar eclipse|A Hold belép a Föld árnyékába|Ehhez telihold és a pályasíkok metszésvonalához közeli helyzet szükséges.|A Hold pályájának hajlása miatt nincs minden teliholdkor fogyatkozás.
+Parallaxis/Parallax|Közeli tárgy elmozdul a távoli háttér előtt|A megfigyelő helyének változása megváltoztatja a látóirányt.|Éves csillagparallaxisnál d parszekben a p ívmásodpercben mért értékének reciproka.
+Fényév/Light-year|Távoli fény késői érkezése|A fényév az a távolság, amelyet a fény vákuumban egy Julián-év alatt megtesz.|Körülbelül 9,46 × 10¹⁵ méter. Távolságegységként használjuk.
+Ellipszispálya/Elliptical orbit|A bolygó változó naptávolsága|A kötött kéttestmozgásban a központi égitest az ellipszis egyik fókuszában van a relatív pályán.|Az excentricitás nullánál kört, nulla és egy között ellipszist ad.
+Területi sebesség/Areal velocity|A bolygó napközelben gyorsabb|Az égitesteket összekötő vezérsugár egyenlő idők alatt azonos területeket súrol.|Kepler második törvénye a perdület megmaradásának következménye központi erőtérben.
+Keringési idő/Orbital period|A külső bolygók hosszabb éve|A nagyobb pálya hosszabb, és a jellemző keringési sebesség kisebb.|Azonos domináns központi tömegnél T²/a³ közel állandó, ahol a a fél nagytengely.
+Színkép/Spectrum|Sötét vonalak a Nap fényében|A hűvösebb gáztér meghatározott hullámhosszakon nyel el fényt.|Az atomok energiaszint-különbségeihez ΔE = hf szerint kapcsolódnak a vonalak.
+Látszó fényesség/Apparent brightness|Két egyforma csillag más távolságban|A távolabbi csillag azonos fényteljesítménye nagyobb gömbfelületen oszlik el.|Elnyelés nélkül a beérkező fluxus F = L/(4πd²). A saját fényteljesítményhez távolságadat is kell.
+#Közlekedés
+Menetidő/Travel time|Két város azonos távolságra|A megállások és átszállások növelhetik a teljes utazás idejét.|Az ajtótól ajtóig mért idő tartalmazza a rágyaloglást és a várakozást is.
+Követési idő/Headway|Két egymás utáni villamos|Az indulások közötti idő csökkenésével több jármű fér egy órába.|Egyenletes h perces követésnél az óránkénti járatszám 60/h.
+Várakozási idő/Waiting time|Véletlen érkezés a megállóba|Egyenletes közlekedésnél sok utas átlagosan fél követési időt vár.|Független érkezésnél az egyenlőtlen közök növelik az átlagot, mert a hosszabb résbe többen érkeznek.
+Utaskapacitás/Passenger capacity|Rövid és hosszú szerelvények|Az óránkénti kínálat a járművenkénti férőhely és az indulások számának szorzata.|A ténylegesen elszállított utasok száma a kihasználtságtól és az utascserétől is függ.
+Utaskilométer/Passenger-kilometre|Utasok különböző megállóknál szállnak le|A teljesítményt minden utas megtett útjának összege adja.|Szakaszonként az utaslétszám és a szakaszhossz szorzata összegezhető.
+Tonnakilométer/Tonne-kilometre|Rakott tehervagon halad az állomások között|A tömeg és a távolság együtt fejezi ki az áruszállítás teljesítményét.|Az üres visszaút nulla áru-tonnakilométert ad, miközben energiaigénye van.
+Gördülési ellenállás/Rolling resistance|Puha abroncs alakváltozása|Az érintkezési zónában az anyag a deformációs energia egy részét hővé alakítja.|Közelítő modellben az ellenállási erő a normálerő és egy dimenziótlan tényező szorzata.
+Nyomtáv/Track gauge|Két sín közötti távolság|A jármű és a pálya keresztirányú geometriájának illeszkednie kell.|A névleges nyomtáv mérési helyét a sínprofilhoz viszonyítva határozzák meg.
+Kitérő/Turnout|Egy sínpár két irányba ágazik|A mozgatható sínrészek a kerekek számára folytonos irányt jelölnek ki.|Hálózati modellben a kitérő csomópont. A geometriai hossz és az átjárási idő külön korlát.
+Emelkedő/Grade|Szintkülönbség két állomás között|Azonos szintnyereség hosszabb vízszintes távolságra osztva kisebb meredekséget jelent.|A százalékos emelkedés 100Δh/Δx. A nevező a vízszintes vetület.
+Kanyarsugár/Curve radius|Íves villamospálya|Adott sebesség mellett a kisebb sugár nagyobb oldalirányú gyorsulást kíván.|A centripetális gyorsulás a sebesség négyzetével arányos, ezért a változók hatása eltérő.
+Merülés/Draught|Rakodás közben süllyedő hajó|A hajótest a rakomány tömegével azonos tömegű többletvizet szorít ki.|Közel állandó vízvonalfelületnél a merülésváltozás Δm/(ρA).
+Hajózsilip/Navigation lock|Hajó két vízszint között|A zsilipkamra vízszintjével együtt emelkedik vagy süllyed az úszó test.|Függőleges falú üres kamránál a két szint közti térfogatkülönbség AΔh.
+Konténer/Container|Ugyanaz a doboz hajón és vasúton|Az egységes rakodási felület csökkenti az áru közvetlen átpakolásának szükségét.|A TEU húszlábas konténeregyenérték. Térkapacitási viszonyszám, nem tömegegység.
+Átszállási csomópont/Interchange|Két járat találkozása|A térben közeli megállók között is sokat számít a menetrend illeszkedése.|Az átszállási idő eloszlásának széle befolyásolja a csatlakozás elvesztésének esélyét.
+Hálózati kerülő/Detour factor|Út egy folyó két partja között|Kevés híd mellett a legrövidebb bejárható út jóval hosszabb lehet a légvonalnál.|A két távolság hányadosa legalább egy azonos felszíni metrika esetén.
+Forgalomsűrűség/Traffic density|Lassan mozgó járműsor|Az útszakaszon lévő járművek számát a szakasz hosszához viszonyítjuk.|Azonos mérési tartományon q = kv, ahol v térbeli átlagsebesség.
+Torlódási hullám/Traffic wave|A sor vége hátrafelé mozog|Az érkező járművek gyorsabban gyűlnek, mint ahogy az első járművek távoznak.|Két állapot határának sebessége a forgalomkülönbség és sűrűségkülönbség hányadosa lehet.
+Visszatáplálás/Regenerative braking|Lassuló villamos energiát ad vissza|A hajtógép generátorként a mozgási energia egy részét elektromos energiává alakítja.|A visszanyert energiát a veszteségek és a hálózat vagy tároló felvevőképessége korlátozza.
+#Kommunikáció
+Jel/Signal|Egy dallam légnyomásváltozásai|A közlés tartalma időben változó fizikai mennyiséghez kapcsolódik.|Az információ és hordozója különválasztható. Ugyanaz a dallam többféle jellel ábrázolható.
+Kód/Code|Betűk és pont-vonal sorozatok|A küldő és a fogadó közös megfeleltetést használ.|Egyértelmű visszafejtéshez a jelek határa vagy a kódszavak szerkezete elegendő információt kell adjon.
+Írásjel/Grapheme|Egy betű több kézírással|Eltérő alakok ugyanazt a nyelvi egységet jelölhetik.|A graféma elvont írásegység, a látható betűforma annak konkrét megjelenése.
+Nyomóforma/Printing forme|Azonos oldal sok példányban|A rögzített elrendezés ismételt lenyomatokat tesz lehetővé.|A forma előkészítésének költsége a példányszám növelésével több lap között oszlik meg.
+Mozgatható betű/Movable type|Új szöveg ugyanazokból a betűkből|A különálló jelek egy nyomtatás után újrarendezhetők.|A szükséges jelkészlet mérete és az egy oldalon előforduló ismétlések száma külön készletigény.
+Távíró/Telegraph|Rövid és hosszú jelzések egy távoli állomáson|Az üzenet diszkrét állapotok időbeli sorozataként utazik.|Az üzenet hosszába a jelek közötti szünetek időtartama is beleszámít.
+Telefon/Telephone|A beszéd távoli visszaadása|Az átalakító hangnyomásból elektromos jelet készít, a vevő ismét rezgést hoz létre.|A beszéd érthetősége megmaradhat akkor is, ha a teljes eredeti frekvenciatartomány nem jut át.
+Moduláció/Modulation|Zene egy rádióhullámon|A közlés a vivőhullám valamely jellemzőjét változtatja.|Az amplitúdó-, frekvencia- és fázismoduláció eltérő jelparamétert használ.
+Sávszélesség/Bandwidth|Két szélső frekvencia közötti tartomány|Az átvihető jel részletességét befolyásolja a rendelkezésre álló frekvenciasáv.|Hertzben a határfrekvenciák különbségét mérjük. A bitsebesség más mennyiség.
+Mintavételezés/Sampling a signal|Hanghullám pillanatfelvételei|A folytonos jel értékeit meghatározott időközönként rögzítjük.|Ideális sávkorlátozott jelhez a mintavételi frekvenciának a legnagyobb frekvencia kétszerese fölé kell esnie az egyszerű alapsávi esetben.
+Kvantálás/Quantization|Hangerőértékek véges lépcsőkön|A mért amplitúdó a rendelkezésre álló szintek egyikére kerül.|Egyenletes, legközelebbi szintre kerekítésnél túlvezérlés nélkül legfeljebb fél lépcső a hiba.
+Jel-zaj viszony/Signal-to-noise ratio|Beszélgetés háttérzajban|A hasznos jel teljesítményét a zavaró háttér teljesítményéhez mérjük.|Teljesítményekből a decibelérték 10 log₁₀(Pjel/Pzaj).
+Késleltetés/Latency|Kérdés és távoli válasz között eltelt idő|A jel terjedése mellett a várakozás és feldolgozás is időt igényel.|Az oda-vissza idő fele csak szimmetrikus utak esetén jó becslés az egyirányú időre.
+Átviteli idő/Serialization delay|Hosszú üzenet egy keskeny csatornán|A teljes adatsor elküldéséhez az utolsó bitnek is a csatornára kell kerülnie.|L bit és R bit/s mellett a tiszta kibocsátási idő L/R, függetlenül a távolságtól.
+Optikai szál/Optical fibre|Fény kanyarodik egy vékony szálban|A mag és a köpeny eltérő törésmutatója vezeti a fényt.|A geometriai sugármodellben teljes visszaverődéshez nagyobb törésmutatójú mag és megfelelő beesési szög kell.
+Csomagkapcsolás/Packet switching|Egy üzenet kisebb részekre bontva|A megosztott összeköttetésen több üzenet csomagjai felváltva haladhatnak.|A fejléc többletadatot jelent. A teljes átbocsátás és a hasznos adatsebesség eltér.
+Multiplexelés/Multiplexing|Több műsor közös közegben|Az üzenetek külön időrésbe vagy frekvenciasávba oszthatók.|A csatornák elválasztásához szükséges idő vagy frekvencia csökkenti a használható részt.
+Redundancia/Redundancy|Megismételt információ a közlésben|A többletjel bizonyos hibák felismerését vagy javítását segítheti.|Az ismétlés aránya mellett a kód szerkezete határozza meg, mely eltérések különböztethetők meg.
+Információmennyiség/Self-information|Ritka és mindennapos hír|Egy kevésbé valószínű esemény megfigyelése nagyobb meglepetést jelenthet.|Az öninformáció −log₂p bit. Ez a valószínűségi modellre, nem a hír társadalmi értékére vonatkozik.
+#Informatika
+Bit/Bit|Két megkülönböztethető állapot|Egy bináris helyi érték nullát vagy egyet tárol.|N független bit 2ⁿ különböző mintát alkothat. A minták jelentését a kódolás adja.
+Bájt/Byte|Nyolc kapcsoló egy csoportban|A négy legfelső és négy legalsó bit külön-külön hexadecimális számjeggyel írható le.|Nyolc bites előjel nélküli egész 0 és 255 között vehet fel értéket.
+Kettes számrendszer/Binary notation|Az 1011 szám értelmezése|Balra lépve minden helyi érték kétszeresére nő.|1011₂ = 8 + 2 + 1 = 11₁₀. A számjegyek helye a kód része.
+Logikai ÉS/Conjunction|Két szükséges feltétel|Az eredmény akkor igaz, ha mindkét bemenet igaz.|A 0 és 1 értékek szorzata megfelel az ÉS műveletnek.
+Logikai VAGY/Disjunction|Két elfogadható lehetőség|Legalább egy igaz bemenet elég az igaz kimenethez.|A megengedő VAGY két igaz bemenetre is igaz, szemben a kizáró VAGY művelettel.
+Negáció/Negation|Ellentétes igazságérték|A művelet a két lehetséges értéket felcseréli.|Klasszikus kétértékű logikában a kétszeri negáció visszaadja a bemenetet.
+Félösszeadó/Half adder|Egy meg egy binárisan|Az alsó számjegy nulla, a következő helyi értékre egy kerül.|Az összegbit A XOR B, az átvitel A AND B. Bejövő átvitel nincs.
+Algoritmus/Algorithm|Rendezési utasítások egy köteg laphoz|Egyértelmű lépések alakítják át a bemenetet eredménnyé.|A helyességhez igazolni kell a kívánt eredményt és a befejeződést a megengedett bemeneteken.
+Változó/Variable|Futó összeg a pénztárban|Az új tétel felvételekor a korábbi összegből új értéket számolunk.|Az értékadás időbeli állapotváltozást jelölhet, a matematikai egyenlőség állítást fejez ki.
+Ciklus/Loop|Az összes sor feldolgozása|Ugyanaz a művelet ismétlődik az egymást követő elemeken.|A ciklusinvariáns minden ismétlés határán fennálló tulajdonság, amellyel az eredmény igazolható.
+Rekurzió/Recursion|Mappák a mappákban|Egy mappa feldolgozása kisebb, azonos szerkezetű részfeladatokra bontható.|A leálláshoz elérhető alapeset és afelé haladó lépések szükségesek.
+Bináris keresés/Binary search|Szó keresése rendezett névsorban|A középső elemmel összehasonlítva a lehetőségek egyik fele elhagyható.|Rendezett, közvetlenül címezhető sorozaton a szükséges összehasonlítások száma logaritmikusan nő.
+Verem/Stack|Egymásra rakott tányérok|A legutóbb felhelyezett elem kerül le elsőként.|A LIFO sorrend természetes modellje az egymásba ágyazott eljáráshívások visszatérésének.
+Sor/Queue|Érkezési sorrendű kiszolgálás|Az új elem hátulra kerül, a legrégebbi elöl távozik.|A FIFO sorrend önmagában nem korlátozza a várakozási időt, ha tartósan gyorsabb a beérkezés.
+Gráf/Graph|Városok és vasútvonalak|A csúcsok az objektumokat, az élek a kapcsolataikat jelölik.|Irányított gráfban az egyik irányú út létezése nem biztosít visszautat.
+Adatbáziskulcs/Database key|Azonos című könyvek a katalógusban|Egy stabil azonosító megkülönbözteti a hasonló rekordokat.|Összetett kulcsnál a mezők együtt egyediek, külön-külön ismétlődhetnek.
+Tömörítés/Compression|Sok azonos színű képpont egymás után|Az ismétlődő szakasz a színnel és az ismétlésszámmal kódolható.|A futamhosszkódolás rövid, váltakozó szakaszoknál akár növelheti a méretet.
+Képpont/Pixel|Mozaikká nagyított digitális kép|A kép rácshelyei egy-egy színmintát hordoznak.|Tömörítetlen, csatornánként 8 bites RGB képnél az alapadat mérete 3 × szélesség × magasság bájt.
+Lebegőpontos szám/Floating-point number|Kerekítési eltérés tizedes törteknél|Véges számú bináris jegy nem tud minden tizedes törtet pontosan ábrázolni.|A 0,1 kettes alakja végtelenül ismétlődik. A kerekítés miatt az összeadás sorrendje számíthat.
+#Gazdaság
+Szűkösség/Scarcity|Egy műhely egyetlen szabad délutánja|A rendelkezésre álló idő több cél között oszlik meg, minden feladat nem fér bele.|A megvalósítható választások halmazát a korlátok együttesen határozzák meg.
+Alternatív költség/Opportunity cost|Olvasás vagy gyakorlás ugyanabban az órában|Egy választás ára a legjobb kihagyott lehetőség értéke is lehet.|Csak a ténylegesen elérhető alternatívák számítanak. Az összes elvetett lehetőséget nem adjuk össze.
+Munkamegosztás/Division of labour|Külön szedő és nyomdász|A részfeladatok ismétlése csökkentheti a műveletváltás idejét.|A specializáció előnyét a koordináció és a várakozás költsége mérsékelheti.
+Termelékenység/Productivity|Elkészült kötetek munkaóránként|Ugyanannyi idő alatt több azonos minőségű termék nagyobb munkatermelékenységet jelez.|Az eszközök és a termékösszetétel változása miatt az eltérés nem feltétlenül egyéni teljesítmény.
+Komparatív előny/Comparative advantage|Két műhely kétféle termékkel|Az egyik műhely kisebb lemondással válthat át egy termék készítésére.|Az alternatív költségek aránya számít, akkor is, ha az egyik műhely mindkét termékben gyorsabb.
+Kereslet/Demand|Könyvvásár eltérő árakon|Az ár és az egyébként azonos feltételek mellett megvenni kívánt mennyiség kapcsolatát vizsgáljuk.|Az ár változása a görbén mozdít el. A jövedelem változása magát a görbét tolhatja el.
+Kínálat/Supply|Több műszakot vállaló nyomda|Magasabb ár fedezheti a drágábban előállítható többletpéldányokat.|Az alapanyag drágulása adott ár mellett módosíthatja a kínált mennyiséget.
+Piaci egyensúly/Market equilibrium|Napi könyvpiac készletváltozás nélkül|Az egyszerű modellben egyezik az eladni és megvenni kívánt mennyiség.|Az egyensúlyi pont Qd = Qs. Ez önmagában nem állítás az elosztás méltányosságáról.
+Rugalmassági mutató/Elasticity of demand|Eltérő reakció ugyanarra az árváltozásra|A mennyiség százalékos változását az ár százalékos változásához mérjük.|Két pont összevetésénél a középpontos módszer a két érték átlagát veszi alapul.
+Fix költség/Fixed cost|Havi műhelybérlet|A szerződéses időszakban a bérlet összege nem követi közvetlenül a darabszámot.|Az egy darabra jutó fix költség F/Q, pozitív kibocsátás mellett.
+Változó költség/Variable cost|Papírigény egy új kiadásnál|Több példányhoz több papír kell, ha az oldalszám változatlan.|A mennyiségi kedvezmény vagy selejt miatt a költség nem szükségképpen lineáris.
+Határköltség/Marginal cost|Még egy példány kinyomása|Az összköltség növekményét a többletkibocsátáshoz mérjük.|Folytonos költségfüggvénynél a helyi változási ráta dC/dQ.
+Fedezeti pont/Break-even point|Kis sorozat induló költsége|Az első példányok fedezete fokozatosan ellensúlyozza az előkészítés költségét.|Állandó p ár és v egységköltség mellett Q = F/(p−v), ha p nagyobb v-nél.
+Készletforgás/Inventory turnover|Egy könyvesbolt éves készlete|Ugyanaz az átlagos készlet többször is lecserélődhet egy év alatt.|Az értékesített készlet bekerülési értékét az azonos alapon mért átlagkészlethez viszonyítjuk.
+Pénzáramlás/Cash flow|Később kifizetett számla|Az eladás időpontja eltérhet a pénz beérkezésétől.|A nyitó pénzkészlet és a nettó pénzáram összege adja a záró állományt egyszerű zárt mérlegben.
+Árindex/Price index|Ugyanaz a kosár két évben|A rögzített mennyiségekkel számított költségek aránya az árak együttes elmozdulását méri.|A bázisidőszaki súlyok megtartása nem követi a fogyasztók későbbi helyettesítéseit.
+Reálérték/Real value|Azonos összegből kevesebb füzet|A pénzben mért összeget árszínvonalhoz viszonyítva kapunk vásárlóerő-mutatót.|Százas bázisú árindexnél a nominális összeget az index századrészével osztjuk.
+Externália/Externality|A szomszédos udvarba áthallatszó zaj|A termelés hatása olyan embert is érinthet, aki nem részese az ügyletnek.|A társadalmi és magánköltség különbsége akkor marad külső, ha a döntéshozó nem viseli azt.
+Közjószág/Public good|Nyilvánosan látható időjelzés|Egy újabb megfigyelő nem feltétlenül csökkenti a többiek számára elérhető információt.|A tiszta közjószág fogyasztása nem rivalizáló, és a hozzáférésből való kizárás nehéz.
+#Társadalom
+Társadalmi norma/Social norm|Sorban állás a pékség előtt|A közös elvárás előre jelezhetőbbé teszi mások viselkedését.|A tényleges gyakoriság és az elfogadottnak tartott viselkedés eltérhet.
+Szerep/Social role|Tanár az órán és szülő otthon|Különböző helyzetekben más elvárások kapcsolódnak ugyanahhoz az emberhez.|A szerepkonfliktus több szerep ütközése. Egy szerepen belül is lehet feszültség.
+Intézmény/Institution|Az iskola több nemzedéken át|A szabályok és szerepek tartósan megszervezik a tudás átadását.|Az intézmény mint szabályrendszer és az egyedi szervezet eltérő elemzési szint.
+Szocializáció/Socialization|Új tag érkezik a műhelybe|A közös munka közben a résztvevő nyelvi és viselkedési mintákat sajátít el.|A folyamat egész életpályákon át tarthat, és különböző közösségek eltérő normákat adhatnak át.
+Kultúra/Culture|Étkezési szokások egy közösségben|A tanult jelentések és gyakorlatok közös értelmezési keretet teremtenek.|Egy csoport kulturális mintázata nem írja elő minden egyén viselkedését.
+Anyagi kultúra/Material culture|Használati nyomok egy agyagedényen|A tárgyak készítési és használati módokról őriznek adatokat.|Egyetlen forma több funkciót szolgálhatott. Az értelmezéshez a leletkörnyezet is szükséges.
+Szóbeli hagyomány/Oral tradition|Ugyanaz a történet két elbeszélőnél|Az emlékezet és az előadás helyzete alakítja az átadott változatot.|A változatok különbsége a továbbadás folyamatáról is szolgáltathat bizonyítékot.
+Írásbeliség/Literacy|Távoli kereskedők közös nyilvántartása|Az írás elkülöníti a közlést a beszélő közvetlen jelenlététől.|Az olvasás képessége és az iratokhoz való tényleges hozzáférés külön mérendő.
+Városiasodás/Urbanization|Növekvő városi népességhányad|A változáshoz vándorlás, természetes népességváltozás és átminősítés is hozzájárulhat.|A város meghatározásának eltérése korlátozza az országok közti összevetést.
+Vándorlási egyenleg/Net migration|Egy év beköltözői és elköltözői|A két irány különbsége adja a vándorlásból eredő nettó változást.|Nulla egyenleg mellett is nagy lehet a bruttó forgalom.
+Korfa/Population pyramid|Egy város lakói korcsoportonként|A vízszintes sávok szélessége a korcsoportok létszámát vagy arányát mutatja.|A bemélyedés oka lehet kevesebb születés, kivándorlás vagy eltérő túlélés is.
+Háztartás/Household|Egy fedél alatt közösen gazdálkodók|A háztartás fogalma a közös életvitelhez vagy lakóhelyhez kapcsolódhat.|A család rokonsági kategória. Statisztikai felvételnél a pontos definíció meghatározza a létszámot.
+Kapcsolatháló/Social network|Két közösséget összekötő ember|Kevés kapcsolat is fontos lehet, ha különálló csoportokat kapcsol össze.|A fokszám a közvetlen kapcsolatok száma. A közvetítő szerepet más mutatóval mérjük.
+Bizalom/Trust|Kölcsönadott könyv egy olvasókörben|A visszaadásra vonatkozó várakozás megkönnyítheti az együttműködést.|A kérdőíves bizalom és a megfigyelt viselkedés más-más mérési módszer eredménye.
+Kölcsönösség/Reciprocity|Szomszédok felváltva segítenek|Az egyik fél hozzájárulására későbbi viszonzás érkezhet.|A közvetlen csere két fél között történik, az általánosított kölcsönösség tágabb csoportban is működhet.
+Kollektív cselekvés/Collective action|Közös kert fenntartása|A közös eredmény sok külön hozzájárulásból áll össze.|Ha a haszon közös, de a ráfordítás egyéni, a részvételi ösztönzők eltérhetnek.
+Közös erőforrás/Common pool resource|Közösen használt legelő|Egy résztvevő használata csökkentheti a többiek számára elérhető készletet.|A hozzáférés korlátozhatósága és a használatok közötti versengés két külön tengely.
+Társadalmi mobilitás/Social mobility|Eltérő foglalkozások két nemzedékben|A szülők és gyermekeik társadalmi helyzetének összevetése átmeneteket mutat.|A foglalkozásszerkezet változása önmagában is növelheti az abszolút mobilitást.
+Részvétel/Civic participation|Nyílt városi fórum|A megjelent lakók tapasztalatai befolyásolhatják a közös döntést.|Az önkéntes részvétel miatt a fórum véleményeloszlása nem feltétlenül reprezentálja a lakosságot.
+#Jövőkutatás
+Forgatókönyv/Scenario|Két lehetséges jövő ugyanannak a városnak|Eltérő feltételezésekből egymással összevethető történetek épülnek.|Egy belsőleg következetes forgatókönyv nem rendelkezik automatikusan ismert valószínűséggel.
+Alappálya/Baseline|Mi történne a tervezett változtatás nélkül?|A beavatkozás hatását egy kijelölt viszonyítási pályához mérjük.|A referencia is tartalmaz feltételezéseket. Megváltoztatása módosíthatja a becsült különbséget.
+Trendtörés/Structural break|Új híd nyílik a városban|Az utazási idők korábbi kapcsolatai az új hálózatban megváltozhatnak.|Egyetlen kiugró adat és a modell paramétereinek tartós megváltozása nem ugyanaz.
+Exponenciális növekedés/Exponential growth|Évente azonos százalékkal bővülő gyűjtemény|A növekmény is nő, mert egyre nagyobb alapra számítjuk.|N(t) = N₀(1+r)ᵗ állandó ütemmel és korlátlan kapacitással számol.
+Duplázódási idő/Doubling time|Mikor kell kétszer annyi polc?|Állandó arányú növekedés mellett a duplázás ideje független a kezdőállománytól.|Diszkrét pozitív ütemnél t = ln 2 / ln(1+r). Az egész időszakok számát felfelé kerekítjük.
+Telítődés/Saturation|Egy szolgáltatás közel minden háztartásban elérhető|A még elérhető új felhasználók száma csökkenhet.|A logisztikus növekedés modelljében a változási sebesség rN(1−N/K). A K feltételezett kapacitás.
+Érzékenységvizsgálat/Sensitivity analysis|Mi történik drágább alapanyag mellett?|Egy feltevés módosításával megfigyelhető a kimenet elmozdulása.|Az egyenkénti változtatás elfedheti a paraméterek közötti kölcsönhatásokat.
+Bizonytalansági sáv/Uncertainty band|Szétnyíló vonalak az időtengelyen|Több lehetséges bemeneti pálya eltérő jövőbeli eredményeket ad.|A szélső forgatókönyvek közötti tartományhoz csak ismert eloszlásból rendelhető lefedettségi valószínűség.
+Szimuláció/Simulation|Virtuális utasok a csomópontban|Szabályok alapján követjük a rendszer állapotának alakulását.|A modell belső következetességének vizsgálata és a valós adatokkal való összevetése külön feladat.
+Monte Carlo-módszer/Monte Carlo method|Sok lehetséges menetidő kipróbálása|A bemenetekből ismételten mintát veszünk, majd összesítjük a számított kimeneteket.|Független, véges szórású minták átlagának standard hibája 1/√n arányban csökken.
+Visszatesztelés/Backtesting|Régi előrejelzés összevetése a mával|A korábbi időpontban hozzáférhető adatokból indulva utólag mérhető a hiba.|A később közzétett vagy javított adat korai használata mesterségesen kedvező eredményt adhat.
+Előrejelzési hiba/Forecast error|Tényleges és tervezett látogatószám|A megfigyelésből levont becslés előjele mutatja az eltérés irányát.|Az átlagos abszolút hiba megakadályozza, hogy ellentétes eltérések kioltsák egymást.
+Előrejelzési horizont/Forecast horizon|Holnapra vagy húsz évre készül a terv?|Hosszabb idő alatt több külső változás térítheti el a pályát.|A hibát azonos előrejelzési távolságok szerint kell összehasonlítani.
+Késleltetett hatás/Time lag|Ma elültetett fák jövőbeli árnyéka|A döntés és a mérhető eredmény között idő telik el.|A visszacsatolás késése túlzott korrekciót vagy ingadozást okozhat.
+Erősítő visszacsatolás/Reinforcing feedback|Több olvasó több ajánlást ír|Az ajánlások új olvasókat hozhatnak, akik további ajánlásokat készítenek.|A pozitív előjel az eltérés erősítését jelenti, nem értékítéletet.
+Kiegyenlítő visszacsatolás/Balancing feedback|A könyvtár a célkészlethez igazítja rendeléseit|A készlethiány nagyobb beszerzést, a többlet kisebb rendelést válthat ki.|Nagy késés vagy túl erős reakció mellett az eltérést csökkentő szabály is ingadozhat.
+Robusztusság/Robustness|Többféle jövőben használható iskolaépület|Egy megoldás akkor is elfogadható maradhat, ha a kiinduló becslés téves.|A legrosszabb eredmény javítása és az átlagos eredmény maximalizálása eltérő rangsort adhat.
+Visszafelé tervezés/Backcasting|A kívánt városból indulunk a jelen felé|A jövőbeli célhoz szükséges köztes feltételeket időben visszafelé keressük.|A lehetséges út azonosítása után előrehaladva is ellenőrizni kell a függőségeket és időigényt.
+Korai jel/Emerging signal|Egy apró szokásváltozás több városban|Elszórt megfigyelések új irány lehetőségére utalhatnak.|A jel követéséhez előre rögzített cáfoló feltételek csökkenthetik a megerősítési torzítást.

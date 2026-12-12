@@ -1,0 +1,16 @@
+exec(open('run').read())
+e=t.evaluate
+print('english',e("""()=>{let fails=[];for(let i=0;i<480;i++){lang='en';go('Lap',i);answerEn(i);if(!$('enReply').innerText.startsWith('Correct')||!$('englishChap')||document.querySelector('main').innerText.includes('undefined'))fails.push(i)}
+lang='hu';return fails}"""))
+print('mapping',e("""()=>{let fails=[];for(let i=0;i<480;i++){go('Lap',i);let x=[...document.querySelectorAll('main a')];if(!x.length||x.some(l=>!l.href.startsWith('https://')))fails.push(i)}return fails}"""))
+print('depth',e("""()=>{let fails=[];for(let i=0;i<480;i++){go('Lap',i);for(let n=0;n<3;n++){depth(n);if($('lesson').textContent!=pages[i][5+n])fails.push(i)}}return fails}"""))
+print('atlas',e("""()=>{let bad=[];go('Könyv');for(let i=0;i<4;i++){chooseVolume(i);if(document.querySelectorAll('#volbody .row').length!=120)bad.push(i)}return bad}"""))
+print('terms',e("""()=>{go('Szótár');return [$('vlist').querySelectorAll('button').length, words.filter(([c,h,a,j])=>!pages[j]||!h||!a).length]}"""))
+print('touch',e("""()=>{let bad=new Set;for(let v of ['Könyv','Saját','Térkép','Idővonal','Akadémia','GENESIS','Kártyák','Szótár','Műjegyzék','Műhely','Keresés','Szerkesztő','Lap']){go(v,4);for(let x of document.querySelectorAll('button,input,select,summary')){let r=x.getBoundingClientRect();if(r.height&&r.width&&(r.height<43.9||r.width<43.9))bad.add(v+' '+x.innerText+' '+r.height+' '+r.width)}}return [...bad].slice(0,5)}"""))
+print('themes',e("""()=>{let a=[];for(let i of ['','night','sepia','blue','modern']){theme=i;for(let j of ['book','flat','flow']){mode=j;go('Lap',0);let main=document.querySelector('main');a.push([i,j,getComputedStyle(main).color,getComputedStyle(main).backgroundColor])}}return a}"""))
+t.set_viewport_size(dict(width=390,height=844))
+e("theme='';mode='book';go('Lap',64)")
+t.screenshot(path='mobile.png',full_page=True)
+t.keyboard.press('Tab')
+print('focus', e("getComputedStyle(document.activeElement).outlineStyle"),'motion',e("getComputedStyle(document.querySelector('main')).animationName"))
+print('errors',errors)
