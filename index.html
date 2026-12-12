@@ -29,6 +29,7 @@ h1,h2{text-wrap:balance}h1{hyphens:auto}p{text-wrap:pretty}article>h1:first-of-t
 .ref{font:15px/1.5 system-ui}.ref span{font-size:12px;color:var(--b)}.sounds button{font-size:12px}.sounds{margin:6px 0 16px}.sounds button:first-child{margin-right:auto}.sounds button:nth-child(3){border:0}#sound{font:14px system-ui}#englishPage{width:100%}#englishChap{width:100%}
 .geo{margin-top:24px;padding-top:20px;border-top:3px double #ae936a88}.geo p{font-size:16px;line-height:1.55}.strip{display:grid;grid-template-columns:45% 1fr;width:100%;text-align:left;align-items:center;margin:5px 0;gap:8px;min-height:53px;overflow-wrap:anywhere}.ticks{display:flex;height:30px;align-items:end;border-bottom:1px solid currentColor}.ticks i{flex:1;background:currentColor;box-shadow:inset -1px 0 #af936844}.strip.on .ticks i{background:#e5ca87}
 .hydro{margin:28px 0}.scale{border-block:3px double #ae936a88;padding:14px 0}.scale h3{margin:0 0 10px;font-size:22px;font-weight:400}.scale p{font-size:17px}.scale input{display:block;width:100%;min-height:44px}.scale svg{display:block;width:100%;height:auto;color:var(--a);margin:0 0 10px}.scale output{display:block;font:normal 30px Georgia,serif;color:var(--b);margin:4px 0}.scale i{font-variant-numeric:tabular-nums}
+.ribbon{padding-bottom:10px;margin-bottom:16px;border-bottom:1px solid #aa916f66}.way{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:start;gap:6px}.way details,.perma{border:0;margin:0;padding:0}.way summary,.perma summary{text-align:center;padding:11px 1px;min-height:44px;overflow-wrap:anywhere}.way button{font-size:19px;padding:4px}.choices button{width:100%;font-size:15px;display:block;margin:4px 0}.gauge{background:#ae936a40;margin:6px 0 0}.gauge i{display:block;height:2px;background:var(--b)}.perma summary{font:500 12px/22px system-ui;letter-spacing:1px}.perma input{width:100%}.perma span{margin-left:8px;font-size:16px}.perma button{margin-top:8px}
 </style>
 <body><div id="warning"></div><div id="app"></div>
 <script>
@@ -100,6 +101,7 @@ if(v=='Műhely'||v=='Akadémia'){left=directory(v)+(v=='Műhely'?'<h2>16 tovább
 if(v=='Lap'){if(lang!='en')right+=stepper();if(back)left=btn('↶ '+back,'returnTo()')+left};if(v=='Térkép')[left,right]=network()
 if(v=='Akadémia'){left+=cards();right+=drills()}if(v=='Idővonal')[left,right]=chronicle()
 if(v=='GENESIS')[left,right]=advancedGame();if(v=='Szerkesztő')[left,right]=editView()
+if(v==='Lap')left=folioNav()+left;
 $('app').innerHTML='<header>'+btn('✧　CODEX HUMANITAS','cover()')+'<nav>'+menu.map(x=>btn(x,"go('"+x+"')",x==v)).join('')+'</nav></header><main tabindex="-1" class="'+mode+(v=='Könyv'?' index':'')+'"><article>'+left+'</article><section>'+right+'</section></main><footer><nav>'+btn('←','step(-1)')+' '+(order.indexOf(p)+1)+' / '+pages.length+' '+btn('→','step(1)')+'</nav>'+select('mode',['Térbeli','Sík','Folyamatos'],'mode=[\'book\',\'flat\',\'flow\'][this.selectedIndex];save();go(view)',['book','flat','flow'].indexOf(mode))+select('theme',['Royal Codex','Obsidian','Da Vinci','Blueprint','Modern Atlas'],'theme=[\'\',\'night\',\'sepia\',\'blue\',\'modern\'][this.selectedIndex];document.body.className=theme;save()',['','night','sepia','blue','modern'].indexOf(theme))+'<nav>'+extras()+'</nav>'+release+'</footer>'
 scrollTo(0,0);if($('diagram'))change();if($('quiz'))ask();if($('q')){findIt();$('q').focus()}if($('draft'))previewEdit();if($('route'))walk();if($('yearlist'))eventsList();if($('vlist'))dictList();if($('deck'))turnCard();if(v=='Könyv')chooseVolume(Math.floor(chapters.indexOf(pages[p][0])/6))}
 function extras(){return ['Akadémia','Idővonal','GENESIS','Szótár','Kártyák','Műjegyzék'].map(x=>btn(x,"go('"+x+"')")).join('')}
@@ -525,6 +527,18 @@ $('trial').querySelector('button').focus({preventScroll:true})
 function tryChoice(j){
 if(trial.labels[j]!==trial.labels[trial.step]){$('tryAgain').textContent=trial.mode?'Másik elem következik. Próbáld újra!':'Ez a megfelelője ennek a címnek: '+master[trial.ids[j]][1]+'. Próbáld újra!';return}
 trial.step++;practiceNext()
+}
+function folioNav(){
+ const en=lang==='en',ci=chapters.indexOf(master[p][0]),g=groups[ci],slot=g.indexOf(p),id=pageId(p)
+ const url='https://jtdevzero.github.io/codex-humanitas/#'+id+(en?'-en':'')
+ const label=en?'Link to this page':'Lap hivatkozása'
+ const title=j=>en?master[j][2]:master[j][1]
+ return '<div class="ribbon" lang="'+(en?'en':'hu')+'"><div class="way"><button aria-label="'+(en?'Previous page':'Előző lap')+'" onclick="step(-1)">←</button><details><summary>'+esc(en?engChap[ci]:chapters[ci])+'　'+(slot+1)+' / 20</summary><div class="choices">'+g.map(j=>btn(esc(title(j)),'go(\'Lap\','+j+')',j===p)).join('')+'</div></details><button aria-label="'+(en?'Next page':'Következő lap')+'" onclick="step(1)">→</button></div><div class="gauge" aria-hidden="true"><i style="width:'+5*(slot+1)+'%"></i></div><details class="perma"><summary>'+id+'　·　'+label+'</summary><input id="perma" aria-label="'+label+'" readonly onclick="this.select()" value="'+url+'">'+btn(en?'Copy link':'Másolás','copyFolio()')+'<span id="copymsg" role="status"></span></details></div>'
+}
+async function copyFolio(){
+ const el=$('perma'),msg=$('copymsg'),en=lang==='en'
+ el.select()
+ try{await navigator.clipboard.writeText(el.value);msg.textContent=en?'Copied':'Kimásolva'}catch{el.focus();el.select();msg.textContent=en?'Copy the selected link.':'Másold ki a kijelölt címet.'}
 }
 
 const master=structuredClone(pages)

@@ -123,3 +123,15 @@ function tryChoice(j){
 if(trial.labels[j]!==trial.labels[trial.step]){$('tryAgain').textContent=trial.mode?'Másik elem következik. Próbáld újra!':'Ez a megfelelője ennek a címnek: '+master[trial.ids[j]][1]+'. Próbáld újra!';return}
 trial.step++;practiceNext()
 }
+function folioNav(){
+ const en=lang==='en',ci=chapters.indexOf(master[p][0]),g=groups[ci],slot=g.indexOf(p),id=pageId(p)
+ const url='https://jtdevzero.github.io/codex-humanitas/#'+id+(en?'-en':'')
+ const label=en?'Link to this page':'Lap hivatkozása'
+ const title=j=>en?master[j][2]:master[j][1]
+ return '<div class="ribbon" lang="'+(en?'en':'hu')+'"><div class="way"><button aria-label="'+(en?'Previous page':'Előző lap')+'" onclick="step(-1)">←</button><details><summary>'+esc(en?engChap[ci]:chapters[ci])+'　'+(slot+1)+' / 20</summary><div class="choices">'+g.map(j=>btn(esc(title(j)),'go(\'Lap\','+j+')',j===p)).join('')+'</div></details><button aria-label="'+(en?'Next page':'Következő lap')+'" onclick="step(1)">→</button></div><div class="gauge" aria-hidden="true"><i style="width:'+5*(slot+1)+'%"></i></div><details class="perma"><summary>'+id+'　·　'+label+'</summary><input id="perma" aria-label="'+label+'" readonly onclick="this.select()" value="'+url+'">'+btn(en?'Copy link':'Másolás','copyFolio()')+'<span id="copymsg" role="status"></span></details></div>'
+}
+async function copyFolio(){
+ const el=$('perma'),msg=$('copymsg'),en=lang==='en'
+ el.select()
+ try{await navigator.clipboard.writeText(el.value);msg.textContent=en?'Copied':'Kimásolva'}catch{el.focus();el.select();msg.textContent=en?'Copy the selected link.':'Másold ki a kijelölt címet.'}
+}

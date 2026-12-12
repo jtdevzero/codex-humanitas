@@ -136,4 +136,5 @@ s=s.replace("cover();init()", """function openHash(){
 }
 window.addEventListener('hashchange',openHash)
 cover();init()""")
+s=s.replace("$('app').innerHTML='<header>'","if(v==='Lap')left=folioNav()+left;\n$('app').innerHTML='<header>'")
 Path('../index.html').write_text(s)
