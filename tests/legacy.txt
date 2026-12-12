@@ -1,4 +1,0 @@
-../index.html 360 0
-../index.html 390 0
-../index.html 1360 0
-PASS

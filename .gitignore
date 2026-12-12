@@ -1,5 +1,0 @@
-src/*.png
-src/state.json
-src/legacy.json
-__pycache__/
-.venv/
