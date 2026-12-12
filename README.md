@@ -12,7 +12,7 @@ Az öt térséghez és a helyszín nélküli gyűjteményhez tartozó sávok azo
 
 ## Nyitott kiadási feltételek
 
-- 416 rövid szócikk bővítése, források ellenőrzése állításonként.
+- A 38 terepnapló és a 378 esettanulmány állításainak egyedi lektorálása.
 - Teljes angol szöveg és kezelőfelület. Az angol olvasó jelenleg kivonatos.
 - Egyedi ábrák és kérdések szakmai ellenőrzése. A 614 megjelenítés és 1856 kvíz közös szerkezeteket is használ.
 - További történeti időintervallumok, földrajzi adatok az eddig besorolatlan 147 számítástörténeti tételhez.
@@ -24,7 +24,7 @@ A csomag nem tartalmaz automatikus közzétételt.
 
 A CH-065–CH-083 lapokon 19 magyar és angol esettanulmány található. A csúszka az adott példa egyetlen változóját módosítja. A grafikon a bemenet és az eredmény kapcsolatát mutatja. Nyelvváltásnál a beállított érték megmarad az aktuális munkamenetben. A példák feltételezett adatokat használnak. A 19 kiegészítő szemléltetést külön kezeljük a Műhely 80 modelljétől.
 
-Az új water.py teszt a 19 alapértéket előre kiszámított eredményekhez hasonlítja, a két szélsőértéknél megjelenítési hibákat keres, majd visszaállítja a csúszkát. Mindkét nyelven, három szélességen fut. A 416 rövid szócikkből 378 még nem kapott ilyen bővítést.
+Az új water.py teszt a 19 alapértéket előre kiszámított eredményekhez hasonlítja, a két szélsőértéknél megjelenítési hibákat keres, majd visszaállítja a csúszkát. Mindkét nyelven, három szélességen fut. A további 378 lapon kétnyelvű eset és külön megnyitható magyarázat található.
 
 ## Hő és megosztható lapok
 
@@ -37,3 +37,9 @@ A CH-084–CH-102 tartományban 19 további kétnyelvű, változtatható példá
 A lapazonosító az állandó CH-kód. Az angol olvasóhoz az azonosító végére az -en jelölés kerül. A címből megnyitott lap olvasottnak számít. Az illusztratív számításokhoz az OpenStax College Physics 13–15. fejezete ad hátteret.
 
 A main ágon lefutó tesztek siker esetén Pages-csomagot állítanak elő. Az éles verziót a gh-pages ág index.html fájlja adja. Kiadáskor a tesztelt fájl Git-azonosítójának egyeznie kell az éles fájléval.
+
+## Esettanulmányok
+
+A CH-103–CH-480 lapokhoz egyenként magyar és angol kérdés és kifejtett válasz tartozik. A négy kötet 76, 100, 88 és 114 esetet tartalmaz. A Keresés nézetben az Esettanulmány szűrővel érhetők el. A példákban használt próbaadatok szemléltető értékek. Az ellenőrzés a megjelenítésre, a forrásadatok egyezésére, az egyediségre és a megoldások megnyitására vonatkozik. A fejezetek háttérirodalma nem helyettesíti a tételes szakmai ellenőrzést.
+
+A src/cases.txt sorrendje a CH-azonosítókat követi. A sorok négy mezője a magyar kérdés, a magyar magyarázat, az angol kérdés és az angol magyarázat. A példák szerkesztése után a src mappában futtasd a python bind.py és python cases.py parancsokat.
