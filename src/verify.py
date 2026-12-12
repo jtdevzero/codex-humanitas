@@ -1,5 +1,6 @@
 from pathlib import Path
 required={
+'milltest':['360 OK','390 OK','1360 OK'],
 'village':['360 OK','390 OK','1360 OK'],
 'round':['360 OK','390 OK','1360 OK'],
 'cases':['Cases OK '+str(len(Path('cases.txt').read_text().splitlines()))],

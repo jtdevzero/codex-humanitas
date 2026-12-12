@@ -420,6 +420,7 @@ function visitSite(i,scroll=true){
  const r=places[villageN],n=villageEN?1:0
  for(const sel of ['.pin','.legend button'])document.querySelectorAll(sel).forEach((el,j)=>el.setAttribute('aria-pressed',j===villageN))
  $('siteText').innerHTML='<div class="roundel" aria-hidden="true"></div><small>'+vl('Állomás','Stop')+'　0'+(villageN+1)+' / 06</small><h2 aria-live="polite">'+r[3+n]+'</h2><p>'+r[5+n]+'</p><details><summary>'+r[7+n]+'</summary><p>'+r[9+n]+'</p></details><div class="routeButtons">'+btn('←','visitSite(villageN-1)')+btn(vl('Következő','Next')+'　→','visitSite(villageN+1)',true)+'</div>'+btn(vl('Kapcsolódó lap','Related entry')+' · '+pageId(r[2]),"lang=vl('hu','en');cross("+r[2]+",'Képes atlasz')")+'<p>'+btn(vl('↑ Vissza a képhez','↑ Back to picture'),"document.querySelector('.plateHead').scrollIntoView()")+'</p>'
+ if(villageN===2)$('siteText').insertAdjacentHTML('beforeend','<p><a target="_blank" rel="noopener" href="https://jtdevzero.github.io/codex-humanitas/mill.html">'+vl('Vízikerék · 3D modell ↗','Waterwheel · 3D model (HU) ↗')+'</a></p>')
  const el=$('siteText').firstElementChild
  el.style.backgroundImage='url('+villageImage+')'
  el.style.backgroundPosition=((r[0]*5.1-50)/4.1)+'% '+((r[1]*3.4-50)/2.4)+'%'

@@ -55,3 +55,7 @@ Az Esetkönyv az olvasóteremből és a láblécből nyitható meg. Egy kör öt
 [Magyar panoráma](https://jtdevzero.github.io/codex-humanitas/#village) · [English plate](https://jtdevzero.github.io/codex-humanitas/#village-en)
 
 Az első önálló, eredeti, mesterséges intelligenciával illusztrált táblán hat helyszín, kétnyelvű magyarázatok és feladatok találhatók. A számok vagy a kép alatti feliratok választanak állomást. A nyílgombokkal is lehet lapozni. A nagyítóval egérrel vagy érintéssel járható be a kép. A kép a HTML része, nincs szükség külső képbetöltésre. A tájkép képzeletbeli, nem méretarányos műszaki rajz.
+
+## [Vízikerék](https://jtdevzero.github.io/codex-humanitas/mill.html)
+
+A malomhoz kapcsolódó szemléltető modell külön is letölthető (mill.html). WebGL szükséges. A Blenderben létrehozott geometria a src/wheel.json fájlban található. A src könyvtárban a python buildmill.py készíti el az önálló HTML-t. A Three.js licencét a src/THREE-LICENSE.txt és a HTML is tartalmazza.

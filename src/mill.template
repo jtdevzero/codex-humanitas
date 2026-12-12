@@ -1,0 +1,53 @@
+<!doctype html><html lang="hu"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vízikerék · Codex Humanitas</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at top,#304764,#10172e 80%);margin:0;padding:2vw 4vw 4vw;min-height:100vh;color:#f5efdf;font:18px/1.5 Georgia,serif}header,main{max-width:1320px;margin:auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}a{color:inherit;text-underline-offset:4px}header{color:#edd196;letter-spacing:2px;margin-bottom:18px;font-size:15px}header a,button,label,small,footer,output{font:600 14px/1.4 system-ui}header a{letter-spacing:0;padding:12px 0}main{display:grid;grid-template-columns:58% 42%;border-radius:8px;overflow:hidden;background:#f6efdb;color:#30251d;box-shadow:0 12px 35px #080f24aa,0 4px #b69a67}section,article{padding:clamp(18px,3vw,48px);min-width:0}section{background:linear-gradient(90deg,transparent 90%,#67461a16);position:relative}article{background:linear-gradient(90deg,#65432220,transparent 10%);border-left:1px solid #6f512433}small{color:#89502a;letter-spacing:2px;font-size:12px;text-transform:uppercase}h1{font-size:clamp(40px,5vw,76px);line-height:1.04;letter-spacing:-.04em;margin:12px 0;font-weight:400}h2{font-size:32px;font-weight:400;line-height:1.08;margin:14px 0}#stage{aspect-ratio:1.18;position:relative;background:repeating-radial-gradient(circle,#9f764100 0 55px,#9f76412e 56px,#9f764100 57px),radial-gradient(ellipse 42% 6% at 50% 93%,#56382033,transparent)}canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}button{border:1px solid #bca47c;border-radius:4px;min-height:44px;min-width:44px;padding:8px 13px;background:transparent;color:inherit;cursor:pointer}button.active,button:hover{background:#285541;color:white}button:focus-visible,canvas:focus-visible{outline:3px solid #9a4319}#parts{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0}#parts button{padding:6px 1px}svg{width:100%;height:56px;display:block;margin:auto}label{display:block;margin:10px 0}input{display:block;width:100%;min-height:44px;accent-color:#305846}footer{border-top:1px solid #b9a784;padding-top:18px;margin-top:20px;font-size:13px;font-weight:400}p{margin:12px 0}#tip{font-size:15px;font-style:italic;text-align:center}output{color:#805025}#fact{border-left:2px solid #a47749;padding-left:16px;font-style:italic}#fallback{font-size:16px}#fallback[hidden]{display:none}
+@media(max-width:850px){main{display:block}section{padding-bottom:10px}article{border-top:1px solid #bead8c;border-left:0;background:none}header{font-size:12px;margin:6px 0;letter-spacing:1px}header a{font-size:12px}#parts{margin:12px 0}h2{font-size:26px}nav{justify-content:start}button{padding:8px}#stage{aspect-ratio:1.05}}
+</style>
+<header>✧　CODEX HUMANITAS<a href="https://jtdevzero.github.io/codex-humanitas/#village">← Képes atlasz</a></header>
+<main><section><small>Műhely　/　I. szerkezet</small><h1>A vízikerék</h1><div id="stage"><canvas id="model" tabindex="0" aria-label="Forgatható vízikerék. A nézetet nyílbillentyűkkel is mozgathatod."></canvas></div><p id="tip">Húzd el a képet a forgatáshoz, vagy használd a nyilakat.</p>
+<nav id="tools"><button id="play">Indítás</button><button id="minus" aria-label="Kicsinyítés">−</button><button id="plus" aria-label="Nagyítás">+</button><button id="reset">Alaphelyzet</button></nav>
+<p id="fallback" hidden>A forgatáshoz WebGL szükséges. A három részletrajz és magyarázat továbbra is használható.</p></section>
+<article><small>Részletek　/　01 — 03</small><h2>Mitől fordul a tengely?</h2>
+<nav id="parts"><button><svg viewBox="0 0 90 55" stroke="currentColor" fill="none"><path d="M12 18L60 5L80 26L30 41Z M12 18V25L30 48L80 33V26 M30 41V48 M22 22L58 12M26 27L66 16M30 33L72 22"/></svg>Lapátok</button><button><svg viewBox="0 0 90 55" stroke="currentColor" fill="none"><circle cx="45" cy="27" r="25"/><circle cx="45" cy="27" r="21"/><circle cx="45" cy="27" r="6"/><path d="M45 6V48M24 27H66M30 12L60 42M30 42L60 12"/></svg>Küllők</button><button><svg viewBox="0 0 90 55" stroke="currentColor" fill="none"><ellipse cx="22" cy="37" rx="8" ry="10"/><path d="M19 28L66 8Q79 7 76 25L26 46 M38 20C30 5 60 0 61 24M35 42Q38 50 53 35"/></svg>Tengely</button></nav>
+<div aria-live="polite"><h2 id="part"></h2><p id="story"></p><p id="fact"></p></div>
+<div id="knobs"><label>Robbantott nézet<input type="range" min="0" max="100" value="0" id="spread"></label><label>Fordulatszám　<output id="rpm">4 ford./perc</output><input type="range" min="1" max="12" value="4" id="speed"></label></div>
+<footer>Elvi modell · 24 lapát · 2 × 12 küllő<a href="https://jtdevzero.github.io/codex-humanitas/#CH-008">Számítások ↗</a><a href="https://www.metmuseum.org/art/collection/search/416981" target="_blank" rel="noopener">Jacques Callot · Vízimalom, 17. század · The Met ↗</a></footer>
+</article></main>
+<!-- LICENSE_TEXT -->
+<script>THREE_CODE</script><script>
+const [geos,pieces]=MODEL_DATA,$=id=>document.getElementById(id)
+const facts=[['01　A víz és a lapát','A folyó sodra a kerék alján a lapátokra hat. A forgáshoz az erő tengely körüli nyomatéka számít. A lapát felszínét a víz csak az út egy részén éri.','A modellben a lapátok 15 fokonként követik egymást. Egy negyedfordulat alatt hat osztás halad el ugyanazon a ponton.'],['02　Az abroncs és a küllők','A két oldalsó koszorú összefogja a lapátokat. A küllők a kerékagyhoz vezetik a terhelést. A robbantott nézetben a két oldalfal különválik.','A küllő vége és közepe egyszerre ér körbe, de a végpont ugyanannyi idő alatt hosszabb utat tesz meg.'],['03　A forgás útja','A kerékagy és a tengely együtt fordul. A tengely a malom belsejébe vezetheti a forgást, ahol egy külön áttétel változtathat a fordulatszámon.','A kerék és a tengely fordulatszáma azonos. Négy fordulat percenként egy teljes fordulatot jelent 15 másodperc alatt.']]
+let active=0,highlight=()=>{}
+function choose(i){active=i;document.querySelectorAll('#parts button').forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',j===i)});['part','story','fact'].forEach((id,j)=>$(id).textContent=facts[i][j]);highlight()}
+document.querySelectorAll('#parts button').forEach((b,i)=>b.onclick=()=>choose(i));choose(0)
+function init(){
+const canvas=$('model'),renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true}),scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(33,1,.1,80),pivot=new THREE.Group(),wheel=new THREE.Group()
+scene.add(pivot);pivot.add(wheel)
+renderer.setPixelRatio(Math.min(2,devicePixelRatio))
+const shapes=geos.map(([v,f])=>{let g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));g.setIndex(f);g.computeVertexNormals();return g})
+const meshes=pieces.map(([i,col,group,side,x,y,z,t])=>{const mesh=new THREE.Mesh(shapes[i],new THREE.MeshStandardMaterial({color:'#'+col,roughness:.65,metalness:col.startsWith('4')?.5:.08}));mesh.position.set(x,y,z);mesh.rotation.z=t;mesh.userData={group,side,x,y,z};wheel.add(mesh);return mesh})
+scene.add(new THREE.HemisphereLight(0xfff4da,0xb7b9ba,1.65))
+for(const [x,y,z,p] of [[4,7,5,2.4],[-5,3,-4,2]]){let l=new THREE.DirectionalLight(0xfff2d8,p);l.position.set(x,y,z);scene.add(l)}
+let yaw=-.56,pitch=.22,zoom=1,playing=false,then=0,drag=null,raf
+function draw(){
+ const t=+$('spread').value/100
+ cam.position.z=(8.9+3.1*t)/zoom;pivot.rotation.set(pitch,yaw,0)
+ for(const m of meshes){let u=m.userData,f=u.group===0?1+.29*t:1;m.position.set(u.x*f,u.y*f,u.z+t*u.side*(u.group===1?1.12:.45))}
+ renderer.render(scene,cam)
+}
+highlight=()=>{meshes.forEach(m=>{m.material.emissive.setHex(m.userData.group===active?0x532300:0);m.material.color.setScalar(m.userData.group===active?1:.46).multiply(new THREE.Color('#'+pieces[meshes.indexOf(m)][1]))});draw()}
+function resize(){let w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw()}
+function tick(now){if(!playing)return;if(then)wheel.rotation.z+=(now-then)*Math.PI*Number($('speed').value)/30000;then=now;draw();raf=requestAnimationFrame(tick)}
+function play(value){playing=value;then=0;cancelAnimationFrame(raf);$('play').textContent=value?'Szünet':'Indítás';if(value)raf=requestAnimationFrame(tick)}
+$('play').onclick=()=>play(!playing);document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)})
+$('reset').onclick=()=>{play(false);yaw=-.56;pitch=.22;zoom=1;wheel.rotation.z=0;$('spread').value=0;$('speed').value=4;$('speed').oninput();choose(0)}
+$('plus').onclick=()=>{zoom=Math.min(1.9,zoom+.15);draw()};$('minus').onclick=()=>{zoom=Math.max(.65,zoom-.15);draw()}
+$('spread').oninput=draw;$('speed').oninput=()=>$('rpm').textContent=$('speed').value+' ford./perc'
+canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)}
+canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.012;pitch+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];draw()}
+canvas.onlostpointercapture=canvas.onpointercancel=()=>drag=null
+canvas.onkeydown=e=>{if(!e.key.startsWith('Arrow'))return;e.preventDefault();yaw+=e.key==='ArrowRight'?.2:e.key==='ArrowLeft'?-.2:0;pitch+=e.key==='ArrowUp'?-.2:e.key==='ArrowDown'?.2:0;draw()}
+new ResizeObserver(resize).observe(canvas);resize();highlight();canvas.dataset.ready='yes'
+}
+try{init()}catch(e){console.error(e);['stage','tip','tools','knobs'].forEach(id=>$(id).style.display='none');$('fallback').hidden=false}
+</script></html>
