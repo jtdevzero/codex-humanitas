@@ -23,3 +23,34 @@ jobs:
             cat "../tests/$name.txt"
           done
           python verify.py
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: mkdir public && cp index.html public/
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: chromium
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    concurrency: humanitas-pages
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: publish
+        uses: actions/deploy-pages@v4
+      - name: Verify live HTML
+        run: |
+          for i in {1..20}; do
+            if curl -fsSL --max-time 12 "https://jtdevzero.github.io/codex-humanitas/?v=$GITHUB_SHA" -o /tmp/live && cmp -s index.html /tmp/live; then exit 0; fi
+            sleep 10
+          done
+          exit 1
