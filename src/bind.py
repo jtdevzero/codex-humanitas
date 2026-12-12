@@ -152,4 +152,15 @@ s=s.replace("if(v=='Könyv')chooseVolume", "if(v=='Esetkönyv'&&currentCase().it
 s=s.replace("btn('Hő · A hűlő kávé',", """btn('Esetkönyv',"go('Esetkönyv')")+btn('Hő · A hűlő kávé',""")
 s=s.replace("if(view&&!e.altKey","if(view&&view!='Esetkönyv'&&!e.altKey")
 s=s.replace("if(v=='Esetkönyv'&&currentCase().items.length)", "if(v=='Esetkönyv')document.querySelector('footer nav').hidden=true;if(v=='Esetkönyv'&&currentCase().items.length)")
+import base64
+painting=base64.b64encode(Path('village.webp').read_bytes()).decode()
+s=s.replace('</style>',get('village.css')+'</style>').replace('function casePanel(en){',get('village.js').replace('PICTURE_DATA',painting)+'\nfunction casePanel(en){')
+s=s.replace("function openHash(){","""function openHash(){
+ if(/^#village(-en)?$/i.test(location.hash)){villageEN=location.hash.toLowerCase().endsWith('-en');go('Képes atlasz');return}""")
+s=s.replace("if(v=='Könyv')[left,right]=indexView()", "if(v=='Képes atlasz')[left,right]=panorama();if(v=='Könyv')[left,right]=indexView()")
+s=s.replace("scrollTo(0,0);if($('diagram'))","scrollTo(0,0);if(v=='Képes atlasz')startVillage();if($('diagram'))")
+s=s.replace("function extras(){return ['Esetkönyv',","function extras(){return ['Képes atlasz','Esetkönyv',")
+s=s.replace("function step(n){","function step(n){if(view==='Képes atlasz'){visitSite(villageN+n);return}")
+s=s.replace("+scenery()+'<div class=\"folio\">I　 ·　 A folyóparti obszervatórium</div><aside>Miért lassul le a nagyobb kerék?</aside>", """+'<button class="villageLink" onclick="go(\\'Képes atlasz\\')"><img src="'+villageImage+'" alt="A patak mentén"><span>Képes atlasz　·　A patak mentén　→</span></button>""")
+s=s.replace("btn('Tartalomjegyzék',", """btn('Képes atlasz',"go('Képes atlasz')")}　${btn('Tartalomjegyzék',""",1)
 Path('../index.html').write_text(s)

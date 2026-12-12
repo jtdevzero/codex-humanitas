@@ -49,3 +49,9 @@ A src/cases.txt sorrendje a CH-azonosítókat követi. A sorok négy mezője a m
 ## Esetkönyv
 
 Az Esetkönyv az olvasóteremből és a láblécből nyitható meg. Egy kör öt különböző feladatból áll. A kérdések mind a 22 érintett fejezetből, vagy egy kiválasztott fejezetből érkezhetnek. A magyarázat megnyitása után jelöld meg, melyik feladatot szeretnéd újra megoldani. A kör végi lista visszavezet a kapcsolódó lapokra. Az önértékelés profilonként külön működik az aktuális munkamenetben, és nem írja felül az olvasási vagy kvízeredményeket.
+
+## Képes atlasz · A patak mentén
+
+[Magyar panoráma](https://jtdevzero.github.io/codex-humanitas/#village) · [English plate](https://jtdevzero.github.io/codex-humanitas/#village-en)
+
+Az első önálló, eredeti, mesterséges intelligenciával illusztrált táblán hat helyszín, kétnyelvű magyarázatok és feladatok találhatók. A számok vagy a kép alatti feliratok választanak állomást. A nyílgombokkal is lehet lapozni. A nagyítóval egérrel vagy érintéssel járható be a kép. A kép a HTML része, nincs szükség külső képbetöltésre. A tájkép képzeletbeli, nem méretarányos műszaki rajz.
