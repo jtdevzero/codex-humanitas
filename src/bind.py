@@ -119,11 +119,21 @@ s=s.replace("norm([...pages[i].slice(0,10),d.notes[i]", "norm([...pages[i].slice
 s=s.replace("if(!ys.includes(epoch))epoch=''","if(!ys.includes(epoch))epoch=''")
 s=s.replace("let ys=[...new Set(items.map(e=>Math.floor(e.y/10)*10))]","let ys=[...new Set(items.map(e=>Math.floor(e.y/10)*10))];if(!ys.includes(epoch))epoch=''")
 s=s.replace('id="q" oninput','id="q" aria-label="Keresés a lapokban és jegyzetekben" oninput')
-water=[l.split('|') for l in get('water.txt').splitlines()]
-assert len(water)==19 and all(len(r)==12 for r in water)
+water=[l.split('|') for l in (get('water.txt')+get('heat.txt')).splitlines()]
+assert len(water)==38 and all(len(r)==12 for r in water)
 s=s.replace('function entry(){','const waterData='+js(water)+'\n'+get('water.js')+'\nfunction entry(){')
 s=s.replace("+a[7]+'</aside><details><summary>Gyakori tévhit", "+a[7]+'</aside>'+fieldNotes(false)+'<details><summary>Gyakori tévhit")
 s=s.replace("+esc(english[p])+'</p><aside>'", "+esc(english[p])+'</p>'+fieldNotes(true)+'<aside>'")
 s=s.replace("lang=='en'?english[p]:[pages[p][3]", "lang=='en'?english[p]+' '+(waterData[p-64]?.[1]||''):[pages[p][3]").replace("pages[p][5+level]].join", "pages[p][5+level],waterData[p-64]?.[0]||''].join")
 s=s.replace("english[i],d.notes[i]", "english[i],...(waterData[i-64]||[]),d.notes[i]")
+s=s.replace("'Rövid szócikk'],'findIt()'","'Rövid szócikk','Terepnapló'],'findIt()'").replace("||$('kind').selectedIndex===(i<8", "||($('kind').selectedIndex===4&&!!waterData[i-64])||$('kind').selectedIndex===(i<8")
+s=s.replace("btn('Mechanika　→',", """btn('Hő · A hűlő kávé',"go('Lap',98)")+btn('Mechanika　→',""")
+s=s.replace("cover()};q.onerror=fail","cover();openHash()};q.onerror=fail")
+s=s.replace("cover();init()", """function openHash(){
+ const m=/^#CH-([0-9]{3})(-en)?$/i.exec(location.hash)
+ if(!m||+m[1]<1||+m[1]>pages.length)return
+ lang=m[2]?'en':'hu';go('Lap',Number(m[1])-1)
+}
+window.addEventListener('hashchange',openHash)
+cover();init()""")
 Path('../index.html').write_text(s)

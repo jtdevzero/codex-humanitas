@@ -24,4 +24,16 @@ A csomag nem tartalmaz automatikus közzétételt.
 
 A CH-065–CH-083 lapokon 19 magyar és angol esettanulmány található. A csúszka az adott példa egyetlen változóját módosítja. A grafikon a bemenet és az eredmény kapcsolatát mutatja. Nyelvváltásnál a beállított érték megmarad az aktuális munkamenetben. A példák feltételezett adatokat használnak. A 19 kiegészítő szemléltetést külön kezeljük a Műhely 80 modelljétől.
 
-Az új water.py teszt a 19 alapértéket előre kiszámított eredményekhez hasonlítja, a két szélsőértéknél megjelenítési hibákat keres, majd visszaállítja a csúszkát. Mindkét nyelven, három szélességen fut. A 416 rövid szócikkből 397 még nem kapott ilyen bővítést.
+Az új water.py teszt a 19 alapértéket előre kiszámított eredményekhez hasonlítja, a két szélsőértéknél megjelenítési hibákat keres, majd visszaállítja a csúszkát. Mindkét nyelven, három szélességen fut. A 416 rövid szócikkből 378 még nem kapott ilyen bővítést.
+
+## Hő és megosztható lapok
+
+A CH-084–CH-102 tartományban 19 további kétnyelvű, változtatható példát találsz. A Keresés nézet Terepnapló szűrője a Víz és a Hő fejezet összesen 38 példáját mutatja. A vízfejezet tesztje most mindkét fejezetre kiterjed.
+
+- [A hűlő kávé](https://jtdevzero.github.io/codex-humanitas/#CH-099)
+- [Cooling time](https://jtdevzero.github.io/codex-humanitas/#CH-099-en)
+- [Offline HTML](https://github.com/jtdevzero/codex-humanitas/raw/refs/heads/main/index.html)
+
+A lapazonosító az állandó CH-kód. Az angol olvasóhoz az azonosító végére az -en jelölés kerül. A címből megnyitott lap olvasottnak számít. Az illusztratív számításokhoz az OpenStax College Physics 13–15. fejezete ad hátteret.
+
+A main ágon lefutó tesztek siker esetén Pages-csomagot állítanak elő. Az éles verziót a gh-pages ág index.html fájlja adja. Kiadáskor a tesztelt fájl Git-azonosítójának egyeznie kell az éles fájléval.

@@ -1,6 +1,6 @@
 from pathlib import Path
 required={
-'water':[f'{w} OK' for w in [360,390,1360]],
+'water':[f'{w} OK 38 HU + EN' for w in [360,390,1360]],
 'audit':["'errors': []","'questions': 1856","'uniqTitles': 480","[[], 1440, 301, 300]",*[f'width {w} [0, []]' for w in [360,390,1360]],'\n[]\n'],
 'geo':['OK',*[f'{w} [48, 42, 22, 36, 5, 147]' for w in [360,390,1360]]],
 'legacy':[f'index.html {w} 0' for w in [360,390,1360]],

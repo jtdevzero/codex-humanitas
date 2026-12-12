@@ -1,14 +1,14 @@
-const hydrology=[x=>2000*x,x=>Math.max(0,x-12),x=>112-x,x=>10*x,x=>10000/x,x=>100/Math.cbrt(x),x=>x/1000,x=>x-6,x=>6/x,x=>1000*x,x=>1000/x,x=>x/20,x=>x-80,x=>20*x,x=>x-12,x=>.4*x,x=>100/x,x=>500*x,x=>x-600]
+const hydrology=[x=>2000*x,x=>Math.max(0,x-12),x=>112-x,x=>10*x,x=>10000/x,x=>100/Math.cbrt(x),x=>x/1000,x=>x-6,x=>6/x,x=>1000*x,x=>1000/x,x=>x/20,x=>x-80,x=>20*x,x=>x-12,x=>.4*x,x=>100/x,x=>500*x,x=>x-600,x=>65-x,x=>20*x,x=>100*(x/300)**4,x=>40*x,x=>.334*x,x=>2.45*x,x=>x-90,x=>2.26*x,x=>.09*x,x=>260/x,x=>12/(2+x),x=>(1000+40*x)/(100+x),x=>x+273.15,x=>Math.abs(x-22),x=>x-30,x=>20+60*2**(-x/10),x=>.01*x,x=>1+x,x=>2**x]
 const waterState={}
 function fieldNotes(en){
 const k=p-64,r=waterData[k]
 if(!r)return ''
 const t=+en,[min,max,base]=r[6].split(',').map(Number),x=waterState[k]??base
 const source={0:'rivers-streams-and-creeks',1:'infiltration-and-water-cycle',2:'aquifers-and-groundwater',3:'aquifers-and-groundwater',4:'capillary-action-and-water',5:'surface-tension-and-water',6:'water-density',7:'water-density',11:'rivers-streams-and-creeks'}[k]
-const unit=u=>en?({'db':'drops','m/év':'m/year'}[u]||u):u
-return '<div class="hydro"><small>'+(en?'Field study':'Terepnapló')+'　/　'+String(k+1).padStart(2,'0')+'</small><p>'+esc(r[t])+'</p><div class="scale"><h3>'+esc(r[t+2])+'</h3><label for="river">'+r[4].split('/')[t]+' · <b id="rVal">'+x+'</b> '+unit(r[5])+'</label><input id="river" type="range" min="'+min+'" max="'+max+'" value="'+x+'" oninput="flowChange(+this.value)"><div id="riverPlot">'+waterPlot(k,x,en)+'</div><small>'+r[7].split('/')[t]+'</small><output id="riverOut" for="river" aria-live="polite">'+waterResult(k,x,en)+'</output><i>'+r[9]+'</i><p>'+esc(r[t+10])+'</p>'+btn(en?'Reset':'Alaphelyzet','flowChange('+base+')')+'</div>'+(source?'<p><a target="_blank" rel="noopener noreferrer" href="https://www.usgs.gov/water-science-school/science/'+source+'">USGS · Water Science School ↗</a></p>':'')+'</div>'
+const unit=u=>en&&k===37?'':en?({'db':'drops','m/év':'m/year'}[u]||u):u
+return '<div class="hydro"><small>'+(en?'Field study':'Terepnapló')+'　/　'+String(k%19+1).padStart(2,'0')+'</small><p>'+esc(r[t])+'</p><div class="scale"><h3>'+esc(r[t+2])+'</h3><label for="river">'+r[4].split('/')[t]+' · <b id="rVal">'+x+'</b> '+unit(r[5])+'</label><input id="river" type="range" min="'+min+'" max="'+max+'" value="'+x+'" oninput="flowChange(+this.value)"><div id="riverPlot">'+waterPlot(k,x,en)+'</div><small>'+r[7].split('/')[t]+'</small><output id="riverOut" for="river" aria-live="polite">'+waterResult(k,x,en)+'</output><i>'+r[9]+'</i><p>'+esc(r[t+10])+'</p>'+btn(en?'Reset':'Alaphelyzet','flowChange('+base+')')+'</div>'+(source?'<p><a target="_blank" rel="noopener noreferrer" href="https://www.usgs.gov/water-science-school/science/'+source+'">USGS · Water Science School ↗</a></p>':'')+'</div>'
 }
-function waterResult(k,x,en){return hydrology[k](x).toLocaleString(en?'en':'hu',{maximumFractionDigits:3})+' '+(en&&k===11?'m/year':waterData[k][8])}
+function waterResult(k,x,en){return hydrology[k](x).toLocaleString(en?'en':'hu',{maximumFractionDigits:3})+' '+(en&&k===11?'m/year':en&&k===37?'':waterData[k][8])}
 function waterPlot(k,x,en){
 const [a,b]=waterData[k][6].split(',').map(Number),f=hydrology[k],lo=Math.min(f(a),f(b),0),hi=Math.max(f(a),f(b)),X=z=>22+316*(z-a)/(b-a),Y=z=>102-84*(f(z)-lo)/(hi-lo),y0=102+84*lo/(hi-lo)
 let pts=Array.from({length:81},(_,i)=>{let v=a+i*(b-a)/80;return X(v)+','+Y(v)}).join(' ')

@@ -15,7 +15,7 @@ for w in [360,390,1360]:
  print(w,counts)
  e('region=-1;eventsList()')
 e("go('Keresés')")
-for j,count in enumerate([480,8,56,416]):
+for j,count in enumerate([480,8,56,416,38]):
  t.select_option('#kind',index=j)
  assert t.locator('#results .row').count()==count
 assert not errors,errors
