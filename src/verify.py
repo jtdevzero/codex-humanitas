@@ -22,3 +22,4 @@ for f,marks in required.items():
 import subprocess,sys
 subprocess.run([sys.executable,'foodtest.py'],check=True)
 subprocess.run([sys.executable,'gardentest.py'],check=True)
+subprocess.run([sys.executable,'labtest.py'],check=True)

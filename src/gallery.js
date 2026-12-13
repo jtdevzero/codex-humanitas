@@ -21,6 +21,7 @@ function galleryGoto(i=galleryPage,focus=false){
  const scene=shed?shedSpread():paintedSpread(g)
  const bottom='<div class="g-end">'+B('g-back',gal('← Előző','← Previous'))+'<span>CODEX HUMANITAS　 ·　 '+(galleryPage+1)+' / 5</span>'+B('g-next',gal('Következő →','Next →'))+'</div>'
  $('app').innerHTML='<div id="gallery" lang="'+gal('hu','en')+'">'+bar+'<div class="g-paper"><div class="g-tabs">'+tabs+'</div><div class="g-spread"><div class="g-left">'+title+scene[0]+'</div><div class="g-right">'+scene[1]+'</div></div>'+bottom+'</div><details class="g-credit"><summary>'+gal('Képjegyzék és források','Illustrations and sources')+'</summary>'+credits()+'</details></div>'
+ $('g-book').before(a15door())
  $('showMap').onclick=()=>atlasOpen(true)
  $('g-home').onclick=()=>{clearPlateHash();cover()}
  $('g-book').onclick=()=>go('Könyv')
@@ -56,7 +57,7 @@ function galleryGoto(i=galleryPage,focus=false){
  if(!focus)$('g-book').focus({preventScroll:true})
  if(focus)$('g-title').focus({preventScroll:true})
 }
-function clearPlateHash(){if(/^#(plate-|panorama|heat-|bread-|garden-)/.test(location.hash))try{history.replaceState(null,'',location.pathname+location.search)}catch{}}
+function clearPlateHash(){if(/^#(plate-|panorama|heat-|bread-|garden-|lab-)/.test(location.hash))try{history.replaceState(null,'',location.pathname+location.search)}catch{}}
 function credits(){
  return gal('A falukép és a malom belső nézete új, MI-vel készített illusztráció. A metszet szemléltető jellegű. A két malomkép különböző elképzelt épületet mutat.','The village and mill interior are new AI-assisted illustrations. The cutaway is illustrative. The two mill views depict different imaginary buildings.')+'<p>John Wiseman · SAS Survival Handbook, 3rd ed. (2014) · Maps and terrain<br>Lewis Dartnell · The Knowledge (2014) · Power to the People</p>'+gal('P01–04 · Eredeti, mesterséges intelligenciával készült képzeletbeli jelenetek és négy tárgyrajz. A részletképek a panorámák nagyításai. A számozás és a magyarázat külön réteg. P05 · Blender 4.3, saját szemléltető modell.','P01–04 · Original AI-generated imaginary scenes and four object studies. Details are crops of the panoramas. Numbers and explanations are separate layers. P05 · Original illustrative Blender 4.3 model.')+
  '<p>Oswald · SIL OFL 1.1　/　Three.js · MIT　/　2026-12-13</p>'+

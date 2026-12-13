@@ -1,5 +1,11 @@
 # codex-humanitas
 
+## B10–B15 · Képes műhelyek
+
+[Építészet](https://jtdevzero.github.io/codex-humanitas/#lab-10) · [Mechanika](https://jtdevzero.github.io/codex-humanitas/#lab-11) · [Energia](https://jtdevzero.github.io/codex-humanitas/#lab-12) · [Mesterségek](https://jtdevzero.github.io/codex-humanitas/#lab-13) · [Civilizáció](https://jtdevzero.github.io/codex-humanitas/#lab-14) · [Tárgymutató](https://jtdevzero.github.io/codex-humanitas/#lab-15)
+
+Angol változat a cím végén az -en jelöléssel. A műhelyek az index.html fájlban offline is elérhetők. A vízimalomhoz a mill.html kerüljön mellé.
+
 [Kertmetszet](https://jtdevzero.github.io/codex-humanitas/#garden-122) · [Vízmérleg](https://jtdevzero.github.io/codex-humanitas/#garden-135) · [Garden](https://jtdevzero.github.io/codex-humanitas/#garden-122-en)
 
 [A pék asztala](https://jtdevzero.github.io/codex-humanitas/#bread-120) · [The baker’s bench](https://jtdevzero.github.io/codex-humanitas/#bread-120-en) · [Kemence](https://jtdevzero.github.io/codex-humanitas/#heat-oven-86) · [Téli ház](https://jtdevzero.github.io/codex-humanitas/#heat-house-93)

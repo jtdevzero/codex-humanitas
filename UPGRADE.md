@@ -21,3 +21,17 @@ A talajminta 200 g száraz ásványi finomföldet szemléltet. A 40, 35 és 25 s
 A src/art/garden9.webp saját projekthez generált MI-illusztráció. A rajz szemléltető jellegű. A külön számolt sáv a beírt értékekből épül fel. Háttéranyag a USDA NRCS Soil Texture Calculator, a FAO Irrigation Water Needs 4. fejezete és az OpenStax Biology 2e 30.5 szakasza. A hivatkozások a kép alatt érhetők el. A független szakmai ellenőrzés nyitott.
 
 A node garden-test.cjs Chrome és Playwright mellett fut a gyökérből. A src/gardentest.py ugyanazt a src/gardencheck.js próbát végzi a verify.py végén. A helyi ellenőrzés 360, 390, 768, 1360 és 1920 px széles ablakokban sikeres volt. A képernyőméret emulált.
+
+
+## B10–B15 · Képes műhelyek
+
+[Építészet](https://jtdevzero.github.io/codex-humanitas/#lab-10) · [Mechanika](https://jtdevzero.github.io/codex-humanitas/#lab-11) · [Energia](https://jtdevzero.github.io/codex-humanitas/#lab-12) · [Mesterségek](https://jtdevzero.github.io/codex-humanitas/#lab-13) · [Civilizáció](https://jtdevzero.github.io/codex-humanitas/#lab-14) · [Tárgymutató](https://jtdevzero.github.io/codex-humanitas/#lab-15)
+
+- B10 · Tájolás, két réteg hőellenállása és tetővíz. A robbantott nézet a meglévő fatárolót nyitja meg.
+- B11 · Fogaskerékpár, szíjhajtás és forgattyú. A különálló malommodell változatlan.
+- B12 · Pillanatnyi teljesítmény víz, szél és napsugárzás esetén. Ezek oktatási modellek, méretezésre nem alkalmasak.
+- B13 · Agyagzsugorodás, üveghéj térfogata és szövés.
+- B14 · Átkelés és menetidő gázlóval, híddal vagy vasúttal. Szemléltető feltételezések, történeti adatsor nélkül.
+- B15 · 480 lap címének és azonosítójának keresése, ékezetfüggetlenül, fejezetenként szűrhetően. A munkameneten belül visszaáll a modell és a keresés. A találat önmagában nem jelenti a lap szakmai ellenőrzését.
+
+A négy új, generált illusztráció forrása a src/art/atlas15.webp. A számítások a src/models15.js fájlban ellenőrizhetők. A helyi node labs-test.cjs teszt mindkét nyelven sikeres volt 360, 390, 768, 1360 és 1920 px szélességen. Ellenőrzi a kezdőértékeket, szélsőértékeket, keresést, visszatérést és a robbantott nézet megnyitását.
