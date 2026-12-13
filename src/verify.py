@@ -21,3 +21,4 @@ for f,marks in required.items():
 # Check the illustrated bakery with a fresh browser session as part of the same suite.
 import subprocess,sys
 subprocess.run([sys.executable,'foodtest.py'],check=True)
+subprocess.run([sys.executable,'gardentest.py'],check=True)

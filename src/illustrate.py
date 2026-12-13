@@ -13,15 +13,20 @@ def illustrate(s):
  food=[line.split('|') for line in read('food.txt').splitlines()]
  assert [int(r[0]) for r in food]==[51,*range(103,122)] and all(len(r)==9 and all(r) for r in food)
  assert len(set(v for r in food for v in r[3:]))==120
- script="const foodRows="+json.dumps(food,ensure_ascii=False)+";const heatLessons="+json.dumps(heat,ensure_ascii=False)+";const shedCounts="+json.dumps(counts)+";const folioPlates=" +read('gallery.json')+",plateArt="+json.dumps(art)+";\n"+read('store.js').replace('STORE_VIEWER',base64.b64encode(viewer.encode()).decode())+'\n'+read('gallery.js')+'\n'+read('studies.js')+'\n'+read('catchment.js')+'\n'+read('inquiries.js')+'\n'+read('thermal.js')+'\n'+read('foldout.js')+'\n'+read('interpret.js')+'\n'+read('heath.js')+'\n'+read('predict.js')+chr(10)+read('food.js')
- s=s.replace('</style>',sheet+read('studies.css')+read('foldout.css')+read('hearth.css')+read('food.css')+'</style>',1)
+ garden=[line.split('|') for line in read('garden.txt').splitlines()]
+ assert [int(r[0]) for r in garden]==[52,*range(122,141)] and all(len(r)==9 and all(r) for r in garden)
+ assert len(set(v for r in garden for v in r[3:]))==120
+ script="const gardenRows="+json.dumps(garden,ensure_ascii=False)+";const foodRows="+json.dumps(food,ensure_ascii=False)+";const heatLessons="+json.dumps(heat,ensure_ascii=False)+";const shedCounts="+json.dumps(counts)+";const folioPlates=" +read('gallery.json')+",plateArt="+json.dumps(art)+";\n"+read('store.js').replace('STORE_VIEWER',base64.b64encode(viewer.encode()).decode())+'\n'+read('gallery.js')+'\n'+read('studies.js')+'\n'+read('catchment.js')+'\n'+read('inquiries.js')+'\n'+read('thermal.js')+'\n'+read('foldout.js')+'\n'+read('interpret.js')+'\n'+read('heath.js')+'\n'+read('predict.js')+chr(10)+read('food.js')+chr(10)+read('garden.js')
+ s=s.replace('</style>',sheet+read('studies.css')+read('foldout.css')+read('hearth.css')+read('food.css')+read('garden.css')+'</style>',1)
  s=s.replace("function step(n){","function step(n){if(view==='Gallery'){if(galleryPage===-1)galleryGoto(n>0?0:4,true);else if(galleryPage===0&&n<0)atlasOpen(true);else galleryGoto(galleryPage+n,true);return}")
  s=s.replace("function go(v,i=p,keep=false){","function go(v,i=p,keep=false){if(view==='Gallery'){plateObserver?.disconnect();clearPlateHash();}")
- s=s.replace("if(v==='Lap')installBasin();","galleryReturn();if(v==='Lap'){installBasin();heatOnPage();foodOnPage();if($('fieldDelta'))updateComparison(p-64,+$('river').value,lang==='en')}")
+ s=s.replace("if(v==='Lap')installBasin();","galleryReturn();if(v==='Lap'){installBasin();heatOnPage();foodOnPage();gardenArticle();if($('fieldDelta'))updateComparison(p-64,+$('river').value,lang==='en')}")
  s=s.replace("function extras(){return [","""function extras(){return btn('Képtár','galleryGoto()')+[""")
  s=s.replace("btn('Kinyitás　↵','opening(true)')","btn('Kinyitás　↵','opening(true)')+btn('Képtár','galleryGoto()')")
  s=s.replace("function openHash(){",script+"""
 function openHash(){
+ const garden=/^#garden-(52|12[2-9]|13[0-9]|140)(-en)?$/.exec(location.hash)
+ if(garden){galleryEn=!!garden[2];openGarden(+garden[1]);return}
  const bench=/^#bread-(51|10[3-9]|11[0-9]|12[01])(-en)?$/.exec(location.hash)
  if(bench){galleryEn=!!bench[2];openBench(+bench[1]);return}
  const hearth=/^#heat-(oven|house)-(50|8[4-9]|9[0-9]|10[0-2])(-en)?$/.exec(location.hash)
@@ -31,5 +36,5 @@ function openHash(){
  if(plate){galleryEn=!!plate?.[2];galleryGoto(plate?Number(plate[1])-1:0);return}
 """)
  s=s.replace("button,input,textarea,select,#map","button,input,textarea,select,#map,.magnifying,.g-tabs,#mapWindow,.heatRibbon")
- s=s.replace('3.0-preview</title>','B8 · Képes kiadás</title>')
+ s=s.replace('3.0-preview</title>','B9 · Képes kiadás</title>')
  return s.replace('</head>','</head>').replace('<body>', '<!-- '+read('art/OFL.txt').replace('--','–')+' -->\n<body>',1)

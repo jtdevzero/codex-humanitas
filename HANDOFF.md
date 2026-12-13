@@ -1,7 +1,7 @@
-# B8 · A pék asztala
+# B9 · A kert rétegei
 
-A PR előtti utolsó ellenőrzött nyilvános állapot a B7. A progress.json közzétételi mezői erre vonatkoznak. A B8 aktuális állapotához ellenőrizd a #2 PR-t, az Actions eredményét és a gh-pages ágat. A két HTML újraépítéséhez és a számítási próbákhoz lásd az UPGRADE.md fájlt. A B8 próbája a src/foodtest.py, a korábbi hőtani próbáé a hearth-test.cjs. A szövegek első szerkesztett változatok. A próba az elérhetőséget, a nyelvet és a működést ellenőrzi.
+B8 alapverzió 3671128739b146c339b7bb4d7c26d8ac773b6707. A progress.json közzétételi mezői a PR nyitása előtti állapotot jelölik. Ellenőrizd a main és a gh-pages aktuális változatát. Az újraépítéshez a src mappában futtasd a python bind.py és python buildmill.py parancsokat. Az index.html SHA-256 lenyomata fef62ca7bb072bf67ec75a58ccc80fdcbb4e9512a059730281cabda1afb3a051. A B9 próbáit az UPGRADE.md írja le.
 
-## Következő fejezet
+## Következő lépés
 
-A CH-052 és a CH-122–140 következik. A CH-122 talajszövethez készíts saját metszetet és külön programozott arányábrát. Egy példa 40% homok, 35% por és 25% agyag. Az összeg mindkét nyelven 100% legyen. Az eltérő összeget jelezze a felület, a bemenetek eldobása nélkül. Az új tanulmány a veteményesből és a lapról is nyíljon meg. A src/food.txt és a src/foodtest.py a kétnyelvű szintek és a visszanavigálás mintája. Ellenőrizd a korábbi 480 lapot, majd a nyitott történeti és esetkönyvi feladatokat is.
+CH-053 és CH-141–159. Elsőként a CH-141 tájolási példához készíts a fatárolóból elérhető, programozott iránytűt. Az északi irány legyen 0°, a kelet 90°, a dél 180°, a nyugat 270°. Ellenőrizd a 360° és a 0° egyezését mindkét nyelven, a billentyűzetet és a tudáslapra való visszatérést. A B9 kertmetszetet és a B8 mérleget tartsd meg a regressziós próbák között. A teljes szakmai, eszközös és hozzáférhetőségi felülvizsgálat nyitott.
