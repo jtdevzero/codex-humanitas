@@ -1,8 +1,10 @@
 # codex-humanitas
 
+[Kertmetszet](https://jtdevzero.github.io/codex-humanitas/#garden-122) · [Vízmérleg](https://jtdevzero.github.io/codex-humanitas/#garden-135) · [Garden](https://jtdevzero.github.io/codex-humanitas/#garden-122-en)
+
 [A pék asztala](https://jtdevzero.github.io/codex-humanitas/#bread-120) · [The baker’s bench](https://jtdevzero.github.io/codex-humanitas/#bread-120-en) · [Kemence](https://jtdevzero.github.io/codex-humanitas/#heat-oven-86) · [Téli ház](https://jtdevzero.github.io/codex-humanitas/#heat-house-93)
 
-A B8 fejlesztői kiadás használatát és a szoftverpróbákat az [UPGRADE.md](UPGRADE.md) foglalja össze. A további szerkesztési feladatok a [HANDOFF.md](HANDOFF.md) fájlban olvashatók.
+A B9 fejlesztői kiadás használatát és a szoftverpróbákat az [UPGRADE.md](UPGRADE.md) foglalja össze. A további szerkesztési feladatok a [HANDOFF.md](HANDOFF.md) fájlban olvashatók.
 
 [Élő atlasz](https://jtdevzero.github.io/codex-humanitas/) · [Esetkönyv](https://jtdevzero.github.io/codex-humanitas/#cases) · [Casebook](https://jtdevzero.github.io/codex-humanitas/#cases-en)
 

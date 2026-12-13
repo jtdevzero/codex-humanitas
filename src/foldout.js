@@ -16,10 +16,10 @@ function atlasOpen(refocus=false){
  const nav='<div class="g-top"><button id="g-home"><span>✦</span> CODEX HUMANITAS</button><div>'+B('g-book',gal('Tartalom · 480','Contents · 480'))+B('g-lang',gal('EN','HU'))+'</div></div>'
  const pins=stations.map(([x,y],j)=>'<button class="vpin" style="left:'+x+'%;top:'+y+'%" data-place="'+j+'" aria-label="'+esc(stations[j][4+k])+'"><b>'+(j+1)+'</b></button>').join('')
  const ribbon=stations.map((s,j)=>'<button data-place="'+j+'"><i></i><strong>'+(j+1)+'　'+esc(s[4+k])+'</strong></button>').join('')
- const header='<div class="atlasTitle"><div><div class="g-label">'+gal('Nyitótábla　 /　 Táj és mesterség','Opening plate　 /　 Landscape and craft')+'</div><h1 tabindex="-1" id="g-title">'+gal('Hogyan él egy falu?','How a village works')+'</h1></div><div class="atlasLead"><i></i><p>'+gal('A víz a malomig fut, a búza a kövek közé kerül. Kövesd a kenyér útját a völgyben.','Water reaches the wheel and grain falls between the stones. Trace a loaf of bread through the valley.')+'</p><div>'+B('mapLens',gal('⊕ Nagyító','⊕ Magnifier'))+B('mapFull',gal('Teljes kép','Full image'))+B('breadStart',gal('A pék asztala →','Baker’s bench →'))+B('newHeat',gal('Téli metszet →','Winter lab →'))+'</div></div></div>'
+ const header='<div class="atlasTitle"><div><div class="g-label">'+gal('Nyitótábla　 /　 Táj és mesterség','Opening plate　 /　 Landscape and craft')+'</div><h1 tabindex="-1" id="g-title">'+gal('Hogyan él egy falu?','How a village works')+'</h1></div><div class="atlasLead"><i></i><p>'+gal('A víz a malomig fut, a búza a kövek közé kerül. Kövesd a kenyér útját a völgyben.','Water reaches the wheel and grain falls between the stones. Trace a loaf of bread through the valley.')+'</p><div>'+B('mapLens',gal('⊕ Nagyító','⊕ Magnifier'))+B('mapFull',gal('Teljes kép','Full image'))+B('gardenStart',gal('Kertmetszet →','Garden lab →'))+B('breadStart',gal('A pék asztala →','Baker’s bench →'))+B('newHeat',gal('Téli metszet →','Winter lab →'))+'</div></div></div>'
  const chart='<div class="panHint">'+gal('← Húzd oldalra a faluképet →','← Swipe to explore the village →')+'</div><div id="mapWindow"><div id="mapSheet"><img draggable="false" alt="'+gal('Hegyi patak, vízimalom, aratás, veteményes és pékség a falu piactere körül.','Stream, mill, fields, garden and bakery around the village square.')+'">'+pins+'<div id="mapGlass" hidden></div></div></div>'
  const foot='<div id="atlasFocus"><div><div class="g-label"></div><h2></h2></div><p></p>'+B('visitStation','')+'</div><div class="mapRibbon">'+ribbon+'</div>'
- $('app').innerHTML='<div id="gallery" lang="'+gal('hu','en')+'">'+nav+'<div class="g-paper atlasPaper" role="main">'+header+chart+foot+'<div class="g-end">'+B('oldAtlas',gal('Az eredeti falu','Original village'))+'<span>CODEX HUMANITAS　 •　 B8</span>'+B('tour',gal('Első tábla →','First plate →'))+'</div></div><details class="g-credit"><summary>'+gal('Az illusztrációkról és a könyvekről','Art and reading')+'</summary>'+credits()+'</details></div>'
+ $('app').innerHTML='<div id="gallery" lang="'+gal('hu','en')+'">'+nav+'<div class="g-paper atlasPaper" role="main">'+header+chart+foot+'<div class="g-end">'+B('oldAtlas',gal('Az eredeti falu','Original village'))+'<span>CODEX HUMANITAS　 •　 B9</span>'+B('tour',gal('Első tábla →','First plate →'))+'</div></div><details class="g-credit"><summary>'+gal('Az illusztrációkról és a könyvekről','Art and reading')+'</summary>'+credits()+'</details></div>'
  const viewport=$('mapWindow'),sheet=$('mapSheet'),glass=$('mapGlass'),panel=$('atlasFocus')
  sheet.querySelector('img').src=art
  document.querySelector('.atlasLead i').style.backgroundImage='url('+plateArt.specimens+')'
@@ -54,6 +54,7 @@ function atlasOpen(refocus=false){
  $('oldAtlas').onclick=()=>{villageEN=galleryEn;go('Képes atlasz')}
  $('g-lang').onclick=()=>{galleryEn=!galleryEn;atlasOpen();$('g-lang').focus({preventScroll:true})}
  $('tour').onclick=()=>galleryGoto(0,true)
+ $('gardenStart').onclick=()=>openGarden(122,true)
  $('breadStart').onclick=()=>openBench(120,true)
  $('newHeat').onclick=()=>openHearth(1,93,true)
  $('mapFull').onclick=()=>enlarge(art,$('g-title').textContent)
