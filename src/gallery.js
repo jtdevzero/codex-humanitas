@@ -52,7 +52,7 @@ function galleryGoto(i=galleryPage,focus=false){
  if(!focus)$('g-book').focus({preventScroll:true})
  if(focus)$('g-title').focus({preventScroll:true})
 }
-function clearPlateHash(){if(/^#(plate-|panorama|heat-)/.test(location.hash))try{history.replaceState(null,'',location.pathname+location.search)}catch{}}
+function clearPlateHash(){if(/^#(plate-|panorama|heat-|bread-)/.test(location.hash))try{history.replaceState(null,'',location.pathname+location.search)}catch{}}
 function credits(){
  return gal('A falukép és a malom belső nézete új, MI-vel készített illusztráció. A metszet szemléltető jellegű. A két malomkép különböző elképzelt épületet mutat.','The village and mill interior are new AI-assisted illustrations. The cutaway is illustrative. The two mill views depict different imaginary buildings.')+'<p>John Wiseman · SAS Survival Handbook, 3rd ed. (2014) · Maps and terrain<br>Lewis Dartnell · The Knowledge (2014) · Power to the People</p>'+gal('P01–04 · Eredeti, mesterséges intelligenciával készült képzeletbeli jelenetek és négy tárgyrajz. A részletképek a panorámák nagyításai. A számozás és a magyarázat külön réteg. P05 · Blender 4.3, saját szemléltető modell.','P01–04 · Original AI-generated imaginary scenes and four object studies. Details are crops of the panoramas. Numbers and explanations are separate layers. P05 · Original illustrative Blender 4.3 model.')+
  '<p>Oswald · SIL OFL 1.1　/　Three.js · MIT　/　2026-12-13</p>'+

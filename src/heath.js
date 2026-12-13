@@ -71,7 +71,7 @@ function openHearth(scene=0,id=hearthState.ids[scene],focus=false){
  const left='<div class="g-left"><div class="g-label">'+gal('Hőtan　 /　 Képes műhely','Heat　 /　 Illustrated lab')+'</div><h1 tabindex="-1" id="g-title">'+heading+'</h1>'+obj+'<div class="g-tools">'+button('layerSwitch','')+button('openArt',gal('Teljes kép','Full image'))+'</div>'+foot+'<p class="fieldCaption" aria-live="polite"></p></div>'
  const right='<div class="g-right"><div id="lessonCard" class="heatReader"></div><div id="tryHeat"></div><details id="guessHeat"></details><div class="g-actions">'+button('readHeat','')+button('resetHeat',gal('Alaphelyzet','Reset'))+'</div></div>'
  const index='<details id="heatIndex"><summary>'+gal('A hőtan mind a 20 témája','All 20 heat topics')+'</summary><div>'+heatSequence.map((n,i)=>'<button data-heat="'+n+'">'+(i+1)+' · '+esc(heatLessons[heatIndexOf(n)][k])+'</button>').join('')+'</div></details>'
- $('app').innerHTML='<div id="gallery" class="hearth" lang="'+gal('hu','en')+'">'+nav+'<div class="g-paper" role="main">'+tabs+'<div class="g-spread">'+left+right+'</div>'+index+'<div class="g-end">'+button('heatPrev',gal('← Előző téma','← Previous topic'))+'<span>CODEX HUMANITAS　 /　 B7</span>'+button('heatNext',gal('Következő téma →','Next topic →'))+'</div></div><details class="g-credit"><summary>'+gal('Ábrák és források','Illustrations and sources')+'</summary>'+gal('A kemence és a ház MI-vel készített szemléltető kép. A nyilak elvi irányokat jelölnek.','The oven and house are illustrative AI-generated scenes. The arrows indicate schematic directions.')+credits()+'</details></div>'
+ $('app').innerHTML='<div id="gallery" class="hearth" lang="'+gal('hu','en')+'">'+nav+'<div class="g-paper" role="main">'+tabs+'<div class="g-spread">'+left+right+'</div>'+index+'<div class="g-end">'+button('heatPrev',gal('← Előző téma','← Previous topic'))+'<span>CODEX HUMANITAS　 /　 B8</span>'+button('heatNext',gal('Következő téma →','Next topic →'))+'</div></div><details class="g-credit"><summary>'+gal('Ábrák és források','Illustrations and sources')+'</summary>'+gal('A kemence és a ház MI-vel készített szemléltető kép. A nyilak elvi irányokat jelölnek.','The oven and house are illustrative AI-generated scenes. The arrows indicate schematic directions.')+credits()+'</details></div>'
  const card=$('lessonCard'),frame=$('heatScene'),caption=document.querySelector('.fieldCaption')
  frame.querySelector('img').src=art
  document.querySelectorAll('.heatRibbon i').forEach((el,j)=>{
@@ -136,6 +136,8 @@ function heatLauncher(){
  ;[gal('Kemencemetszet','Oven cutaway'),gal('Téli ház','Winter house')].forEach((label,i)=>{
  const b=document.createElement('button');b.textContent=label+' →';b.onclick=()=>openHearth(i,hearthState.ids[i],true);nav.append(b)
  })
+ const bench=document.createElement('button');bench.id='goBench';bench.textContent=gal('A pék asztala →','Baker’s bench →')
+ bench.onclick=()=>openBench(120,true);nav.append(bench)
  $('g-scene').before(nav)
 }
 function potDiagram(m,en){

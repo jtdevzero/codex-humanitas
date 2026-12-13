@@ -17,3 +17,7 @@ for f,marks in required.items():
  for m in marks:
   if m not in data: raise SystemExit(f'{f} failed: missing {m}')
  print(f,'OK')
+
+# Check the illustrated bakery with a fresh browser session as part of the same suite.
+import subprocess,sys
+subprocess.run([sys.executable,'foodtest.py'],check=True)

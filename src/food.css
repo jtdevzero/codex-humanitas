@@ -1,0 +1,24 @@
+#gallery.food #batch{background:#e8dfc781;padding:14px 16px;border-block:1px solid #aa956d}
+#batch label{display:block;font:700 15px Arial}
+#batch output{float:right;color:#7a311c}
+#batch input{display:block;width:100%;margin:0;min-height:44px;accent-color:#284937}
+#batch .yieldTrack{height:13px;background:repeating-linear-gradient(45deg,#b76033 0 3px,#edbf91 3px 6px);margin:4px 0 8px}
+#batch .yieldTrack i{display:block;height:100%;background:#315940}
+#batch #yieldValue{display:block;float:none;font:700 clamp(19px,1.8vw,30px)/1.35 Plate,Arial;color:#223a2a}
+#batchDelta{font:italic 16px/1.4 Georgia;color:#4b3324}
+#gallery.food #batch .g-actions{margin:8px 0}
+#gallery.food #batch button{padding:9px}
+#gallery .heatLaunch{flex-wrap:wrap}
+#gallery .heatLaunch button{flex:1 1 124px}
+#gallery #goBench,#gallery #breadStart{background:#7a361d;color:white}
+#gallery.food .g-credit a{color:inherit;text-decoration:underline}
+#gallery.food .heatPin[aria-pressed=true]{background:transparent!important}
+#gallery.food .heatRibbon button[aria-pressed=true]{background:#e5d6b7!important;color:#4b321e!important}
+#gallery.food #foodCard{scroll-margin:20px}
+#gallery .heatRibbon i{height:clamp(48px,5.3vw,87px);flex-shrink:0}
+#batch input[type=range]{appearance:none;-webkit-appearance:none;background:transparent;border:none;padding:0;cursor:pointer}
+#batch input::-webkit-slider-runnable-track{height:5px;border-radius:4px;background:#a6987b}
+#batch input::-webkit-slider-thumb{-webkit-appearance:none;width:23px;height:23px;border:3px solid #fff9ec;background:#234735;border-radius:50%;box-shadow:0 0 0 1px #234735;margin-top:-9px}
+#batch input::-moz-range-track{height:5px;background:#a6987b}
+#batch input::-moz-range-thumb{width:18px;height:18px;border:3px solid #fff9ec;background:#234735;border-radius:50%}
+#batch input:focus-visible{outline:2px solid #7a361d}
