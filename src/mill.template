@@ -17,6 +17,13 @@
 <script>THREE_CODE</script><script>
 const [geos,pieces]=MODEL_DATA,$=id=>document.getElementById(id)
 const facts=[['01　A víz és a lapát','A folyó sodra a kerék alján a lapátokra hat. A forgáshoz az erő tengely körüli nyomatéka számít. A lapát felszínét a víz csak az út egy részén éri.','A modellben a lapátok 15 fokonként követik egymást. Egy negyedfordulat alatt hat osztás halad el ugyanazon a ponton.'],['02　Az abroncs és a küllők','A két oldalsó koszorú összefogja a lapátokat. A küllők a kerékagyhoz vezetik a terhelést. A robbantott nézetben a két oldalfal különválik.','A küllő vége és közepe egyszerre ér körbe, de a végpont ugyanannyi idő alatt hosszabb utat tesz meg.'],['03　A forgás útja','A kerékagy és a tengely együtt fordul. A tengely a malom belsejébe vezetheti a forgást, ahol egy külön áttétel változtathat a fordulatszámon.','A kerék és a tengely fordulatszáma azonos. Négy fordulat percenként egy teljes fordulatot jelent 15 másodperc alatt.']]
+const en=document.documentElement.lang==='en'
+if(en){
+facts.splice(0,3,
+['01　Water and paddles','The current pushes the bottom paddles. The turning effect depends on the force and its lever arm.','The 24 paddles are spaced 15° apart. Six intervals pass in a quarter turn.'],
+['02　Rims and spokes','The rims hold the paddles. Spokes carry loads to the hub. Separate the sides with the exploded view slider.','The tip covers more distance than the midpoint during the same turn.'],
+['03　The path of rotation','The hub and shaft turn together. Gearing inside the mill can change the speed.','At four revolutions per minute a turn takes 15 seconds.'])
+}
 let active=0,highlight=()=>{}
 function choose(i){active=i;document.querySelectorAll('#parts button').forEach((b,j)=>{b.classList.toggle('active',i===j);b.setAttribute('aria-pressed',j===i)});['part','story','fact'].forEach((id,j)=>$(id).textContent=facts[i][j]);highlight()}
 document.querySelectorAll('#parts button').forEach((b,i)=>b.onclick=()=>choose(i));choose(0)
@@ -38,16 +45,29 @@ function draw(){
 highlight=()=>{meshes.forEach(m=>{m.material.emissive.setHex(m.userData.group===active?0x532300:0);m.material.color.setScalar(m.userData.group===active?1:.46).multiply(new THREE.Color('#'+pieces[meshes.indexOf(m)][1]))});draw()}
 function resize(){let w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw()}
 function tick(now){if(!playing)return;if(then)wheel.rotation.z+=(now-then)*Math.PI*Number($('speed').value)/30000;then=now;draw();raf=requestAnimationFrame(tick)}
-function play(value){playing=value;then=0;cancelAnimationFrame(raf);$('play').textContent=value?'Szünet':'Indítás';if(value)raf=requestAnimationFrame(tick)}
+function play(value){playing=value;then=0;cancelAnimationFrame(raf);$('play').textContent=value?(en?'Pause':'Szünet'):(en?'Start':'Indítás');if(value)raf=requestAnimationFrame(tick)}
 $('play').onclick=()=>play(!playing);document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)})
 $('reset').onclick=()=>{play(false);yaw=-.56;pitch=.22;zoom=1;wheel.rotation.z=0;$('spread').value=0;$('speed').value=4;$('speed').oninput();choose(0)}
 $('plus').onclick=()=>{zoom=Math.min(1.9,zoom+.15);draw()};$('minus').onclick=()=>{zoom=Math.max(.65,zoom-.15);draw()}
-$('spread').oninput=draw;$('speed').oninput=()=>$('rpm').textContent=$('speed').value+' ford./perc'
+$('spread').oninput=draw;$('speed').oninput=()=>$('rpm').textContent=$('speed').value+(en?' rpm':' ford./perc')
 canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)}
 canvas.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.012;pitch+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];draw()}
 canvas.onlostpointercapture=canvas.onpointercancel=()=>drag=null
 canvas.onkeydown=e=>{if(!e.key.startsWith('Arrow'))return;e.preventDefault();yaw+=e.key==='ArrowRight'?.2:e.key==='ArrowLeft'?-.2:0;pitch+=e.key==='ArrowUp'?-.2:e.key==='ArrowDown'?.2:0;draw()}
+// The embedding reader owns this transient snapshot. No profile writes.
+window.readWheel=()=>({yaw,pitch,zoom,playing,angle:wheel.rotation.z,active,speed:$('speed').value,spread:$('spread').value})
+window.restoreWheel=s=>{
+ if(!s)return
+ yaw=s.yaw;pitch=s.pitch;zoom=s.zoom;wheel.rotation.z=s.angle
+ $('speed').value=s.speed;$('spread').value=s.spread;$('speed').oninput()
+ choose(s.active);play(s.playing&&!document.hidden)
+}
 new ResizeObserver(resize).observe(canvas);resize();highlight();canvas.dataset.ready='yes'
+}
+if(window.frameElement){
+document.querySelector('header').hidden=true
+document.querySelector('header').style.display='none'
+document.querySelector('footer a').remove()
 }
 try{init()}catch(e){console.error(e);['stage','tip','tools','knobs'].forEach(id=>$(id).style.display='none');$('fallback').hidden=false}
 </script></html>

@@ -1,0 +1,27 @@
+#gallery #g-study,.catchLab{clear:both;border-block:1px solid #aa874d;padding:8px 0;margin:12px 0;color:#253f32;background:#f8f2df}
+#gallery #g-study summary{font:700 19px Plate,Arial;cursor:pointer;padding:10px;min-height:44px}
+#gallery #g-study p,.catchLab p{font:17px/1.45 Georgia;margin:10px}
+#g-study label,.catchLab label{display:block;margin:10px;font:700 16px Arial}
+#g-study input,.catchLab input{display:block;width:100%;height:44px;accent-color:#305843}
+#g-study svg{display:block;width:100%;max-width:375px;margin:auto;font:13px Arial}
+#g-study output,.catchLab output{display:inline-block;margin:10px;font:700 19px Georgia;color:#86361b;overflow-wrap:anywhere}
+#gallery #g-study button,.catchLab button{background:#fefaf0;color:#244831;border:1px solid #546c57;min-height:44px;padding:8px;margin:3px;font:700 15px Arial}
+#g-study small,#g-study [role=status]{display:block;padding:6px 10px;font:15px/1.5 Arial}
+#g-study summary:focus-visible{outline:2px solid #8a3c21}
+#g-study .answers{display:flex;flex-wrap:wrap}
+#gallery .g-index .mini{display:block;flex:0 0 42px;height:42px;border-radius:50%;background-size:510% 340%;box-shadow:0 0 0 1px #b59977;margin-right:12px}
+#gallery .g-index[aria-pressed=true] .mini{box-shadow:0 0 0 3px #8a3c21}
+#gallery .g-index span{overflow-wrap:anywhere}
+@media(min-width:850px){#gallery .g-left{align-self:start;position:sticky;top:0}}
+@media(max-height:740px){#gallery .g-left{position:static}}
+#gallery .fieldRoute{margin-top:8px;border-top:1px solid #aa874d}
+#gallery .fieldRoute summary{font-size:17px}
+#gallery .g-left .g-register{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;margin-top:16px}
+#gallery .g-left .g-index{font-size:16px}
+#gallery #g-study small{text-transform:none;letter-spacing:normal}
+#gallery #g-note{scroll-margin:20px}
+.thermalArt{display:block;width:100%;max-width:480px;margin:12px auto;background:#faf3e6;border-block:1px solid #ac925b}
+#fieldDelta{display:flex;flex-wrap:wrap;gap:8px 18px;font:16px/1.5 Georgia;margin:12px 0}
+#fieldDelta strong{font-weight:bold}
+.compareControls{display:flex;flex-wrap:wrap;gap:8px}
+.compareControls button{min-height:44px;white-space:normal;overflow-wrap:anywhere}

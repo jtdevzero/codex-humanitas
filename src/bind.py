@@ -163,4 +163,26 @@ s=s.replace("function extras(){return ['Esetkönyv',","function extras(){return 
 s=s.replace("function step(n){","function step(n){if(view==='Képes atlasz'){visitSite(villageN+n);return}")
 s=s.replace("+scenery()+'<div class=\"folio\">I　 ·　 A folyóparti obszervatórium</div><aside>Miért lassul le a nagyobb kerék?</aside>", """+'<button class="villageLink" onclick="go(\\'Képes atlasz\\')"><img src="'+villageImage+'" alt="A patak mentén"><span>Képes atlasz　·　A patak mentén　→</span></button>""")
 s=s.replace("btn('Tartalomjegyzék',", """btn('Képes atlasz',"go('Képes atlasz')")}　${btn('Tartalomjegyzék',""",1)
-Path('../index.html').write_text(s)
+
+from buildmill import render
+wheel=base64.b64encode(render().encode()).decode()
+s=s.replace("if($('q')){findIt();","if($('q')){connectResults();findIt();")
+s=s.replace("function returnTo(){let v=back;back=null;go(v)}","function returnTo(){resumeList()}")
+s=s.replace("function switchTo(i){back=null;","function switchTo(i){returnPoint=null;back=null;")
+# Opening a deep link must not depend on IndexedDB availability.
+start=s.index('function init(){try{let r=indexedDB')
+end=s.index('function backup()',start)
+boot=s[start:end]
+assert 'r.onerror=fail' in boot and 'q.onerror=fail' in boot and 'catch{fail()}' in boot
+boot=boot.replace('r.onerror=fail','r.onerror=memoryBoot').replace('q.onerror=fail','q.onerror=memoryBoot').replace('catch{fail()}','catch{memoryBoot()}')
+s=s[:start]+"function memoryBoot(){db=null;cover();openHash();fail()}\\n".replace('\\n',chr(10))+boot+s[end:]
+basin=[l.split('|') for l in get('basin.txt').splitlines()]
+assert len(basin)==20 and all(len(r)==9 and all(r) for r in basin)
+s=s.replace('</style>',get('basin.css')+'</style>',1)
+s=s.replace("scrollTo(0,0);if(v=='Képes atlasz')","if(v==='Lap')installBasin();scrollTo(0,0);if(v=='Képes atlasz')")
+route='const basinData='+js(basin)+';'+get('basin.js')+chr(10)+get('return.js')+get('bealick.js')+get('plates.js')+get('stream.js').replace('WHEEL_BASE64',wheel)
+s=s.replace('</style>',get('stream.css')+'</style>',1).replace('function panorama(){',route+'\nfunction panorama(){',1)
+s=s.replace('<script>', '<script>'+get('compat.js')+chr(10),1)
+from illustrate import illustrate
+Path('../index.html').write_bytes(illustrate(s).encode())
+

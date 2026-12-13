@@ -1,0 +1,227 @@
+[
+ [
+  "valley",
+  "A víz útja",
+  "The path of water",
+  "Két hegyi patak, egyetlen folyó. Hol kellene mérned, hogy mindkét völgy vize áthaladjon előtted?",
+  "Two streams, one river. Where would you measure the water from both valleys?",
+  "Vízrajz",
+  "Hydrology",
+  [
+   [
+    20,
+    21,
+    65,
+    "A hegyi tó",
+    "Mountain lake",
+    "Kövesd a tó kifolyását a boltíves hídig. A túloldali patak vizét hiába keresnéd a híd alatt.",
+    "Trace the lake outlet to the stone bridge. Water from the other valley does not pass under it."
+   ],
+   [
+    54,
+    32,
+    66,
+    "A vízválasztó",
+    "The divide",
+    "Képzeld el, hogy eső esik a gerincre. A két lejtőn másfelé indul a felszíni víz. Mi történik azzal, amelyik a talajba jut?",
+    "Imagine rain falling on this ridge. The slopes shed water in opposite directions. What happens to water entering the soil?"
+   ],
+   [
+    34,
+    60,
+    73,
+    "Mérőhely a hídnál",
+    "Gauge at the bridge",
+    "Az A ponton csak a bal oldali ágat látod. A híd szűk nyílásában a víz sebessége önmagában még nem árulja el a vízhozamot.",
+    "At A you see only the left branch. Speed alone cannot tell you the discharge through the arch."
+   ],
+   [
+    50,
+    73,
+    83,
+    "Az összefolyás",
+    "The confluence",
+    "A B pont már mindkét ágból kap vizet. A vízgyűjtő határát mindig a kiválasztott mérőhelyhez rajzold meg.",
+    "At B water arrives from both branches. Always draw the catchment boundary for the outlet you choose."
+   ],
+   [
+    70,
+    65,
+    8,
+    "A malomárok",
+    "The millrace",
+    "Keresd a keskeny favályút. A folyó vizének egy része rövid kitérővel jut a kerékhez.",
+    "Find the narrow wooden flume. Part of the stream takes a detour to the wheel."
+   ]
+  ]
+ ],
+ [
+  "mill",
+  "A pataktól a lisztig",
+  "From stream to flour",
+  "A kerék a falon kívül forog. Mi viszi át a mozgást az épületben dolgozó malomkövekhez?",
+  "The wheel turns outside. How does its motion reach the stones inside the building?",
+  "Mechanika",
+  "Mechanics",
+  [
+   [
+    18,
+    20,
+    8,
+    "A víz érkezése",
+    "The incoming water",
+    "A favályú a kerék felső részéhez vezeti a vizet. Hasonlítsd össze a műhely alul hajtott kerekével.",
+    "The flume delivers water near the top. Compare it with the undershot wheel in the workshop."
+   ],
+   [
+    28,
+    54,
+    1,
+    "Kerék és tengely",
+    "Wheel and shaft",
+    "A küllők a kerékagyhoz vezetnek. A tengely fordulatszámát egy külön áttétel változtathatja meg a kövek felé.",
+    "Follow the spokes to the hub. A separate gear train can change the speed delivered to the stones."
+   ],
+   [
+    62,
+    53,
+    119,
+    "Az őrlés helye",
+    "Grinding floor",
+    "Pillants be a tető alá. A kövek közé jutó szemek apróbb részekre törnek. A metszeten belülről is követheted az útjukat.",
+    "Look under the roof. Grain passing between the stones breaks into smaller pieces. Follow it in section in the workshop."
+   ],
+   [
+    82,
+    59,
+    120,
+    "A molnár zsákja",
+    "The miller’s sack",
+    "Ha csak a kész lisztet mérnéd le, mi hiányozna a mérlegből? Gondolj a korpára és a gépben maradt anyagra is.",
+    "If you weighed only the flour, what would be missing? Consider the bran and material left in the mill."
+   ]
+  ]
+ ],
+ [
+  "farm",
+  "A kert két szintje",
+  "Above and below",
+  "A föld felszínén levelek, a metszetben egészen más formák. Melyik rész kerül a kosárba?",
+  "Leaves above ground, very different shapes below. Which part ends up in the basket?",
+  "Mezőgazdaság",
+  "Farming",
+  [
+   [
+    22,
+    79,
+    122,
+    "Talaj a sorok között",
+    "Soil between rows",
+    "Nézd meg a sárgarépa körüli földet. A szemcsék között hely marad a víz és a levegő számára.",
+    "Look at the soil around the carrots. Gaps between grains leave room for water and air."
+   ],
+   [
+    53,
+    80,
+    103,
+    "A burgonya gumója",
+    "Potato tuber",
+    "A burgonya gumója módosult szár. A föld alatt keményítő formájában tárol tartalékot.",
+    "A potato tuber is a modified stem. It stores reserves underground as starch."
+   ],
+   [
+    49,
+    48,
+    135,
+    "A keskeny csatorna",
+    "Irrigation channel",
+    "Kövesd a vizet az ágyások között. Mekkora térfogat kellene ugyanilyen vastag vízréteghez kétszer ekkora kertben?",
+    "Trace the water between beds. How much water would give the same depth in a garden twice the size?"
+   ],
+   [
+    67,
+    43,
+    117,
+    "Az érő termés",
+    "Ripening fruit",
+    "A paradicsomok között zöld és piros terméseket is látsz. Milyen változásra utal a színük?",
+    "Find red and green tomatoes on the vines. What change do their colours suggest?"
+   ],
+   [
+    87,
+    31,
+    138,
+    "A szüret mérlege",
+    "Measuring a harvest",
+    "Két kosár termés csak akkor hasonlítható össze hozamként, ha a betakarított területet is ismered.",
+    "Comparing two baskets as yields requires the harvested area as well as the crop mass."
+   ]
+  ]
+ ],
+ [
+  "bake",
+  "A kemence melege",
+  "Heat in the bakery",
+  "A falazat, a levegő és a kanál más-más módon közvetíti a hőt. Keresd meg mindhármat a pékségben.",
+  "The masonry, the air and a spoon carry heat in different ways. Find all three in the bakery.",
+  "Hőtan",
+  "Heat",
+  [
+   [
+    48,
+    26,
+    87,
+    "A téglaboltozat",
+    "The brick arch",
+    "Amikor a tűz alábbhagy, a forró tégla tovább melegíti a sütőteret. Figyeld meg a hőtárolás modelljét.",
+    "When the fire dies down, hot bricks continue to heat the oven. Explore the heat storage model."
+   ],
+   [
+    57,
+    48,
+    86,
+    "A parázs fénye",
+    "Glowing embers",
+    "A parázs sugárzás útján is ad át energiát. Ehhez nem kell érintkeznie a kenyérrel.",
+    "Embers transfer energy by radiation even without touching the loaf."
+   ],
+   [
+    77,
+    33,
+    91,
+    "A fehér párafelhő",
+    "The white plume",
+    "A vízgőz maga láthatatlan. A kiöntő fölött apró folyadékcseppek teszik láthatóvá a lehűlő párát.",
+    "Water vapour itself is invisible. Tiny liquid droplets make the cooling plume visible above the spout."
+   ],
+   [
+    65,
+    79,
+    99,
+    "A hűlő kávé",
+    "Cooling coffee",
+    "A csésze közeledik a szoba hőmérsékletéhez. Azonos időközök alatt vajon mindig ugyanannyi fokot veszít?",
+    "The cup approaches room temperature. Does it lose the same number of degrees in equal intervals?"
+   ],
+   [
+    86,
+    75,
+    116,
+    "A kenyér belseje",
+    "Inside the loaf",
+    "A vágási felületen sok apró üreg látszik. Mi tartotta meg a gázbuborékokat a búzatésztában?",
+    "Look at the small cavities in the cut loaf. What helped retain gas bubbles in wheat dough?"
+   ]
+  ]
+ ],
+ [
+  "complete",
+  "A fatároló anatómiája",
+  "Anatomy of a woodshed",
+  "Ugyanaz a szerkezet hat állapotban. Kapcsold szét a rétegeket, majd vesd össze az elöl-, oldal- és felülnézetet.",
+  "One structure in six stages. Separate the layers, then compare the front, side and top views.",
+  "Szerkezetek",
+  "Structures",
+  []
+ ]
+]
