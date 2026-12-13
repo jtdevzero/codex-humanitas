@@ -1,8 +1,8 @@
 {
   "project": "CODEX HUMANITAS",
   "target": "3.0",
-  "base_commit": "3671128739b146c339b7bb4d7c26d8ac773b6707",
-  "milestone": "B9",
+  "base_commit": "c8f5d0f953b9a1ae1fca7b8ee2330e1b40ad0a5c",
+  "milestone": "B15",
   "completed_ids": [
     "B7-heat",
     "B8-bread",
@@ -46,35 +46,43 @@
     137,
     138,
     139,
-    140
+    140,
+    "B10",
+    "B11",
+    "B12",
+    "B13",
+    "B14",
+    "B15"
   ],
   "coverage_report": "UPGRADE.md",
   "changed_files": [
-    "src/garden.txt",
-    "src/garden.js",
-    "src/garden.css",
-    "src/gardencheck.js",
-    "src/gardentest.py",
-    "src/verify.py",
+    "src/field15.js",
+    "src/models15.js",
+    "src/labs15.css",
+    "src/illustrate.py",
+    "src/gallery.js",
+    "src/foldout.js",
     "src/heath.js",
     "src/food.js",
-    "src/foldout.js",
-    "src/gallery.js",
-    "src/illustrate.py",
-    "garden-test.cjs",
+    "src/garden.js",
+    "src/verify.py",
+    "src/labtest.py",
+    "src/labcheck.js",
+    "labs-test.cjs",
     "README.md",
     "HANDOFF.md",
     "progress.json",
     "UPGRADE.md",
-    "src/art/garden9.webp",
-    "index.html"
+    "index.html",
+    "src/art/atlas15.webp"
   ],
   "tests_passed": [
     "B7 original CI suite",
     "B8 duplicate build SHA256",
     "B8 local Qt 360, 390, 768, 1360",
     "B8 Actions 49084684166 Chromium original suite and foodtest.py, 360/390/768/1360/1920 HU + EN",
-    "B9 local offline Chrome 360 390 768 1360 1920 HU EN garden-test.cjs"
+    "B9 local offline Chrome 360 390 768 1360 1920 HU EN garden-test.cjs",
+    "labs-test.cjs HU/EN 360 390 768 1360 1920"
   ],
   "tests_failed": [],
   "tests_not_run": [
@@ -92,14 +100,15 @@
     "index.html",
     "mill.html"
   ],
-  "published_commit": "60e8fbc75da2bda9e151c860398d9abd3ee0d786",
+  "published_commit": "da6592470a22da87bef5913d9e17a4be32fa818d",
   "verified_live_urls": [
     "https://jtdevzero.github.io/codex-humanitas/#heat-oven-86",
     "https://jtdevzero.github.io/codex-humanitas/#heat-house-93",
-    "https://jtdevzero.github.io/codex-humanitas/?v=60e8fbc#bread-120"
+    "https://jtdevzero.github.io/codex-humanitas/?v=60e8fbc#bread-120",
+    "https://jtdevzero.github.io/codex-humanitas/?v=da659247#garden-122"
   ],
   "blockers": [
     "Unfinished chapter coverage, device and editorial review"
   ],
-  "next_action": "CH-141 orientation · HANDOFF.md"
+  "next_action": "History and settlement review · HANDOFF.md"
 }

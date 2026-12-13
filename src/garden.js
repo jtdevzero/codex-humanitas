@@ -39,7 +39,7 @@ function openGarden(id=122,focus=false){
  const right='<div class="g-right"><div id="gardenCard" class="heatReader"></div><div id="earth9"><div class="heatLevels">'+btn('soilTab',gal('Talajminta','Soil sample'))+btn('rainTab',gal('Vízmérleg','Water balance'))+'</div><div id="inputs9"></div><div id="strip9" aria-hidden="true"></div><output id="result9" aria-live="polite"></output><div class="g-tools">'+btn('reset9',gal('Alaphelyzet','Reset'))+'</div></div><div class="g-actions">'+btn('readGarden','')+btn('nextGarden',gal('Következő →','Next →'))+'</div></div>'
  const list='<details id="heatIndex"><summary>'+gal('Mind a 20 kerti téma','All 20 garden topics')+'</summary><div>'+[...plots9].map(([n,r])=>'<button data-soil="'+n+'">'+n+' · '+esc(r[k])+'</button>').join('')+'</div></details>'
  const sources='<details class="g-credit"><summary>'+gal('Kép és források','Image and sources')+'</summary>'+gal('MI-illusztráció. A számok szemléltető példák.','AI illustration. Values are examples.')+' <a href="https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-texture-calculator">USDA · Soil texture</a> · <a href="https://www.fao.org/4/s2022e/s2022e04.htm">FAO · Water needs</a> · <a href="https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants">OpenStax · Plant transport</a></details>'
- $('app').innerHTML='<div id="gallery" class="hearth food" lang="'+gal('hu','en')+'">'+bar+'<div class="g-paper" role="main"><div class="g-spread">'+left+right+'</div>'+list+'<div class="g-end">CODEX HUMANITAS　 /　 B9'+btn('gardenContents',gal('Tartalom · 480','Contents · 480'))+'</div></div>'+sources+'</div>'
+ $('app').innerHTML='<div id="gallery" class="hearth food" lang="'+gal('hu','en')+'">'+bar+'<div class="g-paper" role="main"><div class="g-spread">'+left+right+'</div>'+list+'<div class="g-end">CODEX HUMANITAS　 /　 B15'+btn('gardenContents',gal('Tartalom · 480','Contents · 480'))+'</div></div>'+sources+'</div>'
  $('heatScene').querySelector('img').src=art
  document.querySelectorAll('.heatRibbon i').forEach((el,j)=>{const [,x,y]=gardenPins[j];el.style.backgroundImage='url('+art+')';el.style.backgroundPosition=((x*6-50)/5)+'% '+((y*4-50)/3)+'%'})
  function select(n,reveal=false){
@@ -87,6 +87,7 @@ function openGarden(id=122,focus=false){
  $('gardenContents').onclick=()=>{lang=gal('hu','en');go('Könyv')}
  $('nextGarden').onclick=()=>{const order=gardenPins.flatMap(r=>r[5]);select(order[(order.indexOf(id)+1)%order.length],true);if(id===122||id===135)model(id===135)}
  $('g-lang').onclick=()=>{s.last=id;galleryEn=!galleryEn;openGarden(id);$('g-lang').focus({preventScroll:true})}
+ $('showMap').after(a15door())
  $('showMap').onclick=()=>atlasOpen(true)
  $('backGarden').onclick=()=>galleryGoto(2,true)
  $('goBread').onclick=()=>openBench(120,true)
