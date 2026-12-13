@@ -1,0 +1,47 @@
+<!doctype html><html lang="LANG_CODE"><meta charset="utf-8"><style>
+*{box-sizing:border-box}body{margin:0;color:#25382b;font:16px Georgia}canvas,img{width:100%;height:calc(100vh - 82px);display:block;touch-action:none;object-fit:contain}button{background:#24483c;color:white;border:0;min-height:44px;padding:8px}input{width:100%;height:44px;accent-color:#345443}label{flex:1}div{display:flex;gap:12px;align-items:center}p{margin:0}
+</style><canvas tabindex="0"></canvas><div><label><span></span><input type="range" min="0" max="100" value="0"></label><button></button></div><p></p>
+<!-- LICENSE_TEXT -->
+<script>THREE_CODE</script><script>
+const en=document.documentElement.lang==='en',q=x=>document.querySelector(x),c=q('canvas'),s=q('input'),b=q('button')
+q('span').textContent=en?'Separate layers':'Rétegek széthúzása';b.textContent=en?'Reset':'Alaphelyzet'
+c.setAttribute('aria-label',en?'Rotate with arrow keys':'Forgatás nyílbillentyűkkel')
+try{
+const renderer=new THREE.WebGLRenderer({canvas:c,alpha:true,antialias:true}),scene=new THREE.Scene(),cam=new THREE.OrthographicCamera(-4,4,4,-4,.1,80),data=STORE_GEOMETRY
+renderer.setPixelRatio(Math.min(2,devicePixelRatio))
+const group=new THREE.Group();scene.add(group)
+const meshes=data.map(([g,x,y,z,l,w,h,col,angle,log])=>{
+ const shape=log?new THREE.CylinderGeometry(l/2,l/2,w,10):new THREE.BoxGeometry(l,w,h)
+ const material=new THREE.MeshStandardMaterial({color:'#'+col,roughness:.85})
+ const end=new THREE.MeshStandardMaterial({color:0xd9a66c})
+ const mesh=new THREE.Mesh(shape,log?[material,end,end]:material)
+ mesh.rotation.x=angle;mesh.position.set(x,y,z);group.add(mesh)
+ return mesh
+})
+scene.add(new THREE.HemisphereLight(0xfff9ea,0xa6988d,1.8))
+let sun=new THREE.DirectionalLight(0xffedcd,2.1);sun.position.set(-5,-6,9);scene.add(sun)
+let yaw=.5,tilt=.37,drag=null
+function draw(){
+ const t=+s.value/100,w=c.clientWidth,h=c.clientHeight
+ if(!w||!h)return
+ renderer.setSize(w,h,false)
+ const a=w/h,r=Math.max(2.6+t*1.38,(3.12+t*.3)/a)
+ cam.top=r;cam.bottom=-r;cam.left=-r*a;cam.right=r*a;cam.updateProjectionMatrix()
+ cam.up.set(0,0,1);cam.position.set(12*Math.cos(tilt)*Math.sin(yaw),-12*Math.cos(tilt)*Math.cos(yaw),12*Math.sin(tilt));cam.lookAt(0,0,0)
+ group.position.z=-1.65-1.35*t
+ meshes.forEach((m,j)=>{const g=data[j][0];m.position.z=data[j][3]+[0,.36,.83,1.7,2.53,0][g]*t;m.visible=g!==5||t===0})
+ renderer.render(scene,cam)
+}
+function turn(dx,dy){yaw+=dx;tilt=Math.max(-.25,Math.min(1.48,tilt+dy));draw()}
+c.onpointerdown=e=>{drag=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId)}
+c.onpointermove=e=>{if(drag){turn((drag[0]-e.clientX)*.013,(e.clientY-drag[1])*.012);drag=[e.clientX,e.clientY]}}
+c.onlostpointercapture=c.onpointerup=c.onpointercancel=()=>drag=null
+c.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();turn(e.key==='ArrowRight'?.2:e.key==='ArrowLeft'?-.2:0,e.key==='ArrowUp'?.15:e.key==='ArrowDown'?-.15:0)}}
+s.oninput=draw;b.onclick=()=>{yaw=.5;tilt=.37;s.value=0;draw()}
+new ResizeObserver(draw).observe(c);draw();c.dataset.ready='true'
+}catch(err){
+ c.style.display='none';q('div').style.display='none'
+ const img=document.createElement('img');img.src='FALLBACK_IMG';img.alt=en?'Exploded assembly':'Robbantott nézet'
+ q('p').before(img);q('p').textContent=en?'WebGL unavailable. Showing the exploded view.':'A WebGL nem érhető el. A robbantott nézet látható.'
+}
+</script></html>

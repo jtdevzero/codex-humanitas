@@ -32,7 +32,7 @@ function caseBook(){
  const r=currentCase(),en=caseEnglish,L=(a,b)=>en?b:a,labels=(en?engChap:chapters).slice(2),n=r.items.length,id=r.items[r.n],done=r.n===n,k=en?2:0
  const art=chapterArt(r.chapter?r.chapter+1:id?chapters.indexOf(master[id][0]):8).replace(/<figcaption>.*?<\/figcaption>/,'')
  const picker=select('casePicker',[L('Mind a 22 fejezet','All 22 chapters'),...labels],'currentCase().chapter=this.selectedIndex',r.chapter)
- let left='<div class="caseBook" lang="'+L('hu','en')+'"><small>'+L('Akadémia　/　378 eset','Academy　/　378 cases')+'</small><h1>'+L('Esetkönyv','Casebook')+'</h1><p>'+L('Öt kérdés egy körben. Előbb fogalmazd meg a válaszod, majd vesd össze a magyarázattal. Az ismétlésre jelölt eseteket a kör végén újra előveheted.','Five questions per round. Answer in your own words, then compare with the explanation. Revisit selected cases at the end.')+'</p><label>'+L('Következő kör','Next round')+picker+'</label><nav>'+btn(L('Új kör','New round'),'casePick()',true)+btn(L('English','Magyar'),"caseEnglish=!caseEnglish;go('Esetkönyv')")+'</nav><aside>'+L('Az önértékelés csak a mostani munkamenetben marad meg. A kvízpontszámot nem módosítja.','Self-assessment lasts for this session only. It leaves quiz scores unchanged.')+'</aside></div>'
+ let left='<div class="caseBook atlasHeading" lang="'+L('hu','en')+'"><small>'+L('Akadémia　/　378 eset','Academy　/　378 cases')+'</small><h1>'+L('Esetkönyv','Casebook')+'</h1><p>'+L('Öt kérdés egy körben. Előbb fogalmazd meg a válaszod, majd vesd össze a magyarázattal. Az ismétlésre jelölt eseteket a kör végén újra előveheted.','Five questions per round. Answer in your own words, then compare with the explanation. Revisit selected cases at the end.')+'</p><label>'+L('Következő kör','Next round')+picker+'</label><nav>'+btn(L('Új kör','New round'),'casePick()',true)+btn(L('English','Magyar'),"caseEnglish=!caseEnglish;go('Esetkönyv')")+'</nav><aside>'+L('Az önértékelés csak a mostani munkamenetben marad meg. A kvízpontszámot nem módosítja.','Self-assessment lasts for this session only. It leaves quiz scores unchanged.')+'</aside></div>'
  let right='<div id="caseStage" tabindex="-1" lang="'+L('hu','en')+'">'
  if(!n)right+=art+'<h2>'+L('Melyik kérdésre emlékszel holnap is?','What will you remember tomorrow?')+'</h2>'+btn(L('Kezdés','Begin'),'casePick()')
  else if(done)right+='<small>'+L('A kör vége','Round complete')+'</small><h2>'+L('Felidézve','Recalled')+' · '+(n-r.again.length)+' / '+n+'</h2>'+(r.again.length?btn(L('Újra ezeket','Retry selected')+' · '+r.again.length,'caseStart(currentCase().again)',true):'')+r.items.map(i=>row(master[i][en?2:1],r.again.includes(i)?'↻':'✓','caseVisit('+i+')')).join('')
@@ -44,4 +44,4 @@ function caseBook(){
  }
  return [left,right+'</div>']
 }
-function caseVisit(i){lang=caseEnglish?'en':'hu';cross(i,'Esetkönyv')}
+function caseVisit(i){rememberList('Esetkönyv',document.activeElement);lang=caseEnglish?'en':'hu';cross(i,'Esetkönyv')}

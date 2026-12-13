@@ -1,0 +1,90 @@
+@font-face{font-family:Plate;src:url(FONT_DATA) format('truetype');font-weight:700;font-display:swap}
+body.illuminated{margin:0;padding:0 2.5vw 40px;background:radial-gradient(ellipse at 50% 30%,#3f5048,#182c27 65%,#0e201f);color:#322a22}
+#gallery{--rust:#8a3c21;--ink:#27211c;--green:#294c3a;max-width:1510px;margin:auto;font:18px/1.5 Georgia,serif;color:var(--ink)}
+#gallery *{box-sizing:border-box}
+#gallery button,.plateReturn,#plateLight button{font:700 15px/1.25 Arial,sans-serif;letter-spacing:0;border:0;border-radius:0;color:inherit;background:transparent;min-height:44px;width:auto;padding:8px 12px;box-shadow:none;margin:0;cursor:pointer;transform:none;text-align:center;transition:background .16s}
+#gallery button:hover{color:var(--rust);background:#9e744517}
+#gallery button:focus-visible,#gallery [tabindex="0"]:focus-visible,#plateLight button:focus-visible{outline:3px solid #d98439;outline-offset:-3px}
+#gallery .g-top,#gallery .g-end,#gallery .g-tools,#gallery .g-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+#gallery .g-top{color:#f3e7c9;padding:9px 0}
+#gallery .g-top button:hover{color:#ffdc95;background:#ffffff12}
+#gallery #g-home{font:700 19px Georgia;letter-spacing:3px;padding-left:0}
+#gallery #g-home span{color:#e5b967;font-size:23px}
+#gallery #g-lang{border:1px solid #c7b89780;min-width:45px}
+#gallery .g-paper{background:radial-gradient(ellipse at 49% 35%,#fffdf5,#f8f2e3 80%,#ebe0c7);box-shadow:0 2px #c7b490,0 4px #f6ecd2,0 6px #bdae8f,0 8px #f6edd6,0 12px #643c28,0 30px 60px #0007;border-radius:8px 4px 5px 8px;position:relative;isolation:isolate}
+#gallery .g-paper:after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;background:linear-gradient(90deg,transparent 58%,#83551d08 60%,#41250c23 60.94%,#fff7dd88 61.1%,#69462410 61.5%,transparent 64%);z-index:3}
+#gallery .g-tabs{display:grid;grid-template-columns:repeat(5,1fr);margin:0 3%;border-bottom:1px solid #af9672;padding:12px 0 9px}
+#gallery .g-tabs button{font:700 17px Plate,Arial,sans-serif;text-transform:uppercase;letter-spacing:.6px;border-right:1px solid #b0996c66}
+#gallery .g-tabs b{font:italic 16px Georgia;color:var(--rust);margin-right:6px}
+#gallery button[aria-pressed=true]:not(.g-pin):not(.g-index):not([data-unit]),#gallery .g-actions button:first-child{background:var(--green);color:#fffdf2}
+#gallery .g-tabs [aria-pressed=true] b{color:#eac67e}
+#gallery .g-spread{display:grid;grid-template-columns:61% 39%}
+#gallery .g-left,#gallery .g-right{padding:clamp(22px,2.4vw,40px) clamp(24px,3vw,49px) 12px;min-width:0}
+#gallery .g-heading{min-height:128px}
+#gallery .g-label{font:700 13px/1.45 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--rust);margin-bottom:10px}
+#gallery h1,#gallery h2{color:#2e251e;text-align:left;text-shadow:none;margin:0;padding:0;letter-spacing:-.02em;font:700 clamp(38px,4.35vw,72px)/1.08 Plate,Impact,sans-serif;text-transform:uppercase;overflow-wrap:break-word}
+#gallery h2{font-size:clamp(25px,2.1vw,36px);line-height:1.16}
+#gallery p{font:normal clamp(17px,1.35vw,21px)/1.5 Georgia,serif;color:inherit;margin:12px 0;text-align:left}
+#gallery .g-sprig{float:right;width:20%;aspect-ratio:1;display:block;background-size:200% 200%;background-repeat:no-repeat;mix-blend-mode:multiply;margin:0 0 6px 12px}
+#gallery #g-scene{position:relative;clear:both;margin:16px -3% 3px;isolation:isolate;background:#faf5e8}
+#gallery #g-scene img{width:100%;height:auto;display:block;mix-blend-mode:multiply;user-select:none;max-height:none}
+#gallery .g-pin{position:absolute;transform:translate(-50%,-50%);padding:0;width:46px;height:46px;display:grid;place-items:center;border-radius:50%}
+#gallery .g-pin span{background:#fffae8;color:#213e30;border:2px solid #31563c;box-shadow:0 1px 5px #20140680,0 0 0 2px #fff9;border-radius:50%;width:30px;height:30px;font:700 18px/26px Georgia;text-align:center}
+#gallery .g-pin[aria-pressed=true] span,#gallery .g-pin:hover span{color:white;background:#9c381c;border-color:#fff;box-shadow:0 0 0 4px #7f291775}
+#gallery #g-glass{position:absolute;pointer-events:none;width:min(42%,246px);aspect-ratio:1;border:6px solid #ab8443;border-radius:50%;box-shadow:0 0 0 2px #614424,0 10px 24px #24150161,inset 0 0 15px #301b0655}
+#gallery .magnifying{touch-action:none;cursor:crosshair}
+#gallery .magnifying .g-pin{visibility:hidden}
+#gallery #g-round{width:clamp(160px,17vw,274px);aspect-ratio:1;border-radius:50%;background-size:510% 340%;margin:24px auto 28px;border:4px solid #fffaef;box-shadow:0 0 0 1px #a6763d,0 0 0 5px #f5ecd8,0 0 0 6px #a37740,0 7px 15px #5a39282b}
+#gallery .g-actions{justify-content:flex-start;margin:14px 0}
+#gallery .g-tools button,#gallery .g-actions button{border:1px solid #91795688;padding:9px 16px;color:#294c3a}
+#gallery .g-tools{margin:12px 0 4px}
+#gallery .g-index{width:100%;display:flex;align-items:center;padding:8px 4px;text-align:left;border-top:1px solid #ab966977;font:700 17px/1.28 Georgia;gap:0}
+#gallery .g-index i{margin-right:12px;font:italic 17px Georgia;color:#884121}
+#gallery .g-index b{margin-left:auto;font:normal 20px Arial}
+#gallery .g-index[aria-pressed=true]{color:var(--rust);background:linear-gradient(90deg,#c59e5724,transparent)}
+#gallery .g-end{border-top:1px solid #ae976d;margin:0 3%;padding:5px 0}
+#gallery .g-end span{font:700 11px Georgia;letter-spacing:2px;color:#725633}
+#gallery .g-credit{background:transparent;color:#eee1c5;margin-top:30px;border:0;font:15px/1.55 Georgia}
+#gallery .g-credit a,#gallery .g-credit summary{color:#f1d59d}
+#gallery .g-credit p{font-size:15px}
+#gallery .g-stages,#gallery .g-orthos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}
+#gallery .g-stages button,#gallery .g-orthos button{font:700 15px/1.35 Plate,sans-serif;width:100%;padding:6px 2px;overflow-wrap:anywhere;border-bottom:1px solid #a87d45}
+#gallery .g-stages [aria-pressed=true]{background:#e8dfc7;border-color:var(--green);box-shadow:inset 0 -3px var(--green)}
+#gallery .g-stages img,#gallery .g-orthos img,#gallery #g-model img{display:block;width:100%;height:auto}
+#gallery #g-structure{margin:20px 0 32px;padding:12px 16px;border-left:3px solid var(--rust);font:italic 18px/1.45 Georgia}
+#gallery #g-model button{padding:0;width:100%;cursor:zoom-in}
+#gallery #g-model img{max-height:58vh;object-fit:contain}
+#gallery #g-model iframe{width:100%;height:clamp(325px,50vh,650px);border:0}
+#gallery .g-limit{font:italic 15px Georgia}
+#plateLight{position:fixed;top:0;left:0;right:0;bottom:0;z-index:10001;background:#151e1cfa;overflow:auto;overscroll-behavior:contain}
+#plateLight img{display:block;background:#fbf6e8;width:100%;height:100%;max-width:none;object-fit:contain;cursor:zoom-in}
+#plateLight.large img{width:max(170vw,1400px);height:auto;cursor:zoom-out}
+#plateLight button{position:fixed;right:12px;top:12px;background:#1f4134;color:white;z-index:1}
+header .plateReturn{color:#f4d18c}
+@media(max-width:1050px){#gallery .g-tabs button{font-size:15px;padding:5px}#gallery .g-tabs b{display:none}#gallery .g-heading{min-height:0}}
+@media(max-width:849px){
+ body.illuminated{padding:0 8px 28px}
+ #gallery .g-spread{display:block}
+ #gallery .g-paper:after{display:none}
+ #gallery .g-left,#gallery .g-right{padding:18px 18px 8px}
+ #gallery .g-right{border-top:1px solid #bdaa80;margin-top:8px}
+ #gallery #g-round{float:right;width:29%;margin:6px 7px 12px 18px}
+ #gallery .g-register{clear:both}
+ #gallery .g-tabs{display:flex;overflow:auto;padding:5px 0;scrollbar-width:thin}
+ #gallery .g-tabs button{white-space:nowrap;flex:1 0 auto;min-width:max-content;padding:8px 11px}
+ #gallery .g-top{padding:3px 0}
+ #gallery #g-home{font-size:14px;letter-spacing:1px}
+ #gallery #g-home span{display:none}
+ #gallery .g-top button{padding:4px;font-size:13px}
+ #gallery #g-lang{min-width:38px}
+ #gallery .g-label{font-size:11px;letter-spacing:1px}
+ #gallery .g-end span{display:none}
+ #gallery h1{font-size:clamp(32px,8.5vw,47px)}
+ #gallery .g-tools button{font-size:14px;padding:5px 8px}
+ #gallery .g-pin span{width:25px;height:25px;font-size:15px;line-height:21px}
+ #gallery .g-pin{width:44px;height:44px}
+ #gallery .g-sprig{width:23%}
+}
+@supports not (aspect-ratio:1){#gallery #g-round{height:170px;width:170px}#gallery .g-sprig{height:110px;width:110px}#gallery #g-glass{height:134px;width:134px}}
+@media(max-width:480px){@supports not (aspect-ratio:1){#gallery #g-round{height:82px;width:82px}#gallery .g-sprig{height:64px;width:64px}}}
+@media(prefers-reduced-motion:reduce){#gallery button{transition:none}}

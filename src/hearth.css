@@ -1,0 +1,70 @@
+#gallery .hearthTabs,#gallery .heatRibbon,#gallery #heatIndex>div,.heatLevels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+#gallery .hearthTabs{padding:10px 0;margin:0 3%;border-bottom:1px solid #aa956d}
+#gallery .hearthTabs button,#gallery .heatLaunch button{font:700 18px Plate,Arial;text-transform:uppercase;letter-spacing:.04em}
+#gallery .heatLaunch button{background:#284738;color:#fff7d9}
+#gallery .heatLaunch button+button{background:#824224}
+#gallery.hearth .g-left{position:static}
+#gallery.hearth h1{font-size:clamp(34px,3.8vw,68px);margin-bottom:20px}
+#heatScene{position:relative;margin:0 -3%;background:#fbf5e8;isolation:isolate}
+#heatScene img{width:100%;display:block;mix-blend-mode:multiply;user-select:none;max-height:none}
+#heatScene svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#gallery #heatScene .heatPin{position:absolute;display:grid;place-items:center;transform:translate(-50%,-50%);width:46px;height:46px;background:transparent;padding:0}
+#gallery #heatScene.clean .heatPin{visibility:hidden}
+#gallery .heatPin b{display:grid;place-items:center;width:32px;height:32px;background:#fff9e6;color:#382816;border-radius:50%;border:2px solid #472d18;outline:2px solid #fff9db;box-shadow:0 3px 8px #2c13059e;font:700 19px Georgia}
+#gallery .heatPin[aria-pressed=true] b,#gallery .heatPin:hover b{background:#a23a1c;color:white;border-color:white;outline:2px solid #923210}
+#gallery .heatRibbon{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:12px;border-block:1px solid #b69a67;padding:8px 0}
+#gallery .heatRibbon button{display:flex;flex-direction:column;align-items:center;font:700 clamp(13px,1.08vw,17px) Plate,Arial;padding:7px 2px;overflow-wrap:anywhere}
+#gallery .heatRibbon button[aria-pressed=true]{color:#763318;background:#dbc39448}
+#gallery .heatRibbon i{width:clamp(48px,5.3vw,87px);aspect-ratio:1;border:3px solid #fff9ec;border-radius:50%;background-size:600% 400%;box-shadow:0 0 0 1px #845a25;margin-bottom:8px}
+#gallery .heatRibbon [aria-pressed=true] i{box-shadow:0 0 0 3px #8f351a}
+#gallery .fieldCaption{font:italic 18px/1.4 Georgia;margin-top:12px;scroll-margin-top:12px}
+.heatReader{padding:16px;margin:12px 0;border-block:1px solid #927a4e;background:#faf4e5;color:#2d261d;overflow-wrap:anywhere}
+#gallery .heatReader{padding:0 0 15px;margin:0 0 15px;background:none;border-top:0}
+.heatReader .heatRef{font:700 13px Arial;color:#7f361b;text-transform:uppercase;letter-spacing:.13em}
+.heatReader h2,#gallery .heatReader h2{color:#2c231b;font:700 clamp(25px,2.4vw,40px)/1.16 Plate,Arial;text-transform:uppercase;margin:12px 0 16px}
+.heatReader .heatLevels button,#gallery .heatReader .heatLevels button,.heatReader .openThermal{border:1px solid #a68b5c;min-height:44px;background:#fcf9ef;color:#263d33;font:700 14px Arial;padding:6px 3px;letter-spacing:0;white-space:normal;overflow-wrap:anywhere;text-align:center;border-radius:0}
+.heatReader .openThermal{display:block;margin:10px 0 0;padding:8px 12px}
+.heatReader .heatLevels button[aria-pressed=true],#gallery .heatReader .heatLevels button[aria-pressed=true],.heatReader .openThermal{background:#234735;color:white}
+.heatReader .heatProse,#gallery .heatReader .heatProse{font:19px/1.48 Georgia;color:#30251d;margin:12px 0}
+.heatReader .heatSource,#gallery .heatReader .heatSource{font:14px Arial;color:#733319;text-decoration:underline;text-underline-offset:3px}
+#gallery #tryHeat p{font:18px/1.35 Georgia;margin:6px 0 12px}
+#tryHeat label{font:700 15px/1.4 Arial;display:flex;flex-wrap:wrap;justify-content:space-between}
+#tryHeat input{width:100%;height:44px;display:block;accent-color:#305843}
+#tryHeat output{font:700 21px/1.28 Georgia;color:#7e3218;display:block;overflow-wrap:anywhere}
+#tryHeat small{display:block;margin-top:10px;font:italic 16px/1.4 Georgia;letter-spacing:0;text-transform:none}
+#tryHeat .thermalArt{max-height:168px;margin:0 auto 13px}
+#gallery #heatIndex{margin:8px 3%;border-top:1px solid #9a7946}
+#heatIndex summary{cursor:pointer;min-height:44px;font:700 19px Plate,Arial;padding:10px 0}
+#gallery #heatIndex button{text-align:left;border-bottom:1px solid #b4965c55}
+#gallery #layerSwitch:disabled{opacity:.7;cursor:default}
+@media(min-width:850px) and (max-width:1070px){#gallery .heatReader .heatLevels button{font-size:12px}}
+@media(max-width:650px){
+ #gallery .heatRibbon{display:flex;overflow-x:auto;gap:4px}
+ #gallery .heatRibbon button{flex:1 0 84px;font-size:15px}
+ #gallery .heatRibbon i{width:53px}
+ #gallery .hearthTabs button,#gallery .heatLaunch button{font-size:15px;padding:4px}
+ #gallery .heatPin b{width:25px;height:25px;font-size:16px}
+ #gallery #heatIndex>div{grid-template-columns:1fr}
+ .heatReader .heatLevels{display:flex;flex-wrap:wrap}
+ .heatReader .heatLevels button{flex:1 0 84px}
+ .heatReader .heatLevels button,#gallery .heatReader .heatLevels button{font-size:13px}
+ .heatReader{padding:10px 4px}
+ #gallery .fieldCaption{font-size:16px}
+}
+#gallery #guessHeat{margin-top:14px;padding-block:10px;border-block:1px solid #ad8b59}
+#guessHeat summary{font:700 19px/1.3 Plate,Arial;cursor:pointer;min-height:44px;padding:8px 0}
+#guessHeat summary span{float:right;font:700 15px/1.6 Arial;color:#893519}
+#gallery #guessHeat p{font:17px/1.45 Georgia;margin:7px 0}
+#guessHeat form{display:flex;align-items:end;gap:6px;flex-wrap:wrap}
+#guessHeat label{font:600 14px Arial;flex:1;min-width:120px}
+#guessHeat input{display:block;width:100%;margin-top:5px;border:1px solid #9a7a4c;padding:8px;min-height:44px;font:18px Georgia;background:white;color:#1f2721}
+#gallery #guessHeat button{background:#234735;color:white}
+#gallery #guessHeat small{letter-spacing:0;text-transform:none;font:14px/1.3 Arial}
+@media(max-width:650px){
+ #gallery .heatRibbon{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;overflow:visible}
+ #gallery .heatRibbon button{grid-column:span 2}
+ #gallery .heatRibbon button:nth-child(4){grid-column:2/span 2}
+ #gallery .heatRibbon button:nth-child(5){grid-column:4/span 2}
+ #gallery #guessHeat summary span{display:inline-block;float:none;margin-left:6px}
+}
+@media(max-width:410px){#gallery .atlasLead button{padding:5px 8px;margin-right:3px;font-size:13px}}
