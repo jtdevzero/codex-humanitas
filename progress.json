@@ -1,0 +1,79 @@
+{
+  "project": "CODEX HUMANITAS",
+  "target": "3.0",
+  "base_commit": "e601ebb83adb806931c25ca0bd53c309fcade0d9",
+  "milestone": "B8",
+  "completed_ids": [
+    "B7-heat",
+    "B8-bread",
+    51,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+  ],
+  "coverage_report": "UPGRADE.md",
+  "changed_files": [
+    "src/food.txt",
+    "src/verify.py",
+    "src/food.css",
+    "src/illustrate.py",
+    "src/heath.js",
+    "src/food.js",
+    "src/gallery.js",
+    "src/foodtest.py",
+    "src/foldout.js",
+    "src/art/bread8.webp",
+    "index.html",
+    "UPGRADE.md",
+    "README.md",
+    "HANDOFF.md",
+    "progress.json"
+  ],
+  "tests_passed": [
+    "B7 original CI suite",
+    "B8 duplicate build SHA256",
+    "B8 local Qt 360, 390, 768, 1360",
+    "B8 Actions 49084684166 Chromium original suite and foodtest.py, 360/390/768/1360/1920 HU + EN"
+  ],
+  "tests_failed": [],
+  "tests_not_run": [
+    "Firefox",
+    "WebKit",
+    "actual iOS and Android",
+    "screen reader"
+  ],
+  "open_editorial_checks": [
+    "Independent source, rights and illustration review",
+    "B stage history, cases and village consistency",
+    "Remaining bilingual chapters and glossary"
+  ],
+  "artifacts": [
+    "index.html",
+    "mill.html"
+  ],
+  "published_commit": "30b968a88382628b63d5e2fa426f57680c82966f",
+  "verified_live_urls": [
+    "https://jtdevzero.github.io/codex-humanitas/#heat-oven-86",
+    "https://jtdevzero.github.io/codex-humanitas/#heat-house-93"
+  ],
+  "blockers": [
+    "Unfinished chapter coverage, device and editorial review"
+  ],
+  "next_action": "CH-052 + CH-122–140. Start at CH-122. Test a soil composition chart against 40 + 35 + 25 = 100% in HU and EN."
+}
